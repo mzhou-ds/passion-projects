@@ -1,0 +1,290 @@
+{
+  "league_table": {
+    "Chinese": {
+      "1st gen": 11.2,
+      "2nd gen": 32.1,
+      "3rd+ gen": 76.4,
+      "gen1->gen3 (pts)": 65.2
+    },
+    "Filipino": {
+      "1st gen": 10.9,
+      "2nd gen": 39.0,
+      "3rd+ gen": 78.7,
+      "gen1->gen3 (pts)": 67.8
+    },
+    "Japanese": {
+      "1st gen": 27.6,
+      "2nd gen": 67.5,
+      "3rd+ gen": 72.0,
+      "gen1->gen3 (pts)": 44.4
+    },
+    "Korean": {
+      "1st gen": 4.2,
+      "2nd gen": 33.5,
+      "3rd+ gen": 80.0,
+      "gen1->gen3 (pts)": 75.8
+    },
+    "Vietnamese": {
+      "1st gen": 17.3,
+      "2nd gen": 44.9,
+      "3rd+ gen": 79.5,
+      "gen1->gen3 (pts)": 62.2
+    },
+    "Indian (India)": {
+      "1st gen": 21.7,
+      "2nd gen": 37.5,
+      "3rd+ gen": 69.1,
+      "gen1->gen3 (pts)": 47.4
+    },
+    "Italian": {
+      "1st gen": 30.0,
+      "2nd gen": 42.0,
+      "3rd+ gen": 77.4,
+      "gen1->gen3 (pts)": 47.4
+    },
+    "German": {
+      "1st gen": 59.0,
+      "2nd gen": 77.2,
+      "3rd+ gen": 87.2,
+      "gen1->gen3 (pts)": 28.2
+    },
+    "Irish": {
+      "1st gen": 73.6,
+      "2nd gen": 89.4,
+      "3rd+ gen": 86.9,
+      "gen1->gen3 (pts)": 13.3
+    }
+  },
+  "identity_vs_language": [
+    {
+      "generation": "1st gen",
+      "visible_minority_chinese": 1228975,
+      "report_chinese_origin": 1172275,
+      "origin_as_pct_of_vm": 95.4,
+      "chinese_only_origin": 1041265,
+      "chinese_plus_other_origin": 131015,
+      "hyphenation_pct": 11.2,
+      "chinese_mother_tongue": 1103395,
+      "language_as_pct_of_vm": 89.8
+    },
+    {
+      "generation": "2nd gen",
+      "visible_minority_chinese": 427140,
+      "report_chinese_origin": 458585,
+      "origin_as_pct_of_vm": 107.4,
+      "chinese_only_origin": 311350,
+      "chinese_plus_other_origin": 147230,
+      "hyphenation_pct": 32.1,
+      "chinese_mother_tongue": 183105,
+      "language_as_pct_of_vm": 42.9
+    },
+    {
+      "generation": "3rd+ gen",
+      "visible_minority_chinese": 59665,
+      "report_chinese_origin": 83005,
+      "origin_as_pct_of_vm": 139.1,
+      "chinese_only_origin": 19600,
+      "chinese_plus_other_origin": 63410,
+      "hyphenation_pct": 76.4,
+      "chinese_mother_tongue": 2640,
+      "language_as_pct_of_vm": 4.4
+    }
+  ],
+  "chinese_hyphenation_by_city": {
+    "Vancouver": {
+      "1st gen": 9.6,
+      "2nd gen": 27.1,
+      "3rd+ gen": 65.4,
+      "2nd-gen N": 120225
+    },
+    "Toronto": {
+      "1st gen": 10.2,
+      "2nd gen": 28.4,
+      "3rd+ gen": 71.3,
+      "2nd-gen N": 179435
+    },
+    "Canada": {
+      "1st gen": 11.2,
+      "2nd gen": 32.1,
+      "3rd+ gen": 76.4,
+      "2nd-gen N": 458585
+    },
+    "Calgary": {
+      "1st gen": 14.0,
+      "2nd gen": 32.2,
+      "3rd+ gen": 76.2,
+      "2nd-gen N": 30880
+    },
+    "Edmonton": {
+      "1st gen": 14.8,
+      "2nd gen": 34.3,
+      "3rd+ gen": 79.9,
+      "2nd-gen N": 21395
+    },
+    "Montreal": {
+      "1st gen": 11.7,
+      "2nd gen": 37.7,
+      "3rd+ gen": 79.7,
+      "2nd-gen N": 29545
+    },
+    "Ottawa-Gatineau": {
+      "1st gen": 11.1,
+      "2nd gen": 38.8,
+      "3rd+ gen": 82.8,
+      "2nd-gen N": 15330
+    },
+    "Winnipeg": {
+      "1st gen": 17.3,
+      "2nd gen": 48.3,
+      "3rd+ gen": 91.4,
+      "2nd-gen N": 6695
+    }
+  },
+  "chinese_hyphenation_by_age": {
+    "0 to 14 years": {
+      "1st gen": 15.1,
+      "2nd gen": 32.4,
+      "3rd+ gen": 80.7
+    },
+    "15 to 24 years": {
+      "1st gen": 11.0,
+      "2nd gen": 34.1,
+      "3rd+ gen": 79.3
+    },
+    "25 to 34 years": {
+      "1st gen": 10.0,
+      "2nd gen": 35.5,
+      "3rd+ gen": 72.8
+    },
+    "35 to 44 years": {
+      "1st gen": 13.0,
+      "2nd gen": 32.6,
+      "3rd+ gen": 72.3
+    },
+    "45 to 54 years": {
+      "1st gen": 11.6,
+      "2nd gen": 23.3,
+      "3rd+ gen": 72.7
+    },
+    "55 to 64 years": {
+      "1st gen": 11.8,
+      "2nd gen": 11.5,
+      "3rd+ gen": 56.0
+    },
+    "65 to 74 years": {
+      "1st gen": 9.9,
+      "2nd gen": 24.2,
+      "3rd+ gen": 42.5
+    },
+    "75 years and over": {
+      "1st gen": 8.2,
+      "2nd gen": 25.1,
+      "3rd+ gen": 31.2
+    }
+  },
+  "canadian_origin_by_generation": [
+    {
+      "generation": "1st gen",
+      "report_canadian_origin_pct": 1.2,
+      "report_canadian_n": 117730
+    },
+    {
+      "generation": "2nd gen",
+      "report_canadian_origin_pct": 11.0,
+      "report_canadian_n": 701950
+    },
+    {
+      "generation": "3rd+ gen",
+      "report_canadian_origin_pct": 23.9,
+      "report_canadian_n": 4857520
+    }
+  ],
+  "overall_multiple_pct": {
+    "1st gen": 17.3,
+    "2nd gen": 40.5,
+    "3rd+ gen": 42.6
+  },
+  "hong_konger": {
+    "1st gen": 59255,
+    "2nd gen": 20710,
+    "3rd+ gen": 1715
+  },
+  "taiwanese": {
+    "1st gen": 48530,
+    "2nd gen": 14405,
+    "3rd+ gen": 1085
+  },
+  "quebecois_montreal": {
+    "1st gen": 2980,
+    "2nd gen": 25595,
+    "3rd+ gen": 330600
+  },
+  "canadian_montreal": {
+    "1st gen": 11625,
+    "2nd gen": 79935,
+    "3rd+ gen": 777640
+  },
+  "montreal_population": {
+    "1st gen": 1221425,
+    "2nd gen": 721355,
+    "3rd+ gen": 2263670
+  },
+  "identity_vs_language_by_city": [
+    {
+      "geo": "Canada",
+      "vm_gen3": 59665,
+      "origin_gen3": 83005,
+      "origin_as_pct_of_vm": 139.1,
+      "mt_gen3": 2640,
+      "language_as_pct_of_vm": 4.4
+    },
+    {
+      "geo": "Toronto",
+      "vm_gen3": 13955,
+      "origin_gen3": 18490,
+      "origin_as_pct_of_vm": 132.5,
+      "mt_gen3": 835,
+      "language_as_pct_of_vm": 6.0
+    },
+    {
+      "geo": "Vancouver",
+      "vm_gen3": 17105,
+      "origin_gen3": 20375,
+      "origin_as_pct_of_vm": 119.1,
+      "mt_gen3": 780,
+      "language_as_pct_of_vm": 4.6
+    },
+    {
+      "geo": "Montreal",
+      "vm_gen3": 2105,
+      "origin_gen3": 3665,
+      "origin_as_pct_of_vm": 174.1,
+      "mt_gen3": 175,
+      "language_as_pct_of_vm": 8.3
+    },
+    {
+      "geo": "Calgary",
+      "vm_gen3": 5270,
+      "origin_gen3": 6965,
+      "origin_as_pct_of_vm": 132.2,
+      "mt_gen3": 275,
+      "language_as_pct_of_vm": 5.2
+    },
+    {
+      "geo": "Edmonton",
+      "vm_gen3": 3845,
+      "origin_gen3": 5350,
+      "origin_as_pct_of_vm": 139.1,
+      "mt_gen3": 135,
+      "language_as_pct_of_vm": 3.5
+    },
+    {
+      "geo": "Ottawa-Gatineau",
+      "vm_gen3": 2540,
+      "origin_gen3": 3570,
+      "origin_as_pct_of_vm": 140.6,
+      "mt_gen3": 100,
+      "language_as_pct_of_vm": 3.9
+    }
+  ]
+}

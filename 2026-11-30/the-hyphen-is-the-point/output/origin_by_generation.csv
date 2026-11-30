@@ -1,0 +1,449 @@
+geo,generation,age,origin,total,single,multiple,hyphenation
+Calgary,First generation,Total - Age,Canadian,5780,1615,4170,0.7215
+Calgary,Second generation,Total - Age,Canadian,33730,13660,20070,0.595
+Calgary,Third generation or more,Total - Age,Canadian,112235,77960,34270,0.3053
+Calgary,Total - Generation status,Total - Age,Canadian,151750,93235,58510,0.3856
+Canada,First generation,Total - Age,Canadian,117730,34340,83400,0.7084
+Canada,Second generation,Total - Age,Canadian,701950,269620,432335,0.6159
+Canada,Third generation or more,Total - Age,Canadian,4857520,3882885,974635,0.2006
+Canada,Total - Generation status,Total - Age,Canadian,5677205,4186840,1490370,0.2625
+Edmonton,First generation,Total - Age,Canadian,4345,1290,3060,0.7043
+Edmonton,Second generation,Total - Age,Canadian,28015,11125,16895,0.6031
+Edmonton,Third generation or more,Total - Age,Canadian,110750,78100,32650,0.2948
+Edmonton,Total - Generation status,Total - Age,Canadian,143110,90510,52595,0.3675
+Montreal,First generation,Total - Age,Canadian,11625,3720,7905,0.68
+Montreal,Second generation,Total - Age,Canadian,79935,28910,51030,0.6384
+Montreal,Third generation or more,Total - Age,Canadian,777640,672985,104650,0.1346
+Montreal,Total - Generation status,Total - Age,Canadian,869205,705615,163590,0.1882
+Ottawa-Gatineau,First generation,Total - Age,Canadian,5585,1690,3895,0.6974
+Ottawa-Gatineau,Second generation,Total - Age,Canadian,29510,9690,19820,0.6716
+Ottawa-Gatineau,Third generation or more,Total - Age,Canadian,198180,149350,48835,0.2464
+Ottawa-Gatineau,Total - Generation status,Total - Age,Canadian,233275,160725,72545,0.311
+Toronto,First generation,Total - Age,Canadian,25125,5445,19680,0.7833
+Toronto,Second generation,Total - Age,Canadian,159470,70640,88825,0.557
+Toronto,Third generation or more,Total - Age,Canadian,230385,140545,89845,0.39
+Toronto,Total - Generation status,Total - Age,Canadian,414980,216635,198350,0.478
+Vancouver,First generation,Total - Age,Canadian,10980,2200,8780,0.7996
+Vancouver,Second generation,Total - Age,Canadian,56635,21065,35565,0.628
+Vancouver,Third generation or more,Total - Age,Canadian,106485,64160,42325,0.3975
+Vancouver,Total - Generation status,Total - Age,Canadian,174100,87425,86670,0.4978
+Winnipeg,First generation,Total - Age,Canadian,2225,660,1560,0.7011
+Winnipeg,Second generation,Total - Age,Canadian,12140,4695,7445,0.6133
+Winnipeg,Third generation or more,Total - Age,Canadian,45955,29985,15970,0.3475
+Winnipeg,Total - Generation status,Total - Age,Canadian,60320,35340,24980,0.4141
+Calgary,First generation,Total - Age,Chinese,61210,52665,8550,0.1397
+Calgary,Second generation,Total - Age,Chinese,30880,20920,9960,0.3225
+Calgary,Third generation or more,Total - Age,Chinese,6965,1655,5310,0.7624
+Calgary,Total - Generation status,Total - Age,Chinese,99060,75240,23815,0.2404
+Canada,First generation,Total - Age,Chinese,1172275,1041265,131015,0.1118
+Canada,Second generation,Total - Age,Chinese,458585,311350,147230,0.3211
+Canada,Third generation or more,Total - Age,Chinese,83005,19600,63410,0.7639
+Canada,Total - Generation status,Total - Age,Chinese,1713870,1372210,341655,0.1993
+Edmonton,First generation,Total - Age,Chinese,41735,35545,6190,0.1483
+Edmonton,Second generation,Total - Age,Chinese,21395,14070,7330,0.3426
+Edmonton,Third generation or more,Total - Age,Chinese,5350,1075,4275,0.7991
+Edmonton,Total - Generation status,Total - Age,Chinese,68480,50685,17790,0.2598
+Montreal,First generation,Total - Age,Chinese,77890,68795,9095,0.1168
+Montreal,Second generation,Total - Age,Chinese,29545,18410,11140,0.3771
+Montreal,Third generation or more,Total - Age,Chinese,3665,750,2920,0.7967
+Montreal,Total - Generation status,Total - Age,Chinese,111100,87950,23150,0.2084
+Ottawa-Gatineau,First generation,Total - Age,Chinese,33550,29845,3710,0.1106
+Ottawa-Gatineau,Second generation,Total - Age,Chinese,15330,9385,5945,0.3878
+Ottawa-Gatineau,Third generation or more,Total - Age,Chinese,3570,615,2955,0.8277
+Ottawa-Gatineau,Total - Generation status,Total - Age,Chinese,52455,39845,12610,0.2404
+Toronto,First generation,Total - Age,Chinese,470770,422655,48115,0.1022
+Toronto,Second generation,Total - Age,Chinese,179435,128470,50960,0.284
+Toronto,Third generation or more,Total - Age,Chinese,18490,5310,13185,0.7131
+Toronto,Total - Generation status,Total - Age,Chinese,668700,556440,112255,0.1679
+Vancouver,First generation,Total - Age,Chinese,334555,302540,32020,0.0957
+Vancouver,Second generation,Total - Age,Chinese,120225,87590,32635,0.2714
+Vancouver,Third generation or more,Total - Age,Chinese,20375,7050,13325,0.654
+Vancouver,Total - Generation status,Total - Age,Chinese,475155,397185,77975,0.1641
+Winnipeg,First generation,Total - Age,Chinese,18340,15185,3165,0.1726
+Winnipeg,Second generation,Total - Age,Chinese,6695,3460,3235,0.4832
+Winnipeg,Third generation or more,Total - Age,Chinese,1800,160,1645,0.9139
+Winnipeg,Total - Generation status,Total - Age,Chinese,26845,18800,8040,0.2995
+Calgary,First generation,Total - Age,Filipino,62405,55895,6515,0.1044
+Calgary,Second generation,Total - Age,Filipino,19310,12680,6630,0.3433
+Calgary,Third generation or more,Total - Age,Filipino,2095,510,1590,0.7589
+Calgary,Total - Generation status,Total - Age,Filipino,83815,69085,14730,0.1757
+Canada,First generation,Total - Age,Filipino,669940,597115,72825,0.1087
+Canada,Second generation,Total - Age,Filipino,227750,138950,88800,0.3899
+Canada,Third generation or more,Total - Age,Filipino,27800,5920,21880,0.7871
+Canada,Total - Generation status,Total - Age,Filipino,925485,741980,183505,0.1983
+Edmonton,First generation,Total - Age,Filipino,58365,53015,5345,0.0916
+Edmonton,Second generation,Total - Age,Filipino,17045,11270,5775,0.3388
+Edmonton,Third generation or more,Total - Age,Filipino,1680,240,1440,0.8571
+Edmonton,Total - Generation status,Total - Age,Filipino,77085,64530,12560,0.1629
+Montreal,First generation,Total - Age,Filipino,26980,24265,2710,0.1004
+Montreal,Second generation,Total - Age,Filipino,11030,6445,4580,0.4152
+Montreal,Third generation or more,Total - Age,Filipino,1010,170,835,0.8267
+Montreal,Total - Generation status,Total - Age,Filipino,39020,30885,8135,0.2085
+Ottawa-Gatineau,First generation,Total - Age,Filipino,11075,9530,1540,0.1391
+Ottawa-Gatineau,Second generation,Total - Age,Filipino,4380,2060,2320,0.5297
+Ottawa-Gatineau,Third generation or more,Total - Age,Filipino,715,85,630,0.8811
+Ottawa-Gatineau,Total - Generation status,Total - Age,Filipino,16170,11680,4495,0.278
+Toronto,First generation,Total - Age,Filipino,193365,171410,21950,0.1135
+Toronto,Second generation,Total - Age,Filipino,72060,44090,27970,0.3881
+Toronto,Third generation or more,Total - Age,Filipino,7050,1645,5405,0.7667
+Toronto,Total - Generation status,Total - Age,Filipino,272470,217150,55325,0.203
+Vancouver,First generation,Total - Age,Filipino,100535,86570,13970,0.139
+Vancouver,Second generation,Total - Age,Filipino,36285,21215,15065,0.4152
+Vancouver,Third generation or more,Total - Age,Filipino,4410,920,3485,0.7902
+Vancouver,Total - Generation status,Total - Age,Filipino,141230,108710,32520,0.2303
+Winnipeg,First generation,Total - Age,Filipino,57605,53130,4475,0.0777
+Winnipeg,Second generation,Total - Age,Filipino,20110,15485,4625,0.23
+Winnipeg,Third generation or more,Total - Age,Filipino,3420,1270,2155,0.6301
+Winnipeg,Total - Generation status,Total - Age,Filipino,81140,69885,11255,0.1387
+Calgary,First generation,Total - Age,German,13170,4875,8295,0.6298
+Calgary,Second generation,Total - Age,German,31155,6700,24455,0.7849
+Calgary,Third generation or more,Total - Age,German,131945,15240,116710,0.8845
+Calgary,Total - Generation status,Total - Age,German,176275,26815,149455,0.8479
+Canada,First generation,Total - Age,German,277845,114005,163840,0.5897
+Canada,Second generation,Total - Age,German,515180,117445,397735,0.772
+Canada,Third generation or more,Total - Age,German,2162670,276725,1885940,0.872
+Canada,Total - Generation status,Total - Age,German,2955695,508180,2447520,0.8281
+Edmonton,First generation,Total - Age,German,12565,5895,6670,0.5308
+Edmonton,Second generation,Total - Age,German,32980,9035,23945,0.726
+Edmonton,Third generation or more,Total - Age,German,154855,18515,136340,0.8804
+Edmonton,Total - Generation status,Total - Age,German,200400,33445,166955,0.8331
+Montreal,First generation,Total - Age,German,15825,4280,11550,0.7299
+Montreal,Second generation,Total - Age,German,16500,2155,14345,0.8694
+Montreal,Third generation or more,Total - Age,German,40570,4630,35940,0.8859
+Montreal,Total - Generation status,Total - Age,German,72895,11065,61830,0.8482
+Ottawa-Gatineau,First generation,Total - Age,German,9985,2960,7025,0.7036
+Ottawa-Gatineau,Second generation,Total - Age,German,18935,2650,16285,0.86
+Ottawa-Gatineau,Third generation or more,Total - Age,German,66790,4870,61920,0.9271
+Ottawa-Gatineau,Total - Generation status,Total - Age,German,95715,10480,85230,0.8905
+Toronto,First generation,Total - Age,German,38700,12940,25760,0.6656
+Toronto,Second generation,Total - Age,German,60340,9670,50670,0.8397
+Toronto,Third generation or more,Total - Age,German,117845,6580,111260,0.9441
+Toronto,Total - Generation status,Total - Age,German,216880,29190,187685,0.8654
+Vancouver,First generation,Total - Age,German,28590,10185,18400,0.6436
+Vancouver,Second generation,Total - Age,German,46255,8855,37400,0.8086
+Vancouver,Third generation or more,Total - Age,German,109305,8780,100525,0.9197
+Vancouver,Total - Generation status,Total - Age,German,184140,27820,156330,0.849
+Winnipeg,First generation,Total - Age,German,8085,3735,4355,0.5387
+Winnipeg,Second generation,Total - Age,German,18980,5090,13890,0.7318
+Winnipeg,Third generation or more,Total - Age,German,74975,8175,66800,0.891
+Winnipeg,Total - Generation status,Total - Age,German,102045,17000,85040,0.8334
+Calgary,First generation,Total - Age,Hong Konger,2860,2170,690,0.2413
+Calgary,Second generation,Total - Age,Hong Konger,995,405,590,0.593
+Calgary,Third generation or more,Total - Age,Hong Konger,175,15,155,0.8857
+Calgary,Total - Generation status,Total - Age,Hong Konger,4025,2590,1430,0.3553
+Canada,First generation,Total - Age,Hong Konger,59255,43635,15615,0.2635
+Canada,Second generation,Total - Age,Hong Konger,20710,9165,11545,0.5575
+Canada,Third generation or more,Total - Age,Hong Konger,1715,230,1490,0.8688
+Canada,Total - Generation status,Total - Age,Hong Konger,81680,53035,28650,0.3508
+Edmonton,First generation,Total - Age,Hong Konger,1720,1315,405,0.2355
+Edmonton,Second generation,Total - Age,Hong Konger,710,245,460,0.6479
+Edmonton,Third generation or more,Total - Age,Hong Konger,105,10,95,0.9048
+Edmonton,Total - Generation status,Total - Age,Hong Konger,2530,1565,960,0.3794
+Montreal,First generation,Total - Age,Hong Konger,1110,765,340,0.3063
+Montreal,Second generation,Total - Age,Hong Konger,645,210,435,0.6744
+Montreal,Third generation or more,Total - Age,Hong Konger,70,0,65,0.9286
+Montreal,Total - Generation status,Total - Age,Hong Konger,1820,975,840,0.4615
+Ottawa-Gatineau,First generation,Total - Age,Hong Konger,725,410,320,0.4414
+Ottawa-Gatineau,Second generation,Total - Age,Hong Konger,455,150,305,0.6703
+Ottawa-Gatineau,Third generation or more,Total - Age,Hong Konger,55,0,55,1.0
+Ottawa-Gatineau,Total - Generation status,Total - Age,Hong Konger,1240,555,685,0.5524
+Toronto,First generation,Total - Age,Hong Konger,27460,19955,7505,0.2733
+Toronto,Second generation,Total - Age,Hong Konger,9525,4580,4950,0.5197
+Toronto,Third generation or more,Total - Age,Hong Konger,585,80,505,0.8632
+Toronto,Total - Generation status,Total - Age,Hong Konger,37570,24620,12955,0.3448
+Vancouver,First generation,Total - Age,Hong Konger,21905,16535,5370,0.2451
+Vancouver,Second generation,Total - Age,Hong Konger,6705,3020,3690,0.5503
+Vancouver,Third generation or more,Total - Age,Hong Konger,415,75,340,0.8193
+Vancouver,Total - Generation status,Total - Age,Hong Konger,29025,19625,9395,0.3237
+Winnipeg,First generation,Total - Age,Hong Konger,820,690,135,0.1646
+Winnipeg,Second generation,Total - Age,Hong Konger,155,65,95,0.6129
+Winnipeg,Third generation or more,Total - Age,Hong Konger,10,0,10,1.0
+Winnipeg,Total - Generation status,Total - Age,Hong Konger,985,755,235,0.2386
+Calgary,First generation,Total - Age,Indian (India),53790,42705,11080,0.206
+Calgary,Second generation,Total - Age,Indian (India),20895,14190,6710,0.3211
+Calgary,Third generation or more,Total - Age,Indian (India),2515,670,1850,0.7356
+Calgary,Total - Generation status,Total - Age,Indian (India),77205,57560,19640,0.2544
+Canada,First generation,Total - Age,Indian (India),958400,750250,208150,0.2172
+Canada,Second generation,Total - Age,Indian (India),334565,209200,125365,0.3747
+Canada,Third generation or more,Total - Age,Indian (India),54755,16905,37850,0.6913
+Canada,Total - Generation status,Total - Age,Indian (India),1347720,976355,371365,0.2756
+Edmonton,First generation,Total - Age,Indian (India),47185,37600,9585,0.2031
+Edmonton,Second generation,Total - Age,Indian (India),17555,11805,5755,0.3278
+Edmonton,Third generation or more,Total - Age,Indian (India),2250,705,1550,0.6889
+Edmonton,Total - Generation status,Total - Age,Indian (India),66995,50105,16890,0.2521
+Montreal,First generation,Total - Age,Indian (India),41650,32235,9420,0.2262
+Montreal,Second generation,Total - Age,Indian (India),13690,7220,6470,0.4726
+Montreal,Third generation or more,Total - Age,Indian (India),3390,885,2505,0.7389
+Montreal,Total - Generation status,Total - Age,Indian (India),58735,40340,18390,0.3131
+Ottawa-Gatineau,First generation,Total - Age,Indian (India),22250,16475,5780,0.2598
+Ottawa-Gatineau,Second generation,Total - Age,Indian (India),8920,4175,4750,0.5325
+Ottawa-Gatineau,Third generation or more,Total - Age,Indian (India),2625,495,2130,0.8114
+Ottawa-Gatineau,Total - Generation status,Total - Age,Indian (India),33800,21150,12655,0.3744
+Toronto,First generation,Total - Age,Indian (India),422375,323995,98380,0.2329
+Toronto,Second generation,Total - Age,Indian (India),142835,86890,55950,0.3917
+Toronto,Third generation or more,Total - Age,Indian (India),12880,4295,8590,0.6669
+Toronto,Total - Generation status,Total - Age,Indian (India),578095,415175,162920,0.2818
+Vancouver,First generation,Total - Age,Indian (India),142020,114395,27630,0.1946
+Vancouver,Second generation,Total - Age,Indian (India),62640,44385,18255,0.2914
+Vancouver,Third generation or more,Total - Age,Indian (India),9135,4700,4435,0.4855
+Vancouver,Total - Generation status,Total - Age,Indian (India),213800,163480,50315,0.2353
+Winnipeg,First generation,Total - Age,Indian (India),27675,21385,6290,0.2273
+Winnipeg,Second generation,Total - Age,Indian (India),5780,3615,2170,0.3754
+Winnipeg,Third generation or more,Total - Age,Indian (India),745,190,550,0.7383
+Winnipeg,Total - Generation status,Total - Age,Indian (India),34200,25180,9015,0.2636
+Calgary,First generation,Total - Age,Irish,10770,3085,7680,0.7131
+Calgary,Second generation,Total - Age,Irish,24010,2320,21680,0.903
+Calgary,Third generation or more,Total - Age,Irish,147175,13160,134010,0.9105
+Calgary,Total - Generation status,Total - Age,Irish,181950,18570,163375,0.8979
+Canada,First generation,Total - Age,Irish,213335,56260,157075,0.7363
+Canada,Second generation,Total - Age,Irish,510695,54190,456500,0.8939
+Canada,Third generation or more,Total - Age,Irish,3689090,483410,3205680,0.869
+Canada,Total - Generation status,Total - Age,Irish,4413120,593865,3819255,0.8654
+Edmonton,First generation,Total - Age,Irish,8355,2400,5955,0.7127
+Edmonton,Second generation,Total - Age,Irish,21375,2160,19215,0.8989
+Edmonton,Third generation or more,Total - Age,Irish,150020,12315,137705,0.9179
+Edmonton,Total - Generation status,Total - Age,Irish,179755,16875,162875,0.9061
+Montreal,First generation,Total - Age,Irish,8835,1550,7280,0.824
+Montreal,Second generation,Total - Age,Irish,22145,1900,20245,0.9142
+Montreal,Third generation or more,Total - Age,Irish,183210,34635,148575,0.811
+Montreal,Total - Generation status,Total - Age,Irish,214190,38090,176100,0.8222
+Ottawa-Gatineau,First generation,Total - Age,Irish,10260,2155,8110,0.7904
+Ottawa-Gatineau,Second generation,Total - Age,Irish,29050,2595,26460,0.9108
+Ottawa-Gatineau,Third generation or more,Total - Age,Irish,217005,30420,186590,0.8598
+Ottawa-Gatineau,Total - Generation status,Total - Age,Irish,256320,35165,221160,0.8628
+Toronto,First generation,Total - Age,Irish,39435,12985,26455,0.6709
+Toronto,Second generation,Total - Age,Irish,90835,11040,79795,0.8785
+Toronto,Third generation or more,Total - Age,Irish,331390,36875,294510,0.8887
+Toronto,Total - Generation status,Total - Age,Irish,461660,60900,400760,0.8681
+Vancouver,First generation,Total - Age,Irish,27185,8985,18195,0.6693
+Vancouver,Second generation,Total - Age,Irish,44695,3715,40975,0.9168
+Vancouver,Third generation or more,Total - Age,Irish,164090,12005,152085,0.9268
+Vancouver,Total - Generation status,Total - Age,Irish,235970,24705,211260,0.8953
+Winnipeg,First generation,Total - Age,Irish,3340,780,2565,0.768
+Winnipeg,Second generation,Total - Age,Irish,10035,930,9105,0.9073
+Winnipeg,Third generation or more,Total - Age,Irish,75550,4315,71235,0.9429
+Winnipeg,Total - Generation status,Total - Age,Irish,88925,6025,82900,0.9322
+Calgary,First generation,Total - Age,Italian,7385,3420,3960,0.5362
+Calgary,Second generation,Total - Age,Italian,11330,4785,6545,0.5777
+Calgary,Third generation or more,Total - Age,Italian,22910,3010,19900,0.8686
+Calgary,Total - Generation status,Total - Age,Italian,41625,11215,30410,0.7306
+Canada,First generation,Total - Age,Italian,301600,211025,90580,0.3003
+Canada,Second generation,Total - Age,Italian,505440,293085,212350,0.4201
+Canada,Third generation or more,Total - Age,Italian,739350,167400,571950,0.7736
+Canada,Total - Generation status,Total - Age,Italian,1546390,671510,874880,0.5658
+Edmonton,First generation,Total - Age,Italian,5320,3105,2215,0.4164
+Edmonton,Second generation,Total - Age,Italian,8875,3845,5030,0.5668
+Edmonton,Third generation or more,Total - Age,Italian,18035,2125,15910,0.8822
+Edmonton,Total - Generation status,Total - Age,Italian,32230,9080,23160,0.7186
+Montreal,First generation,Total - Age,Italian,63380,43965,19415,0.3063
+Montreal,Second generation,Total - Age,Italian,92275,59820,32450,0.3517
+Montreal,Third generation or more,Total - Age,Italian,111585,41145,70440,0.6313
+Montreal,Total - Generation status,Total - Age,Italian,267240,144925,122310,0.4577
+Ottawa-Gatineau,First generation,Total - Age,Italian,9045,5230,3815,0.4218
+Ottawa-Gatineau,Second generation,Total - Age,Italian,16670,7765,8905,0.5342
+Ottawa-Gatineau,Third generation or more,Total - Age,Italian,30235,4550,25685,0.8495
+Ottawa-Gatineau,Total - Generation status,Total - Age,Italian,55950,17545,38405,0.6864
+Toronto,First generation,Total - Age,Italian,109505,89080,20420,0.1865
+Toronto,Second generation,Total - Age,Italian,183960,122630,61330,0.3334
+Toronto,Third generation or more,Total - Age,Italian,151285,53180,98100,0.6484
+Toronto,Total - Generation status,Total - Age,Italian,444755,264895,179855,0.4044
+Vancouver,First generation,Total - Age,Italian,19450,9835,9615,0.4943
+Vancouver,Second generation,Total - Age,Italian,26190,11370,14815,0.5657
+Vancouver,Third generation or more,Total - Age,Italian,37565,5000,32560,0.8668
+Vancouver,Total - Generation status,Total - Age,Italian,83200,26210,56990,0.685
+Winnipeg,First generation,Total - Age,Italian,3775,2350,1430,0.3788
+Winnipeg,Second generation,Total - Age,Italian,5545,2540,3010,0.5428
+Winnipeg,Third generation or more,Total - Age,Italian,9735,835,8900,0.9142
+Winnipeg,Total - Generation status,Total - Age,Italian,19060,5720,13340,0.6999
+Calgary,First generation,Total - Age,Japanese,2730,1870,865,0.3168
+Calgary,Second generation,Total - Age,Japanese,2600,880,1715,0.6596
+Calgary,Third generation or more,Total - Age,Japanese,3210,750,2465,0.7679
+Calgary,Total - Generation status,Total - Age,Japanese,8540,3495,5050,0.5913
+Canada,First generation,Total - Age,Japanese,48190,34915,13280,0.2756
+Canada,Second generation,Total - Age,Japanese,38810,12610,26200,0.6751
+Canada,Third generation or more,Total - Age,Japanese,42425,11870,30560,0.7203
+Canada,Total - Generation status,Total - Age,Japanese,129430,59390,70035,0.5411
+Edmonton,First generation,Total - Age,Japanese,1265,810,460,0.3636
+Edmonton,Second generation,Total - Age,Japanese,1070,245,825,0.771
+Edmonton,Third generation or more,Total - Age,Japanese,1910,355,1560,0.8168
+Edmonton,Total - Generation status,Total - Age,Japanese,4255,1405,2845,0.6686
+Montreal,First generation,Total - Age,Japanese,3180,2040,1140,0.3585
+Montreal,Second generation,Total - Age,Japanese,1840,275,1570,0.8533
+Montreal,Third generation or more,Total - Age,Japanese,920,170,750,0.8152
+Montreal,Total - Generation status,Total - Age,Japanese,5940,2485,3460,0.5825
+Ottawa-Gatineau,First generation,Total - Age,Japanese,1285,855,435,0.3385
+Ottawa-Gatineau,Second generation,Total - Age,Japanese,1260,310,955,0.7579
+Ottawa-Gatineau,Third generation or more,Total - Age,Japanese,1170,225,945,0.8077
+Ottawa-Gatineau,Total - Generation status,Total - Age,Japanese,3725,1385,2335,0.6268
+Toronto,First generation,Total - Age,Japanese,10780,7620,3160,0.2931
+Toronto,Second generation,Total - Age,Japanese,8920,2765,6155,0.69
+Toronto,Third generation or more,Total - Age,Japanese,7550,3060,4485,0.594
+Toronto,Total - Generation status,Total - Age,Japanese,27255,13450,13805,0.5065
+Vancouver,First generation,Total - Age,Japanese,16610,13240,3365,0.2026
+Vancouver,Second generation,Total - Age,Japanese,11960,4565,7395,0.6183
+Vancouver,Third generation or more,Total - Age,Japanese,10375,3080,7295,0.7031
+Vancouver,Total - Generation status,Total - Age,Japanese,38950,20890,18055,0.4635
+Winnipeg,First generation,Total - Age,Japanese,610,280,335,0.5492
+Winnipeg,Second generation,Total - Age,Japanese,595,175,420,0.7059
+Winnipeg,Third generation or more,Total - Age,Japanese,1165,335,835,0.7167
+Winnipeg,Total - Generation status,Total - Age,Japanese,2370,785,1590,0.6709
+Calgary,First generation,Total - Age,Korean,10030,9595,430,0.0429
+Calgary,Second generation,Total - Age,Korean,2755,1655,1105,0.4011
+Calgary,Third generation or more,Total - Age,Korean,270,30,245,0.9074
+Calgary,Total - Generation status,Total - Age,Korean,13060,11280,1775,0.1359
+Canada,First generation,Total - Age,Korean,167920,160885,7035,0.0419
+Canada,Second generation,Total - Age,Korean,44810,29795,15020,0.3352
+Canada,Third generation or more,Total - Age,Korean,4920,980,3935,0.7998
+Canada,Total - Generation status,Total - Age,Korean,217650,191655,25990,0.1194
+Edmonton,First generation,Total - Age,Korean,6125,5970,160,0.0261
+Edmonton,Second generation,Total - Age,Korean,1860,1340,525,0.2823
+Edmonton,Third generation or more,Total - Age,Korean,365,50,310,0.8493
+Edmonton,Total - Generation status,Total - Age,Korean,8355,7360,995,0.1191
+Montreal,First generation,Total - Age,Korean,7465,6880,585,0.0784
+Montreal,Second generation,Total - Age,Korean,1720,945,775,0.4506
+Montreal,Third generation or more,Total - Age,Korean,225,30,195,0.8667
+Montreal,Total - Generation status,Total - Age,Korean,9405,7855,1550,0.1648
+Ottawa-Gatineau,First generation,Total - Age,Korean,3280,2950,325,0.0991
+Ottawa-Gatineau,Second generation,Total - Age,Korean,1340,595,745,0.556
+Ottawa-Gatineau,Third generation or more,Total - Age,Korean,190,0,190,1.0
+Ottawa-Gatineau,Total - Generation status,Total - Age,Korean,4805,3550,1260,0.2622
+Toronto,First generation,Total - Age,Korean,55485,53465,2020,0.0364
+Toronto,Second generation,Total - Age,Korean,17540,12645,4890,0.2788
+Toronto,Third generation or more,Total - Age,Korean,1950,485,1470,0.7538
+Toronto,Total - Generation status,Total - Age,Korean,74975,66590,8385,0.1118
+Vancouver,First generation,Total - Age,Korean,50625,48960,1660,0.0328
+Vancouver,Second generation,Total - Age,Korean,11440,7805,3635,0.3177
+Vancouver,Third generation or more,Total - Age,Korean,820,220,600,0.7317
+Vancouver,Total - Generation status,Total - Age,Korean,62885,56990,5895,0.0937
+Winnipeg,First generation,Total - Age,Korean,3220,3075,140,0.0435
+Winnipeg,Second generation,Total - Age,Korean,480,330,145,0.3021
+Winnipeg,Third generation or more,Total - Age,Korean,65,20,50,0.7692
+Winnipeg,Total - Generation status,Total - Age,Korean,3765,3430,340,0.0903
+Calgary,First generation,Total - Age,Québécois,50,0,40,0.8
+Calgary,Second generation,Total - Age,Québécois,240,15,220,0.9167
+Calgary,Third generation or more,Total - Age,Québécois,1600,455,1145,0.7156
+Calgary,Total - Generation status,Total - Age,Québécois,1885,480,1405,0.7454
+Canada,First generation,Total - Age,Québécois,6225,2150,4080,0.6554
+Canada,Second generation,Total - Age,Québécois,44550,9045,35505,0.797
+Canada,Third generation or more,Total - Age,Québécois,930860,710595,220270,0.2366
+Canada,Total - Generation status,Total - Age,Québécois,981640,721785,259855,0.2647
+Edmonton,First generation,Total - Age,Québécois,60,10,50,0.8333
+Edmonton,Second generation,Total - Age,Québécois,200,10,190,0.95
+Edmonton,Third generation or more,Total - Age,Québécois,1550,425,1125,0.7258
+Edmonton,Total - Generation status,Total - Age,Québécois,1810,445,1365,0.7541
+Montreal,First generation,Total - Age,Québécois,2980,995,1990,0.6678
+Montreal,Second generation,Total - Age,Québécois,25595,5085,20505,0.8011
+Montreal,Third generation or more,Total - Age,Québécois,330600,251005,79595,0.2408
+Montreal,Total - Generation status,Total - Age,Québécois,359175,257085,102095,0.2842
+Ottawa-Gatineau,First generation,Total - Age,Québécois,385,125,260,0.6753
+Ottawa-Gatineau,Second generation,Total - Age,Québécois,2500,275,2230,0.892
+Ottawa-Gatineau,Third generation or more,Total - Age,Québécois,34185,19610,14575,0.4264
+Ottawa-Gatineau,Total - Generation status,Total - Age,Québécois,37080,20015,17065,0.4602
+Toronto,First generation,Total - Age,Québécois,160,30,135,0.8438
+Toronto,Second generation,Total - Age,Québécois,1105,65,1035,0.9367
+Toronto,Third generation or more,Total - Age,Québécois,3660,725,2935,0.8019
+Toronto,Total - Generation status,Total - Age,Québécois,4925,820,4110,0.8345
+Vancouver,First generation,Total - Age,Québécois,110,0,105,0.9545
+Vancouver,Second generation,Total - Age,Québécois,490,15,470,0.9592
+Vancouver,Third generation or more,Total - Age,Québécois,1875,505,1375,0.7333
+Vancouver,Total - Generation status,Total - Age,Québécois,2475,530,1950,0.7879
+Winnipeg,First generation,Total - Age,Québécois,0,0,0,
+Winnipeg,Second generation,Total - Age,Québécois,85,0,85,1.0
+Winnipeg,Third generation or more,Total - Age,Québécois,765,140,630,0.8235
+Winnipeg,Total - Generation status,Total - Age,Québécois,855,140,720,0.8421
+Calgary,First generation,Total - Age,Taiwanese,1535,1150,385,0.2508
+Calgary,Second generation,Total - Age,Taiwanese,625,205,425,0.68
+Calgary,Third generation or more,Total - Age,Taiwanese,75,0,70,0.9333
+Calgary,Total - Generation status,Total - Age,Taiwanese,2240,1360,875,0.3906
+Canada,First generation,Total - Age,Taiwanese,48530,37900,10630,0.219
+Canada,Second generation,Total - Age,Taiwanese,14405,5550,8855,0.6147
+Canada,Third generation or more,Total - Age,Taiwanese,1085,85,995,0.9171
+Canada,Total - Generation status,Total - Age,Taiwanese,64020,43535,20485,0.32
+Edmonton,First generation,Total - Age,Taiwanese,745,565,185,0.2483
+Edmonton,Second generation,Total - Age,Taiwanese,325,100,225,0.6923
+Edmonton,Third generation or more,Total - Age,Taiwanese,50,0,50,1.0
+Edmonton,Total - Generation status,Total - Age,Taiwanese,1125,665,460,0.4089
+Montreal,First generation,Total - Age,Taiwanese,2285,1810,470,0.2057
+Montreal,Second generation,Total - Age,Taiwanese,915,245,670,0.7322
+Montreal,Third generation or more,Total - Age,Taiwanese,50,0,50,1.0
+Montreal,Total - Generation status,Total - Age,Taiwanese,3250,2060,1190,0.3662
+Ottawa-Gatineau,First generation,Total - Age,Taiwanese,865,630,240,0.2775
+Ottawa-Gatineau,Second generation,Total - Age,Taiwanese,445,95,350,0.7865
+Ottawa-Gatineau,Third generation or more,Total - Age,Taiwanese,70,10,65,0.9286
+Ottawa-Gatineau,Total - Generation status,Total - Age,Taiwanese,1380,735,650,0.471
+Toronto,First generation,Total - Age,Taiwanese,10025,7520,2500,0.2494
+Toronto,Second generation,Total - Age,Taiwanese,3745,1330,2410,0.6435
+Toronto,Third generation or more,Total - Age,Taiwanese,390,45,345,0.8846
+Toronto,Total - Generation status,Total - Age,Taiwanese,14160,8895,5265,0.3718
+Vancouver,First generation,Total - Age,Taiwanese,28535,22920,5615,0.1968
+Vancouver,Second generation,Total - Age,Taiwanese,6625,3140,3485,0.526
+Vancouver,Third generation or more,Total - Age,Taiwanese,265,10,255,0.9623
+Vancouver,Total - Generation status,Total - Age,Taiwanese,35425,26070,9355,0.2641
+Winnipeg,First generation,Total - Age,Taiwanese,290,205,85,0.2931
+Winnipeg,Second generation,Total - Age,Taiwanese,75,30,50,0.6667
+Winnipeg,Third generation or more,Total - Age,Taiwanese,15,0,15,1.0
+Winnipeg,Total - Generation status,Total - Age,Taiwanese,385,235,150,0.3896
+Calgary,First generation,Total - Age,Total - Ethnic or cultural origin,504270,419100,85175,0.1689
+Calgary,Second generation,Total - Age,Total - Ethnic or cultural origin,313295,185625,127670,0.4075
+Calgary,Third generation or more,Total - Age,Total - Ethnic or cultural origin,647605,254525,393085,0.607
+Calgary,Total - Generation status,Total - Age,Total - Ethnic or cultural origin,1465175,859245,605930,0.4136
+Canada,First generation,Total - Age,Total - Ethnic or cultural origin,9606600,7948850,1657745,0.1726
+Canada,Second generation,Total - Age,Total - Ethnic or cultural origin,6393310,3802280,2591030,0.4053
+Canada,Third generation or more,Total - Age,Total - Ethnic or cultural origin,20328570,11674875,8653690,0.4257
+Canada,Total - Generation status,Total - Age,Total - Ethnic or cultural origin,36328475,23426005,12902470,0.3552
+Edmonton,First generation,Total - Age,Total - Ethnic or cultural origin,401120,336875,64240,0.1602
+Edmonton,Second generation,Total - Age,Total - Ethnic or cultural origin,278005,164525,113485,0.4082
+Edmonton,Third generation or more,Total - Age,Total - Ethnic or cultural origin,718630,284500,434125,0.6041
+Edmonton,Total - Generation status,Total - Age,Total - Ethnic or cultural origin,1397750,785905,611850,0.4377
+Montreal,First generation,Total - Age,Total - Ethnic or cultural origin,1221425,1019215,202215,0.1656
+Montreal,Second generation,Total - Age,Total - Ethnic or cultural origin,721355,472085,249275,0.3456
+Montreal,Third generation or more,Total - Age,Total - Ethnic or cultural origin,2263670,1771645,492025,0.2174
+Montreal,Total - Generation status,Total - Age,Total - Ethnic or cultural origin,4206455,3262940,943515,0.2243
+Ottawa-Gatineau,First generation,Total - Age,Total - Ethnic or cultural origin,367930,292125,75810,0.206
+Ottawa-Gatineau,Second generation,Total - Age,Total - Ethnic or cultural origin,258420,137815,120605,0.4667
+Ottawa-Gatineau,Third generation or more,Total - Age,Total - Ethnic or cultural origin,838145,439215,398930,0.476
+Ottawa-Gatineau,Total - Generation status,Total - Age,Total - Ethnic or cultural origin,1464495,869150,595345,0.4065
+Toronto,First generation,Total - Age,Total - Ethnic or cultural origin,3172330,2679150,493175,0.1555
+Toronto,Second generation,Total - Age,Total - Ethnic or cultural origin,1721285,1147940,573345,0.3331
+Toronto,Third generation or more,Total - Age,Total - Ethnic or cultural origin,1249265,533665,715605,0.5728
+Toronto,Total - Generation status,Total - Age,Total - Ethnic or cultural origin,6142880,4360750,1782130,0.2901
+Vancouver,First generation,Total - Age,Total - Ethnic or cultural origin,1256395,1064695,191695,0.1526
+Vancouver,Second generation,Total - Age,Total - Ethnic or cultural origin,632460,386265,246195,0.3893
+Vancouver,Third generation or more,Total - Age,Total - Ethnic or cultural origin,718155,266855,451300,0.6284
+Vancouver,Total - Generation status,Total - Age,Total - Ethnic or cultural origin,2607015,1717815,889195,0.3411
+Winnipeg,First generation,Total - Age,Total - Ethnic or cultural origin,244190,205610,38575,0.158
+Winnipeg,Second generation,Total - Age,Total - Ethnic or cultural origin,144605,83310,61295,0.4239
+Winnipeg,Third generation or more,Total - Age,Total - Ethnic or cultural origin,430925,166090,264830,0.6146
+Winnipeg,Total - Generation status,Total - Age,Total - Ethnic or cultural origin,819715,455015,364705,0.4449
+Calgary,First generation,Total - Age,Vietnamese,12965,10285,2675,0.2063
+Calgary,Second generation,Total - Age,Vietnamese,8740,4680,4060,0.4645
+Calgary,Third generation or more,Total - Age,Vietnamese,890,110,785,0.882
+Calgary,Total - Generation status,Total - Age,Vietnamese,22595,15075,7520,0.3328
+Canada,First generation,Total - Age,Vietnamese,163960,135635,28325,0.1728
+Canada,Second generation,Total - Age,Vietnamese,101220,55825,45400,0.4485
+Canada,Third generation or more,Total - Age,Vietnamese,10345,2125,8220,0.7946
+Canada,Total - Generation status,Total - Age,Vietnamese,275525,193585,81945,0.2974
+Edmonton,First generation,Total - Age,Vietnamese,8525,6710,1820,0.2135
+Edmonton,Second generation,Total - Age,Vietnamese,5870,2885,2990,0.5094
+Edmonton,Third generation or more,Total - Age,Vietnamese,680,100,580,0.8529
+Edmonton,Total - Generation status,Total - Age,Vietnamese,15075,9695,5385,0.3572
+Montreal,First generation,Total - Age,Vietnamese,24075,20350,3725,0.1547
+Montreal,Second generation,Total - Age,Vietnamese,14775,8885,5895,0.399
+Montreal,Third generation or more,Total - Age,Vietnamese,1840,300,1535,0.8342
+Montreal,Total - Generation status,Total - Age,Vietnamese,40690,29535,11160,0.2743
+Ottawa-Gatineau,First generation,Total - Age,Vietnamese,6575,5570,1010,0.1536
+Ottawa-Gatineau,Second generation,Total - Age,Vietnamese,4190,2255,1935,0.4618
+Ottawa-Gatineau,Third generation or more,Total - Age,Vietnamese,405,85,320,0.7901
+Ottawa-Gatineau,Total - Generation status,Total - Age,Vietnamese,11170,7905,3260,0.2919
+Toronto,First generation,Total - Age,Vietnamese,49730,39870,9860,0.1983
+Toronto,Second generation,Total - Age,Vietnamese,30485,16370,14120,0.4632
+Toronto,Third generation or more,Total - Age,Vietnamese,2010,505,1500,0.7463
+Toronto,Total - Generation status,Total - Age,Vietnamese,82225,56745,25480,0.3099
+Vancouver,First generation,Total - Age,Vietnamese,25015,20590,4425,0.1769
+Vancouver,Second generation,Total - Age,Vietnamese,16170,9170,7000,0.4329
+Vancouver,Third generation or more,Total - Age,Vietnamese,1510,415,1090,0.7219
+Vancouver,Total - Generation status,Total - Age,Vietnamese,42695,30175,12520,0.2932
+Winnipeg,First generation,Total - Age,Vietnamese,4280,3750,530,0.1238
+Winnipeg,Second generation,Total - Age,Vietnamese,2180,1115,1065,0.4885
+Winnipeg,Third generation or more,Total - Age,Vietnamese,460,85,380,0.8261
+Winnipeg,Total - Generation status,Total - Age,Vietnamese,6920,4945,1975,0.2854
