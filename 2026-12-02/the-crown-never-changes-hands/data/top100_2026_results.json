@@ -1,0 +1,124 @@
+{
+  "n": 100,
+  "n_new_entries": 12,
+  "n_reentries": 3,
+  "retention_rate": 0.85,
+  "new_entries": [
+    "Josh Baker",
+    "Mahmut Orhan",
+    "Ben Nicky",
+    "Joseph Capriati",
+    "Wade",
+    "Shimza",
+    "Padre Guilherme",
+    "Sonny Fodera",
+    "Cloonee",
+    "Prospa",
+    "\u00a5\u00d8U$UK\u20ac \u00a5UK1MAT$U",
+    "KI/KI"
+  ],
+  "reentries": [
+    "Illenium",
+    "Mosimann",
+    "MATTN"
+  ],
+  "mean_abs_move_returning": 8.764705882352942,
+  "median_abs_move_returning": 7.0,
+  "biggest_climbers": [
+    {
+      "rank_2026": 24,
+      "artist": "John Summit",
+      "rank_2025": 46.0,
+      "move": 22.0
+    },
+    {
+      "rank_2026": 55,
+      "artist": "Mau P",
+      "rank_2025": 77.0,
+      "move": 22.0
+    },
+    {
+      "rank_2026": 59,
+      "artist": "CHRIS STASSY",
+      "rank_2025": 81.0,
+      "move": 22.0
+    },
+    {
+      "rank_2026": 50,
+      "artist": "GORDO",
+      "rank_2025": 68.0,
+      "move": 18.0
+    },
+    {
+      "rank_2026": 16,
+      "artist": "Fred again..",
+      "rank_2025": 33.0,
+      "move": 17.0
+    }
+  ],
+  "biggest_fallers": [
+    {
+      "rank_2026": 71,
+      "artist": "Vini Vici",
+      "rank_2025": 32.0,
+      "move": -39.0
+    },
+    {
+      "rank_2026": 76,
+      "artist": "Quintino",
+      "rank_2025": 47.0,
+      "move": -29.0
+    },
+    {
+      "rank_2026": 87,
+      "artist": "Above & Beyond",
+      "rank_2025": 61.0,
+      "move": -26.0
+    },
+    {
+      "rank_2026": 62,
+      "artist": "Eric Prydz",
+      "rank_2025": 37.0,
+      "move": -25.0
+    },
+    {
+      "rank_2026": 81,
+      "artist": "Deborah De Luca",
+      "rank_2025": 60.0,
+      "move": -21.0
+    }
+  ],
+  "top10_names_retained": 9,
+  "top10_2026_new_names": [
+    "Vintage Culture"
+  ],
+  "top10_2026_dropped_names": [
+    "Afrojack"
+  ],
+  "dutch_in_top100": 17,
+  "dutch_share_top100": 0.17,
+  "dutch_in_top10": 2,
+  "dutch_in_top20": 5,
+  "dutch_in_top50": 10,
+  "dutch_names": [
+    "Martin Garrix",
+    "Armin Van Buuren",
+    "Don Diablo",
+    "Afrojack",
+    "W&W",
+    "Ti\u00ebsto",
+    "Nicky Romero",
+    "Hardwell",
+    "Oliver Heldens",
+    "R3hab",
+    "Maddix",
+    "Bassjackers",
+    "Quintino",
+    "Lucas & Steve",
+    "Ferry Corsten",
+    "Nils van Zandt",
+    "DubVision"
+  ],
+  "dutch_mean_move": -6.470588235294118,
+  "nondutch_mean_move": -0.8382352941176471
+}

@@ -1,0 +1,95 @@
+{
+  "n": 145,
+  "base_rate_return": 0.8344827586206897,
+  "n_artists": 24,
+  "gb_auc_cv": 0.8240358126721764,
+  "gb_accuracy_cv": 0.8206896551724138,
+  "gb_permutation_importance": {
+    "rank": 0.153,
+    "ever_no1_so_far": 0.046,
+    "years_in_top5_so_far": 0.042,
+    "rank_change": 0.025,
+    "dutch": 0.016,
+    "tenure_so_far": 0.016,
+    "modern_era": 0.008,
+    "debut": 0.0
+  },
+  "lr_auc_cv": 0.8364325068870523,
+  "lr_coefs": {
+    "rank": -1.714,
+    "years_in_top5_so_far": -0.359,
+    "tenure_so_far": 0.38,
+    "ever_no1_so_far": -0.233,
+    "rank_change": 0.089,
+    "debut": -0.164,
+    "dutch": 0.426,
+    "modern_era": 0.319
+  },
+  "return_rate_rank1": {
+    "n": 29,
+    "rate": 1.0
+  },
+  "return_rate_rank5": {
+    "n": 29,
+    "rate": 0.4482758620689655
+  },
+  "return_rate_tenure_ge5": {
+    "n": 69,
+    "rate": 0.8985507246376812
+  },
+  "return_rate_tenure_le1": {
+    "n": 28,
+    "rate": 0.6428571428571429
+  },
+  "return_rate_debut": {
+    "n": 28,
+    "rate": 0.6428571428571429
+  },
+  "return_rate_non_debut": {
+    "n": 117,
+    "rate": 0.8803418803418803
+  },
+  "return_rate_ever_no1": {
+    "n": 96,
+    "rate": 0.875
+  },
+  "return_rate_never_no1": {
+    "n": 49,
+    "rate": 0.7551020408163265
+  },
+  "return_rate_modern_era": {
+    "n": 80,
+    "rate": 0.875
+  },
+  "return_rate_early_era": {
+    "n": 65,
+    "rate": 0.7846153846153846
+  },
+  "p_return_2027_for_2026_top5": [
+    {
+      "artist": "Alok",
+      "rank_2026": 4,
+      "p_return_2027": 0.99
+    },
+    {
+      "artist": "Anyma",
+      "rank_2026": 3,
+      "p_return_2027": 0.74
+    },
+    {
+      "artist": "David Guetta",
+      "rank_2026": 1,
+      "p_return_2027": 1.0
+    },
+    {
+      "artist": "Dimitri Vegas & Like Mike",
+      "rank_2026": 5,
+      "p_return_2027": 0.77
+    },
+    {
+      "artist": "Martin Garrix",
+      "rank_2026": 2,
+      "p_return_2027": 1.0
+    }
+  ]
+}

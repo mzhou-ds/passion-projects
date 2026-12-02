@@ -1,0 +1,706 @@
+{
+  "main": {
+    "n_tracks": 100,
+    "n_distinct_artists": 168,
+    "artist_slots": 192,
+    "top_artist": [
+      "HUGEL",
+      4
+    ],
+    "top3_artist_slots_share": 0.052083333333333336,
+    "artist_hhi": 68.0,
+    "n_distinct_labels": 72,
+    "top_label": [
+      "LTF Records",
+      5
+    ],
+    "top3_label_share": 0.12,
+    "label_hhi": 182.0,
+    "top_labels": {
+      "LTF Records": 5,
+      "tszr": 4,
+      "Make The Girls Dance Records": 3,
+      "Experts Only": 3,
+      "Disorder": 3
+    },
+    "median_bpm": 130.0,
+    "bpm_124_136_share": 0.87,
+    "minor_key_share": 0.62,
+    "median_length_sec": 320.5,
+    "median_age_days": 26.0,
+    "share_lt_30d": 0.54,
+    "share_gt_1y": 0.03,
+    "oldest": [
+      "Music Sounds Better With You Original Mix",
+      "2019-06-28"
+    ],
+    "genre_mix": {
+      "House": 28,
+      "Tech House": 17,
+      "Dance / Pop": 9,
+      "Indie Tech": 8,
+      "Melodic House & Techno": 6,
+      "Deep House": 4,
+      "Dubstep": 4,
+      "Minimal / Deep Tech": 3,
+      "Indie Dance": 3,
+      "Afro House": 3,
+      "Mainstage": 3,
+      "UK Garage / Bassline": 3,
+      "Drum & Bass": 2,
+      "Techno (Peak Time / Driving)": 2,
+      "Progressive House": 2,
+      "Funky House": 1,
+      "Bass House": 1,
+      "Nu Disco / Disco": 1
+    },
+    "top_artists": {
+      "HUGEL": 4,
+      "Prospa": 3,
+      "Kolter": 3,
+      "Subtronics": 3,
+      "Riton": 2,
+      "RSquared": 2,
+      "Beave": 2,
+      "Kettama": 2
+    }
+  },
+  "techno": {
+    "n_tracks": 100,
+    "n_distinct_artists": 112,
+    "artist_slots": 161,
+    "top_artist": [
+      "Adam Beyer",
+      9
+    ],
+    "top3_artist_slots_share": 0.11801242236024845,
+    "artist_hhi": 142.0,
+    "n_distinct_labels": 48,
+    "top_label": [
+      "Drumcode",
+      29
+    ],
+    "top3_label_share": 0.39,
+    "label_hhi": 1000.0,
+    "top_labels": {
+      "Drumcode": 29,
+      "Arcane Music": 5,
+      "KOSMOS": 5,
+      "KNTXT": 4,
+      "TAKEOFF": 4
+    },
+    "median_bpm": 133.5,
+    "bpm_124_136_share": 0.7,
+    "minor_key_share": 0.21,
+    "median_length_sec": 330.0,
+    "median_age_days": 26.0,
+    "share_lt_30d": 0.58,
+    "share_gt_1y": 0.06,
+    "oldest": [
+      "Something For Myself Original Mix",
+      "2008-11-21"
+    ],
+    "genre_mix": null,
+    "top_artists": {
+      "Adam Beyer": 9,
+      "Victor Ruiz": 6,
+      "Charlotte de Witte": 4,
+      "Mark Reeve": 4,
+      "Space 92": 4,
+      "Oliver Huntemann": 4,
+      "Joseph Capriati": 3,
+      "Nico Banfi": 3
+    }
+  },
+  "house": {
+    "n_tracks": 100,
+    "n_distinct_artists": 134,
+    "artist_slots": 169,
+    "top_artist": [
+      "Mellizos",
+      4
+    ],
+    "top3_artist_slots_share": 0.0650887573964497,
+    "artist_hhi": 92.0,
+    "n_distinct_labels": 67,
+    "top_label": [
+      "LTF Records",
+      12
+    ],
+    "top3_label_share": 0.23,
+    "label_hhi": 324.0,
+    "top_labels": {
+      "LTF Records": 12,
+      "Defected": 6,
+      "Toolroom": 5,
+      "Lapsus Music": 4,
+      "Cecille": 4
+    },
+    "median_bpm": 129.0,
+    "bpm_124_136_share": 0.95,
+    "minor_key_share": 0.82,
+    "median_length_sec": 347.0,
+    "median_age_days": 47.0,
+    "share_lt_30d": 0.4,
+    "share_gt_1y": 0.15,
+    "oldest": [
+      "Stupidisco Original Mix",
+      "2004-02-09"
+    ],
+    "genre_mix": null,
+    "top_artists": {
+      "Mellizos": 4,
+      "FIRZA": 4,
+      "Prospa": 3,
+      "Wh0": 3,
+      "Franky Rizardo": 3,
+      "Rool\u00e9h": 3,
+      "Supernova": 3,
+      "CASSIMM": 3
+    }
+  },
+  "main_overlap_djmag2026": {
+    "n_beatport_artists": 168,
+    "in_djmag_top100_2026": [
+      "artbat",
+      "charlotte de witte",
+      "chris stassy",
+      "cloonee",
+      "david guetta",
+      "dom dolla",
+      "hugel",
+      "john summit",
+      "joseph capriati",
+      "mau p",
+      "miss monique",
+      "pawsa",
+      "prospa",
+      "solomun",
+      "tiesto",
+      "wade"
+    ],
+    "n_in_djmag_top100_2026": 16
+  },
+  "main_overlap_roster_alltime": {
+    "in_alltime_top5_roster": [
+      "david guetta",
+      "dimitri vegas",
+      "paul oakenfold",
+      "tiesto"
+    ],
+    "n_in_alltime_top5_roster": 4
+  },
+  "techno_overlap_djmag2026": {
+    "n_beatport_artists": 112,
+    "in_djmag_top100_2026": [
+      "amelie lens",
+      "armin van buuren",
+      "boris brejcha",
+      "charlotte de witte",
+      "joseph capriati"
+    ],
+    "n_in_djmag_top100_2026": 5
+  },
+  "techno_overlap_roster_alltime": {
+    "in_alltime_top5_roster": [
+      "armin van buuren",
+      "john digweed"
+    ],
+    "n_in_alltime_top5_roster": 2
+  },
+  "house_overlap_djmag2026": {
+    "n_beatport_artists": 134,
+    "in_djmag_top100_2026": [
+      "chris stassy",
+      "cloonee",
+      "fisher",
+      "hugel",
+      "joseph capriati",
+      "josh baker",
+      "marlon hoffstadt",
+      "mochakk",
+      "pawsa",
+      "prospa"
+    ],
+    "n_in_djmag_top100_2026": 10
+  },
+  "house_overlap_roster_alltime": {
+    "in_alltime_top5_roster": [
+      "paul oakenfold"
+    ],
+    "n_in_alltime_top5_roster": 1
+  },
+  "all_charts_overlap": {
+    "n_distinct_artists_all_charts": 354,
+    "in_djmag_top100_2026": [
+      "amelie lens",
+      "armin van buuren",
+      "artbat",
+      "boris brejcha",
+      "charlotte de witte",
+      "chris stassy",
+      "cloonee",
+      "david guetta",
+      "dom dolla",
+      "fisher",
+      "hugel",
+      "john summit",
+      "joseph capriati",
+      "josh baker",
+      "marlon hoffstadt",
+      "mau p",
+      "miss monique",
+      "mochakk",
+      "pawsa",
+      "prospa",
+      "solomun",
+      "tiesto",
+      "wade"
+    ],
+    "n_in_djmag_top100_2026": 23,
+    "in_alltime_top5_roster": [
+      "armin van buuren",
+      "david guetta",
+      "dimitri vegas",
+      "john digweed",
+      "paul oakenfold",
+      "tiesto"
+    ],
+    "n_in_alltime_top5_roster": 6,
+    "n_alltime_roster_total": 25
+  },
+  "artists_in_multiple_charts": {
+    "kid enigma": 2,
+    "rampa": 2,
+    "jaden thompson": 2,
+    "cloonee": 2,
+    "anotr": 2,
+    "trace": 2,
+    "firza": 2,
+    "hugel": 2,
+    "james brown": 2,
+    "prospa": 2,
+    "sam frandisco": 2,
+    "dennis quin": 2,
+    "riton": 2,
+    "crystal waters": 2,
+    "george morel": 2,
+    "job de jong": 2,
+    "chris lorenzo": 2,
+    "green velvet": 2,
+    "victor ruiz": 2,
+    "franky rizardo": 2,
+    "interplanetary criminal": 2,
+    "mellizos": 2,
+    "kerri chandler": 2,
+    "route 94": 2,
+    "chromeo": 2,
+    "hngt": 2,
+    "joseph capriati": 3,
+    "mark knight": 2,
+    "chris stassy": 2,
+    "junior jack": 2,
+    "rohan pinnock hamilton": 2,
+    "julian fijma": 2,
+    "ruze": 2,
+    "idemi": 2,
+    "stardust": 2,
+    "troy denari": 2,
+    "paul oakenfold": 2,
+    "kolter": 2,
+    "charlotte de witte": 2,
+    "disla": 2,
+    "reboot": 2,
+    "beave": 2,
+    "tommy phillips": 2,
+    "snoop dogg": 2,
+    "danis": 2,
+    "josh wink": 2,
+    "tristan henry": 2,
+    "nava null": 2,
+    "carloh": 2,
+    "james hurr": 2,
+    "stefan meser": 2,
+    "hills": 2,
+    "elvis guetta": 2,
+    "wh0": 2,
+    "pawsa": 2,
+    "grace": 2,
+    "kettama": 2,
+    "54 ultra": 2,
+    "nafe smallz": 2
+  },
+  "turnover_11d": {
+    "n_nov21_titles": 99,
+    "still_in_top100_dec02": 64,
+    "retention": 0.6464646464646465,
+    "dropped_titles": [
+      "4get the girl",
+      "conjure dreams",
+      "from the south coast mate",
+      "ghost dance",
+      "gimme a beat",
+      "gotta be cool",
+      "hey dj",
+      "i just can t get",
+      "i want your soul",
+      "keep up",
+      "landlords nightmare",
+      "last time",
+      "like that",
+      "little more body action",
+      "miss this",
+      "movin",
+      "my life is a disco in the mix",
+      "need i say more",
+      "never stop",
+      "on the edge",
+      "out of sight out of mind",
+      "password",
+      "perroo",
+      "pleasure from the bass",
+      "reason why",
+      "ripz from da bong",
+      "ritmo",
+      "running out",
+      "she can love u",
+      "shine",
+      "so good",
+      "tell me",
+      "thunder love",
+      "when u were mine",
+      "when we re dancing"
+    ],
+    "median_abs_rank_move_survivors": 10.0,
+    "survivors": [
+      {
+        "rank_nov21": 4,
+        "rank_dec02": 2,
+        "title": "Street Player"
+      },
+      {
+        "rank_nov21": 2,
+        "rank_dec02": 3,
+        "title": "The Boss"
+      },
+      {
+        "rank_nov21": 1,
+        "rank_dec02": 4,
+        "title": "So Fly"
+      },
+      {
+        "rank_nov21": 10,
+        "rank_dec02": 6,
+        "title": "Flashing Lights"
+      },
+      {
+        "rank_nov21": 6,
+        "rank_dec02": 8,
+        "title": "F.D.A.U."
+      },
+      {
+        "rank_nov21": 7,
+        "rank_dec02": 9,
+        "title": "Fancy Footwork"
+      },
+      {
+        "rank_nov21": 3,
+        "rank_dec02": 10,
+        "title": "Not Over Yet (Grace Paul Oakenfold vs Julian Fijma)"
+      },
+      {
+        "rank_nov21": 5,
+        "rank_dec02": 12,
+        "title": "DANGER DANGER"
+      },
+      {
+        "rank_nov21": 15,
+        "rank_dec02": 14,
+        "title": "Feelings"
+      },
+      {
+        "rank_nov21": 18,
+        "rank_dec02": 15,
+        "title": "Movin' To The Sun"
+      },
+      {
+        "rank_nov21": 21,
+        "rank_dec02": 17,
+        "title": "Just A Little Bit More"
+      },
+      {
+        "rank_nov21": 8,
+        "rank_dec02": 19,
+        "title": "Zoolander"
+      },
+      {
+        "rank_nov21": 13,
+        "rank_dec02": 21,
+        "title": "Think of You"
+      },
+      {
+        "rank_nov21": 24,
+        "rank_dec02": 22,
+        "title": "Free Your Mind"
+      },
+      {
+        "rank_nov21": 28,
+        "rank_dec02": 23,
+        "title": "Talk To You"
+      },
+      {
+        "rank_nov21": 22,
+        "rank_dec02": 24,
+        "title": "1997"
+      },
+      {
+        "rank_nov21": 30,
+        "rank_dec02": 26,
+        "title": "Shinjuku"
+      },
+      {
+        "rank_nov21": 12,
+        "rank_dec02": 27,
+        "title": "Clown Shoes"
+      },
+      {
+        "rank_nov21": 9,
+        "rank_dec02": 29,
+        "title": "H.O.U.S.E"
+      },
+      {
+        "rank_nov21": 40,
+        "rank_dec02": 30,
+        "title": "Rinse & Repeat"
+      },
+      {
+        "rank_nov21": 43,
+        "rank_dec02": 31,
+        "title": "Ooo La La"
+      },
+      {
+        "rank_nov21": 25,
+        "rank_dec02": 32,
+        "title": "Can I Ride"
+      },
+      {
+        "rank_nov21": 20,
+        "rank_dec02": 35,
+        "title": "Sambei"
+      },
+      {
+        "rank_nov21": 17,
+        "rank_dec02": 36,
+        "title": "2026 Girls"
+      },
+      {
+        "rank_nov21": 32,
+        "rank_dec02": 37,
+        "title": "Looking For You"
+      },
+      {
+        "rank_nov21": 23,
+        "rank_dec02": 38,
+        "title": "BbY WOW"
+      },
+      {
+        "rank_nov21": 98,
+        "rank_dec02": 40,
+        "title": "Freaky Baby"
+      },
+      {
+        "rank_nov21": 31,
+        "rank_dec02": 41,
+        "title": "Gimme Dat"
+      },
+      {
+        "rank_nov21": 49,
+        "rank_dec02": 42,
+        "title": "Trapped"
+      },
+      {
+        "rank_nov21": 39,
+        "rank_dec02": 43,
+        "title": "Jamaican (Bam Bam)"
+      },
+      {
+        "rank_nov21": 50,
+        "rank_dec02": 44,
+        "title": "What's So Funny"
+      },
+      {
+        "rank_nov21": 52,
+        "rank_dec02": 45,
+        "title": "Never Leave U"
+      },
+      {
+        "rank_nov21": 19,
+        "rank_dec02": 46,
+        "title": "Notorious Thugs (feat. Bone Thugs-n-Harmony)"
+      },
+      {
+        "rank_nov21": 37,
+        "rank_dec02": 47,
+        "title": "How Ya Feelin'"
+      },
+      {
+        "rank_nov21": 56,
+        "rank_dec02": 48,
+        "title": "Undertone"
+      },
+      {
+        "rank_nov21": 35,
+        "rank_dec02": 49,
+        "title": "Marido Dansa"
+      },
+      {
+        "rank_nov21": 44,
+        "rank_dec02": 50,
+        "title": "Sun is Shining (Lovelee Dae)"
+      },
+      {
+        "rank_nov21": 53,
+        "rank_dec02": 53,
+        "title": "Disappear"
+      },
+      {
+        "rank_nov21": 36,
+        "rank_dec02": 54,
+        "title": "Good Girl"
+      },
+      {
+        "rank_nov21": 38,
+        "rank_dec02": 57,
+        "title": "Bad Ass"
+      },
+      {
+        "rank_nov21": 92,
+        "rank_dec02": 59,
+        "title": "Azadi (feat. NAVA)"
+      },
+      {
+        "rank_nov21": 27,
+        "rank_dec02": 60,
+        "title": "Saudade"
+      },
+      {
+        "rank_nov21": 51,
+        "rank_dec02": 61,
+        "title": "Tell You Why"
+      },
+      {
+        "rank_nov21": 87,
+        "rank_dec02": 62,
+        "title": "Love Forever (feat. Kuuda)"
+      },
+      {
+        "rank_nov21": 60,
+        "rank_dec02": 63,
+        "title": "Woops"
+      },
+      {
+        "rank_nov21": 45,
+        "rank_dec02": 65,
+        "title": "Burn Me Down"
+      },
+      {
+        "rank_nov21": 75,
+        "rank_dec02": 66,
+        "title": "Music Sounds Better With You"
+      },
+      {
+        "rank_nov21": 48,
+        "rank_dec02": 68,
+        "title": "On 2nite"
+      },
+      {
+        "rank_nov21": 94,
+        "rank_dec02": 70,
+        "title": "All Gas"
+      },
+      {
+        "rank_nov21": 67,
+        "rank_dec02": 71,
+        "title": "Can't Stop"
+      },
+      {
+        "rank_nov21": 29,
+        "rank_dec02": 72,
+        "title": "Takes Me"
+      },
+      {
+        "rank_nov21": 59,
+        "rank_dec02": 73,
+        "title": "PEOPLE IN THE PLACE"
+      },
+      {
+        "rank_nov21": 61,
+        "rank_dec02": 74,
+        "title": "Panteras"
+      },
+      {
+        "rank_nov21": 14,
+        "rank_dec02": 75,
+        "title": "Pressure"
+      },
+      {
+        "rank_nov21": 54,
+        "rank_dec02": 76,
+        "title": "Tripping The Funk"
+      },
+      {
+        "rank_nov21": 76,
+        "rank_dec02": 77,
+        "title": "Pleasures"
+      },
+      {
+        "rank_nov21": 64,
+        "rank_dec02": 79,
+        "title": "Why You Call"
+      },
+      {
+        "rank_nov21": 66,
+        "rank_dec02": 82,
+        "title": "Hey Everybody"
+      },
+      {
+        "rank_nov21": 100,
+        "rank_dec02": 86,
+        "title": "La La Land"
+      },
+      {
+        "rank_nov21": 42,
+        "rank_dec02": 88,
+        "title": "Great"
+      },
+      {
+        "rank_nov21": 47,
+        "rank_dec02": 90,
+        "title": "Capo Blu"
+      },
+      {
+        "rank_nov21": 85,
+        "rank_dec02": 91,
+        "title": "Mi Amor"
+      },
+      {
+        "rank_nov21": 33,
+        "rank_dec02": 94,
+        "title": "Sensation"
+      },
+      {
+        "rank_nov21": 11,
+        "rank_dec02": 95,
+        "title": "Dangerous"
+      }
+    ]
+  },
+  "nov21_vs_dec02": {
+    "nov21_median_bpm": 129.0,
+    "dec02_median_bpm": 130.0,
+    "nov21_bpm_124_136": 0.92,
+    "dec02_bpm_124_136": 0.87,
+    "nov21_minor_share": 0.62,
+    "dec02_minor_share": 0.62
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "years": [
+    1997,
+    2026
+  ],
+  "n_years": 30,
+  "n_slots": 150,
+  "n_distinct_no1": 11,
+  "no1_counts": {
+    "David Guetta": 6,
+    "Armin van Buuren": 5,
+    "Martin Garrix": 5,
+    "Ti\u00ebsto": 3,
+    "Paul Oakenfold": 2,
+    "Paul van Dyk": 2,
+    "Hardwell": 2,
+    "Dimitri Vegas & Like Mike": 2,
+    "Carl Cox": 1,
+    "Sasha": 1,
+    "John Digweed": 1
+  },
+  "no1_reigns": [
+    {
+      "artist": "Armin van Buuren",
+      "start": 2007,
+      "end": 2010,
+      "length": 4
+    },
+    {
+      "artist": "Martin Garrix",
+      "start": 2016,
+      "end": 2018,
+      "length": 3
+    },
+    {
+      "artist": "Ti\u00ebsto",
+      "start": 2002,
+      "end": 2004,
+      "length": 3
+    },
+    {
+      "artist": "David Guetta",
+      "start": 2020,
+      "end": 2021,
+      "length": 2
+    },
+    {
+      "artist": "David Guetta",
+      "start": 2025,
+      "end": 2026,
+      "length": 2
+    },
+    {
+      "artist": "Hardwell",
+      "start": 2013,
+      "end": 2014,
+      "length": 2
+    },
+    {
+      "artist": "Paul Oakenfold",
+      "start": 1998,
+      "end": 1999,
+      "length": 2
+    },
+    {
+      "artist": "Paul van Dyk",
+      "start": 2005,
+      "end": 2006,
+      "length": 2
+    },
+    {
+      "artist": "Armin van Buuren",
+      "start": 2012,
+      "end": 2012,
+      "length": 1
+    },
+    {
+      "artist": "Carl Cox",
+      "start": 1997,
+      "end": 1997,
+      "length": 1
+    },
+    {
+      "artist": "David Guetta",
+      "start": 2011,
+      "end": 2011,
+      "length": 1
+    },
+    {
+      "artist": "David Guetta",
+      "start": 2023,
+      "end": 2023,
+      "length": 1
+    },
+    {
+      "artist": "Dimitri Vegas & Like Mike",
+      "start": 2015,
+      "end": 2015,
+      "length": 1
+    },
+    {
+      "artist": "Dimitri Vegas & Like Mike",
+      "start": 2019,
+      "end": 2019,
+      "length": 1
+    },
+    {
+      "artist": "John Digweed",
+      "start": 2001,
+      "end": 2001,
+      "length": 1
+    },
+    {
+      "artist": "Martin Garrix",
+      "start": 2022,
+      "end": 2022,
+      "length": 1
+    },
+    {
+      "artist": "Martin Garrix",
+      "start": 2024,
+      "end": 2024,
+      "length": 1
+    },
+    {
+      "artist": "Sasha",
+      "start": 2000,
+      "end": 2000,
+      "length": 1
+    }
+  ],
+  "longest_no1_reign": {
+    "artist": "Armin van Buuren",
+    "start": 2007,
+    "end": 2010,
+    "length": 4
+  },
+  "churn_by_year": [
+    {
+      "year": 1998,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 1999,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2000,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2001,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2002,
+      "new": 2,
+      "churn": 0.4
+    },
+    {
+      "year": 2003,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2004,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2005,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2006,
+      "new": 2,
+      "churn": 0.4
+    },
+    {
+      "year": 2007,
+      "new": 2,
+      "churn": 0.4
+    },
+    {
+      "year": 2008,
+      "new": 2,
+      "churn": 0.4
+    },
+    {
+      "year": 2009,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2010,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2011,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2012,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2013,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2014,
+      "new": 2,
+      "churn": 0.4
+    },
+    {
+      "year": 2015,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2016,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2017,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2018,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2019,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2020,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2021,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2022,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2023,
+      "new": 0,
+      "churn": 0.0
+    },
+    {
+      "year": 2024,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2025,
+      "new": 1,
+      "churn": 0.2
+    },
+    {
+      "year": 2026,
+      "new": 1,
+      "churn": 0.2
+    }
+  ],
+  "mean_churn": 0.16551724137931037,
+  "mean_churn_1998_2009": 0.21666666666666667,
+  "mean_churn_2010_2026": 0.12941176470588237,
+  "years_with_zero_churn": [
+    2003,
+    2005,
+    2009,
+    2011,
+    2015,
+    2016,
+    2017,
+    2021,
+    2022,
+    2023
+  ],
+  "years_with_churn_ge_3": [],
+  "years_in_top5": {
+    "Armin van Buuren": 23,
+    "Ti\u00ebsto": 16,
+    "David Guetta": 15,
+    "Dimitri Vegas & Like Mike": 13,
+    "Martin Garrix": 13,
+    "Paul van Dyk": 11,
+    "Sasha": 10,
+    "Alok": 7,
+    "Hardwell": 6,
+    "Paul Oakenfold": 5,
+    "John Digweed": 5,
+    "Above & Beyond": 4,
+    "Carl Cox": 4,
+    "Judge Jules": 3,
+    "deadmau5": 3,
+    "Avicii": 2,
+    "Ferry Corsten": 2,
+    "Danny Tenaglia": 1,
+    "DJ Dan": 1,
+    "Christopher Lawrence": 1,
+    "Anyma": 1,
+    "Marshmello": 1,
+    "Pete Tong": 1,
+    "Timmy Trumpet": 1,
+    "Tony De Vit": 1
+  },
+  "median_years_in_top5": 4.0,
+  "n_spells": 29,
+  "median_spell": 3.0,
+  "mean_spell": 5.172413793103448,
+  "longest_spells": [
+    {
+      "artist": "Armin van Buuren",
+      "start": 2002,
+      "end": 2023,
+      "length": 22
+    },
+    {
+      "artist": "Ti\u00ebsto",
+      "start": 2002,
+      "end": 2017,
+      "length": 16
+    },
+    {
+      "artist": "Dimitri Vegas & Like Mike",
+      "start": 2014,
+      "end": 2026,
+      "length": 13
+    },
+    {
+      "artist": "Martin Garrix",
+      "start": 2014,
+      "end": 2026,
+      "length": 13
+    },
+    {
+      "artist": "Paul van Dyk",
+      "start": 1999,
+      "end": 2009,
+      "length": 11
+    },
+    {
+      "artist": "Sasha",
+      "start": 1997,
+      "end": 2005,
+      "length": 9
+    },
+    {
+      "artist": "David Guetta",
+      "start": 2018,
+      "end": 2026,
+      "length": 9
+    },
+    {
+      "artist": "Alok",
+      "start": 2020,
+      "end": 2026,
+      "length": 7
+    }
+  ],
+  "one_year_spells": 11,
+  "spells_ge_10y": 5,
+  "distinct_artists_top5": 25,
+  "top3_artists_slot_share": 0.36,
+  "top5_artists_slot_share": 0.5333333333333333,
+  "artist_slot_counts": {
+    "Armin van Buuren": 23,
+    "Ti\u00ebsto": 16,
+    "David Guetta": 15,
+    "Dimitri Vegas & Like Mike": 13,
+    "Martin Garrix": 13,
+    "Paul van Dyk": 11,
+    "Sasha": 10,
+    "Alok": 7,
+    "Hardwell": 6,
+    "Paul Oakenfold": 5,
+    "John Digweed": 5,
+    "Carl Cox": 4,
+    "Above & Beyond": 4,
+    "Judge Jules": 3,
+    "deadmau5": 3,
+    "Ferry Corsten": 2,
+    "Avicii": 2,
+    "Tony De Vit": 1,
+    "Pete Tong": 1,
+    "Danny Tenaglia": 1,
+    "Christopher Lawrence": 1,
+    "DJ Dan": 1,
+    "Marshmello": 1,
+    "Timmy Trumpet": 1,
+    "Anyma": 1
+  },
+  "slots_by_country": {
+    "Netherlands": 60,
+    "United Kingdom": 33,
+    "France": 15,
+    "Belgium": 13,
+    "Germany": 11,
+    "Brazil": 7,
+    "United States": 4,
+    "Canada": 3,
+    "Sweden": 2,
+    "Australia": 1,
+    "Italy": 1
+  },
+  "slots_by_country_1997_2009": {
+    "United Kingdom": 31,
+    "Netherlands": 18,
+    "Germany": 11,
+    "United States": 3,
+    "France": 2
+  },
+  "n_countries_1997_2009": 5,
+  "slots_by_country_2010_2026": {
+    "Netherlands": 42,
+    "Belgium": 13,
+    "France": 13,
+    "Brazil": 7,
+    "Canada": 3,
+    "United Kingdom": 2,
+    "Sweden": 2,
+    "Australia": 1,
+    "Italy": 1,
+    "United States": 1
+  },
+  "n_countries_2010_2026": 10,
+  "dutch_slots_by_year": {
+    "2002": 2,
+    "2003": 2,
+    "2004": 3,
+    "2005": 3,
+    "2006": 2,
+    "2007": 2,
+    "2008": 2,
+    "2009": 2,
+    "2010": 2,
+    "2011": 2,
+    "2012": 2,
+    "2013": 3,
+    "2014": 4,
+    "2015": 4,
+    "2016": 4,
+    "2017": 4,
+    "2018": 3,
+    "2019": 2,
+    "2020": 2,
+    "2021": 2,
+    "2022": 2,
+    "2023": 2,
+    "2024": 1,
+    "2025": 2,
+    "2026": 1
+  },
+  "dutch_share_all": 0.4,
+  "dutch_share_1997_2009": 0.27692307692307694,
+  "dutch_share_2010_2026": 0.49411764705882355,
+  "years_without_Netherlands": [
+    1997,
+    1998,
+    1999,
+    2000,
+    2001
+  ],
+  "years_without_United_Kingdom": [
+    2006,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "top5_2026": [
+    "David Guetta",
+    "Martin Garrix",
+    "Anyma",
+    "Alok",
+    "Dimitri Vegas & Like Mike"
+  ],
+  "top5_1997": [
+    "Carl Cox",
+    "Paul Oakenfold",
+    "Sasha",
+    "Judge Jules",
+    "Tony De Vit"
+  ],
+  "clubs": {
+    "label": "clubs",
+    "years": [
+      2006,
+      2026
+    ],
+    "n_years": 21,
+    "distinct_no1": 9,
+    "no1_counts": {
+      "Space Ibiza": 5,
+      "Green Valley": 5,
+      "H\u00ef Ibiza": 4,
+      "Fabric": 2,
+      "Space": 1,
+      "Berghain": 1,
+      "Sankeys MCR": 1,
+      "Echostage": 1,
+      "UNVRS": 1
+    },
+    "distinct_top5": 27,
+    "mean_churn": 0.30000000000000004,
+    "churn_by_year": [
+      0.2,
+      0.6,
+      0.2,
+      0.6,
+      0.6,
+      0.2,
+      0.2,
+      0.2,
+      0.4,
+      0.2,
+      0.4,
+      0.6,
+      0.0,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.2,
+      0.4
+    ]
+  },
+  "festivals": {
+    "label": "festivals",
+    "years": [
+      2019,
+      2026
+    ],
+    "n_years": 6,
+    "distinct_no1": 1,
+    "no1_counts": {
+      "Tomorrowland": 6
+    },
+    "distinct_top5": 11,
+    "mean_churn": 0.36,
+    "churn_by_year": [
+      0.6,
+      0.4,
+      0.4,
+      0.2,
+      0.2
+    ]
+  }
+}
