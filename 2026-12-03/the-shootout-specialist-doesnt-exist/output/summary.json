@@ -1,0 +1,415 @@
+{
+  "raw_rows_skater": 13998,
+  "deduped_rows_skater": 9723,
+  "raw_rows_goalie": 720,
+  "deduped_rows_goalie": 716,
+  "league_shots": 6773,
+  "league_goals": 2126,
+  "league_shooting_pct": 0.3139,
+  "seasons": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "skater_seasons_with_attempt": 2387,
+  "median_attempts_per_shooter_season": 2.0,
+  "mean_attempts_per_shooter_season": 2.84,
+  "max_attempts_one_shooter_season": 14,
+  "shootout_games_per_season": 92.6,
+  "shootout_games_per_team_season": 5.36,
+  "shooter_yoy_min3": {
+    "n_pairs": 492,
+    "pearson_r": -0.007,
+    "pearson_p": 0.8744,
+    "spearman_r": -0.004
+  },
+  "shooter_yoy_min5": {
+    "n_pairs": 126,
+    "pearson_r": 0.117,
+    "pearson_p": 0.1907,
+    "spearman_r": 0.079
+  },
+  "split_half": {
+    "n_shooters": 117,
+    "pearson_r": -0.01,
+    "pearson_p": 0.9144
+  },
+  "shooter_var_decomp_season_min5": {
+    "n_rows": 476,
+    "subset_p": 0.3139,
+    "observed_var": 0.04056,
+    "binomial_var": 0.03558,
+    "true_skill_var": 0.00498,
+    "true_skill_sd_pct_points": 7.06,
+    "share_of_variance_that_is_skill": 0.123
+  },
+  "shooter_var_decomp_season_min8": {
+    "n_rows": 87,
+    "subset_p": 0.3139,
+    "observed_var": 0.02455,
+    "binomial_var": 0.02401,
+    "true_skill_var": 0.00054,
+    "true_skill_sd_pct_points": 2.33,
+    "share_of_variance_that_is_skill": 0.022
+  },
+  "shooter_var_decomp_career_min30": {
+    "n_players": 174,
+    "subset_p": 0.3461,
+    "observed_var": 0.00563,
+    "binomial_var": 0.00461,
+    "true_skill_var": 0.00102,
+    "true_skill_sd_pct_points": 3.19,
+    "share_of_variance_that_is_skill": 0.181
+  },
+  "beta_prior": {
+    "alpha": 76.66,
+    "beta": 144.84
+  },
+  "career_shooters_min30": 174,
+  "career_raw_spread_top_bottom": [
+    0.571,
+    0.133
+  ],
+  "career_posterior_spread_top_bottom": [
+    0.386,
+    0.321
+  ],
+  "career_shooters_significant_at_95pct": 20,
+  "career_shooters_significant_above_avg": 19,
+  "top5_shrunk": [
+    {
+      "skaterFullName": "T.J. Oshie",
+      "careerShootoutShots": 104,
+      "careerShootoutGoals": 49,
+      "raw_pct": 0.471,
+      "posterior_pct": 0.386
+    },
+    {
+      "skaterFullName": "Jonathan Toews",
+      "careerShootoutShots": 112,
+      "careerShootoutGoals": 52,
+      "raw_pct": 0.464,
+      "posterior_pct": 0.386
+    },
+    {
+      "skaterFullName": "Artemi Panarin",
+      "careerShootoutShots": 53,
+      "careerShootoutGoals": 29,
+      "raw_pct": 0.547,
+      "posterior_pct": 0.385
+    },
+    {
+      "skaterFullName": "Frans Nielsen",
+      "careerShootoutShots": 106,
+      "careerShootoutGoals": 49,
+      "raw_pct": 0.462,
+      "posterior_pct": 0.384
+    },
+    {
+      "skaterFullName": "Jason Robertson",
+      "careerShootoutShots": 44,
+      "careerShootoutGoals": 24,
+      "raw_pct": 0.545,
+      "posterior_pct": 0.379
+    }
+  ],
+  "bottom5_shrunk": [
+    {
+      "skaterFullName": "Daniel Sedin",
+      "careerShootoutShots": 31,
+      "careerShootoutGoals": 5,
+      "raw_pct": 0.161,
+      "posterior_pct": 0.323
+    },
+    {
+      "skaterFullName": "Clayton Keller",
+      "careerShootoutShots": 32,
+      "careerShootoutGoals": 5,
+      "raw_pct": 0.156,
+      "posterior_pct": 0.322
+    },
+    {
+      "skaterFullName": "John Tavares",
+      "careerShootoutShots": 67,
+      "careerShootoutGoals": 16,
+      "raw_pct": 0.239,
+      "posterior_pct": 0.321
+    },
+    {
+      "skaterFullName": "Jeff Skinner",
+      "careerShootoutShots": 36,
+      "careerShootoutGoals": 6,
+      "raw_pct": 0.167,
+      "posterior_pct": 0.321
+    },
+    {
+      "skaterFullName": "Tomas Plekanec",
+      "careerShootoutShots": 30,
+      "careerShootoutGoals": 4,
+      "raw_pct": 0.133,
+      "posterior_pct": 0.321
+    }
+  ],
+  "famous_mcdavid": {
+    "shots": 42,
+    "goals": 19,
+    "raw_pct": 0.452,
+    "posterior_pct": 0.363,
+    "rank_of_174": 22
+  },
+  "famous_crosby": {
+    "shots": 130,
+    "goals": 49,
+    "raw_pct": 0.377,
+    "posterior_pct": 0.357,
+    "rank_of_174": 35
+  },
+  "famous_ovechkin": {
+    "shots": 128,
+    "goals": 37,
+    "raw_pct": 0.289,
+    "posterior_pct": 0.325,
+    "rank_of_174": 167
+  },
+  "famous_oshie": {
+    "shots": 104,
+    "goals": 49,
+    "raw_pct": 0.471,
+    "posterior_pct": 0.386,
+    "rank_of_174": 1
+  },
+  "famous_nielsen": {
+    "shots": 106,
+    "goals": 49,
+    "raw_pct": 0.462,
+    "posterior_pct": 0.384,
+    "rank_of_174": 4
+  },
+  "famous_kane": {
+    "shots": 136,
+    "goals": 56,
+    "raw_pct": 0.412,
+    "posterior_pct": 0.371,
+    "rank_of_174": 11
+  },
+  "famous_draisaitl": {
+    "shots": 38,
+    "goals": 12,
+    "raw_pct": 0.316,
+    "posterior_pct": 0.342,
+    "rank_of_174": 97
+  },
+  "famous_matthews": {
+    "shots": 46,
+    "goals": 16,
+    "raw_pct": 0.348,
+    "posterior_pct": 0.346,
+    "rank_of_174": 77
+  },
+  "famous_kucherov": {
+    "shots": 52,
+    "goals": 15,
+    "raw_pct": 0.288,
+    "posterior_pct": 0.335,
+    "rank_of_174": 133
+  },
+  "goalie_yoy_min10": {
+    "n_pairs": 124,
+    "pearson_r": 0.098,
+    "pearson_p": 0.2809,
+    "spearman_r": 0.087
+  },
+  "goalie_yoy_min15": {
+    "n_pairs": 45,
+    "pearson_r": 0.074,
+    "pearson_p": 0.6284,
+    "spearman_r": 0.084
+  },
+  "goalie_var_decomp_season_min15": {
+    "n_rows": 175,
+    "subset_p": 0.6861,
+    "observed_var": 0.01115,
+    "binomial_var": 0.01099,
+    "true_skill_var": 0.00017,
+    "true_skill_sd_pct_points": 1.28,
+    "share_of_variance_that_is_skill": 0.015
+  },
+  "career_goalies_min50": 82,
+  "career_goalies_significant_above_avg": 5,
+  "career_goalies_significant_below_avg": 2,
+  "top5_goalies": [
+    {
+      "goalieFullName": "Kevin Lankinen",
+      "careerShootoutShotsAgainst": 60,
+      "careerShootoutSaves": 53,
+      "raw_sv": 0.883
+    },
+    {
+      "goalieFullName": "Jeremy Swayman",
+      "careerShootoutShotsAgainst": 80,
+      "careerShootoutSaves": 65,
+      "raw_sv": 0.812
+    },
+    {
+      "goalieFullName": "Thatcher Demko",
+      "careerShootoutShotsAgainst": 56,
+      "careerShootoutSaves": 45,
+      "raw_sv": 0.804
+    },
+    {
+      "goalieFullName": "Linus Ullmark",
+      "careerShootoutShotsAgainst": 88,
+      "careerShootoutSaves": 70,
+      "raw_sv": 0.795
+    },
+    {
+      "goalieFullName": "Petr Mrazek",
+      "careerShootoutShotsAgainst": 116,
+      "careerShootoutSaves": 90,
+      "raw_sv": 0.776
+    }
+  ],
+  "bottom3_goalies": [
+    {
+      "goalieFullName": "Antti Raanta",
+      "careerShootoutShotsAgainst": 64,
+      "careerShootoutSaves": 37,
+      "raw_sv": 0.578
+    },
+    {
+      "goalieFullName": "Al Montoya",
+      "careerShootoutShotsAgainst": 56,
+      "careerShootoutSaves": 32,
+      "raw_sv": 0.571
+    },
+    {
+      "goalieFullName": "Robin Lehner",
+      "careerShootoutShotsAgainst": 123,
+      "careerShootoutSaves": 67,
+      "raw_sv": 0.545
+    }
+  ],
+  "team_so_winpct_yoy": {
+    "n_pairs": 136,
+    "pearson_r": 0.159,
+    "pearson_p": 0.0637
+  },
+  "sim_winprob_league_avg_shooters": 0.5,
+  "sim_specialist_value": {
+    "0.35": {
+      "winprob": 0.549,
+      "extra_points_per_shootout_game": 0.049,
+      "extra_points_per_season": 0.26
+    },
+    "0.4": {
+      "winprob": 0.614,
+      "extra_points_per_shootout_game": 0.114,
+      "extra_points_per_season": 0.61
+    },
+    "0.45": {
+      "winprob": 0.671,
+      "extra_points_per_shootout_game": 0.171,
+      "extra_points_per_season": 0.92
+    },
+    "0.5": {
+      "winprob": 0.727,
+      "extra_points_per_shootout_game": 0.227,
+      "extra_points_per_season": 1.22
+    },
+    "0.55": {
+      "winprob": 0.776,
+      "extra_points_per_shootout_game": 0.276,
+      "extra_points_per_season": 1.48
+    }
+  },
+  "oilers_roster_size": 19,
+  "oilers_current_roster": [
+    {
+      "skaterFullName": "Ryan Nugent-Hopkins",
+      "careerShootoutShots": 51,
+      "careerShootoutGoals": 18,
+      "careerShootoutShootingPct": 0.353
+    },
+    {
+      "skaterFullName": "Connor McDavid",
+      "careerShootoutShots": 42,
+      "careerShootoutGoals": 19,
+      "careerShootoutShootingPct": 0.452
+    },
+    {
+      "skaterFullName": "Leon Draisaitl",
+      "careerShootoutShots": 38,
+      "careerShootoutGoals": 12,
+      "careerShootoutShootingPct": 0.316
+    },
+    {
+      "skaterFullName": "Mattias Janmark",
+      "careerShootoutShots": 2,
+      "careerShootoutGoals": 0,
+      "careerShootoutShootingPct": 0.0
+    },
+    {
+      "skaterFullName": "Trent Frederic",
+      "careerShootoutShots": 2,
+      "careerShootoutGoals": 0,
+      "careerShootoutShootingPct": 0.0
+    },
+    {
+      "skaterFullName": "Zach Hyman",
+      "careerShootoutShots": 1,
+      "careerShootoutGoals": 0,
+      "careerShootoutShootingPct": 0.0
+    },
+    {
+      "skaterFullName": "Mattias Ekholm",
+      "careerShootoutShots": 1,
+      "careerShootoutGoals": 0,
+      "careerShootoutShootingPct": 0.0
+    },
+    {
+      "skaterFullName": "Jason Dickinson",
+      "careerShootoutShots": 1,
+      "careerShootoutGoals": 0,
+      "careerShootoutShootingPct": 0.0
+    },
+    {
+      "skaterFullName": "Evan Bouchard",
+      "careerShootoutShots": 1,
+      "careerShootoutGoals": 0,
+      "careerShootoutShootingPct": 0.0
+    },
+    {
+      "skaterFullName": "Vasily Podkolzin",
+      "careerShootoutShots": 1,
+      "careerShootoutGoals": 0,
+      "careerShootoutShootingPct": 0.0
+    },
+    {
+      "skaterFullName": "Matt Savoie",
+      "careerShootoutShots": 1,
+      "careerShootoutGoals": 0,
+      "careerShootoutShootingPct": 0.0
+    }
+  ],
+  "league_pct_by_season": {
+    "2015": 0.324,
+    "2016": 0.312,
+    "2017": 0.31,
+    "2018": 0.29,
+    "2019": 0.315,
+    "2020": 0.327,
+    "2021": 0.296,
+    "2022": 0.328,
+    "2023": 0.298,
+    "2024": 0.333,
+    "2025": 0.326
+  }
+}
