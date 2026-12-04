@@ -1,0 +1,118 @@
+{
+  "warnings": [
+    "carus fused chapters (excluded from per-chapter comparisons): ['9', '10', '76', '77']",
+    "medhurst fused chapters (excluded from per-chapter comparisons): ['1', '2', '4', '5', '27', '28', '37', '38']",
+    "ku global alignment: 374/475 items matched to Legge chapters; median sim 0.26, min 0.10"
+  ],
+  "ku_alignment": {
+    "ku_items": 475,
+    "legge_chapters": 487,
+    "matched": 374,
+    "median_match_sim": 0.2580762829766117,
+    "min_match_sim": 0.1004018770758945
+  },
+  "soothill_quotes_raw": {
+    "sentences": {
+      "L": 435,
+      "K": 404,
+      "Z": 125,
+      "Couv.": 593,
+      "C": 89,
+      "Kuan.": 12
+    },
+    "words": {
+      "L": 5891,
+      "K": 6128,
+      "Z": 1113,
+      "Couv.": 7948,
+      "C": 1858,
+      "Kuan.": 188
+    },
+    "total_words": 149255,
+    "quoted_words": 23126,
+    "quoted_share_pct": 15.5
+  },
+  "validation": {
+    "tao": {
+      "legge": {
+        "units": 81,
+        "total_words": 10424,
+        "median_words": 123,
+        "min_words": 39,
+        "max_words": 269
+      },
+      "carus": {
+        "units": 79,
+        "total_words": 8078,
+        "median_words": 94,
+        "min_words": 28,
+        "max_words": 220
+      },
+      "medhurst": {
+        "units": 77,
+        "total_words": 34493,
+        "median_words": 417,
+        "min_words": 153,
+        "max_words": 1195
+      },
+      "chalmers": {
+        "units": 1,
+        "total_words": 10191,
+        "median_words": 10191,
+        "min_words": 10191,
+        "max_words": 10191
+      },
+      "shared_units_all_translators": 0,
+      "shared_legge_vs_carus": 79,
+      "shared_legge_vs_medhurst": 77,
+      "shared_legge_vs_chalmers": 0
+    },
+    "analects": {
+      "legge": {
+        "units": 487,
+        "total_words": 27917,
+        "median_words": 42,
+        "min_words": 7,
+        "max_words": 571
+      },
+      "ku": {
+        "units": 374,
+        "total_words": 32289,
+        "median_words": 64,
+        "min_words": 9,
+        "max_words": 973
+      },
+      "soothill": {
+        "units": 433,
+        "total_words": 83787,
+        "median_words": 118,
+        "min_words": 13,
+        "max_words": 2326
+      },
+      "shared_units_all_translators": 329,
+      "shared_legge_vs_ku": 374,
+      "shared_legge_vs_soothill": 431
+    }
+  },
+  "merged": {
+    "tao": {
+      "carus": [
+        "9",
+        "10",
+        "76",
+        "77"
+      ],
+      "medhurst": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "27",
+        "28",
+        "37",
+        "38"
+      ]
+    },
+    "analects": {}
+  }
+}

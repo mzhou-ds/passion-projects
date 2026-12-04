@@ -1,0 +1,27 @@
+HEADLINE TEST: per-chapter TF-IDF cosine similarity between translations
+Tao (Legge vs Carus, n=77 chapters): mean sim 0.212, median 0.210
+Analects (Legge vs Ku, n=374 chapters): mean sim 0.283, median 0.257
+Mann-Whitney U p = 1.28e-04
+Jaccard check: Tao 0.133 vs Analects 0.161, p = 6.02e-03
+Length band 40-150 words: Tao n=52 mean 0.213; Analects n=58 mean 0.272; p = 2.82e-02
+Regression (sim ~ work + log words): work coef -0.052 (SE 0.018, t=-2.9); log-words coef -0.027
+Null baselines (different chapters, same translator): Tao 0.031, Analects 0.020
+Signal above null: Tao 0.182, Analects 0.263
+
+MOST CONTESTED TAO CHAPTERS (lowest Legge-Carus similarity):
+  ch 68 (Complying With Heaven): sim 0.024, 40 words
+  ch 54 (The Cultivation Of Intuition): sim 0.053, 67 words
+  ch 51 (Nursing Virtue): sim 0.059, 62 words
+  ch 28 (Returning To Simplicity): sim 0.063, 90 words
+  ch 2 (Self-Culture): sim 0.066, 85 words
+LEAST CONTESTED TAO CHAPTERS:
+  ch 7 (Dimming Radiance): sim 0.480, 42 words
+  ch 61 (The Virtue Of Humility): sim 0.415, 68 words
+  ch 20 (Different From The Vulgar): sim 0.413, 114 words
+  ch 22 (Humility'S Increase): sim 0.390, 60 words
+  ch 11 (Chapter 11): sim 0.378, 36 words
+
+SOOTHILL QUOTING: 15.5% of his words are other people's renderings (L.=Legge, Z.=Zottoli, K.=Ku, Couv.=Couvreur, C.=Chutzu commentary); Legge quotes alone = 435 sentences, 5891 words
+KU AND LI: of the 31 chapters where Legge says 'propriety', Ku uses any standard li-word in only 6; in 25 he paraphrases it away entirely
+WHOLE-TEXT SIMILARITY (Tao): {'legge-carus': 0.464, 'legge-chalmers': 0.435, 'legge-medhurst': 0.614, 'carus-chalmers': 0.487, 'carus-medhurst': 0.42, 'chalmers-medhurst': 0.392}
+WHOLE-TEXT SIMILARITY (Analects): {'legge-ku': 0.369, 'legge-soothill': 0.334, 'ku-soothill': 0.234}
