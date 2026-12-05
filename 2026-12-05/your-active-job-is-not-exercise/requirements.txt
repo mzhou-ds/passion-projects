@@ -1,0 +1,12 @@
+pandas>=2.0
+numpy>=1.24
+scipy>=1.11
+matplotlib>=3.6
+lifelines>=0.30
+
+# Environment note: the system pip on this machine is externally managed
+# (PEP 668), so lifelines was installed into a project venv:
+#   python3 -m venv --system-site-packages .venv
+#   .venv/bin/pip install lifelines
+# .venv/ is gitignored. src/01_fetch.py through src/05_charts.py run under
+# the venv python; the rest runs under system python.

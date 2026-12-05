@@ -1,0 +1,69 @@
+Build #86 — Your Active Job Is Not Exercise (2026-12-05, fitness)
+NHANES 2011-2014 (2 cycles pooled) + NCHS linked mortality through Dec 31, 2019
+Sample A (biomarkers): 5,144 employed adults 20-69, complete PAQ + core biomarkers
+Sample B (mortality): 5,295 employed adults 20-69, 122 deaths, median follow-up 83 months
+Sample C (fasting labs): 2,453
+
+HEADLINE
+- 70.5% of employed Americans meet the 500 MET-min/week activity guideline on
+  total activity, but only 42.6% meet it on leisure activity alone (survey-weighted).
+  27.9% of the population clears the bar ONLY because of work activity.
+  40.6% report zero leisure-time activity in a typical week.
+- Per 500 MET-min/week (one guideline-equivalent), adjusted for age, sex, race,
+  education, income, smoking, alcohol, baseline CVD/cancer, BMI:
+  resting pulse: leisure -0.395 bpm [-0.497,-0.293] vs work -0.012 [-0.044,+0.019], diff p<0.0001
+  HDL: leisure +0.299 mg/dL [+0.171,+0.426] vs work +0.031 [-0.004,+0.067], diff p=0.0001
+  waist: leisure -0.513 cm [-0.641,-0.385] vs work +0.013 [-0.029,+0.055], diff p<0.0001
+  BMI: leisure -0.122 [-0.173,-0.071] vs work +0.012 [-0.005,+0.029], diff p<0.0001
+  metabolic risk count: leisure -0.015 [-0.023,-0.007] vs work +0.001 [-0.001,+0.004], diff p=0.0003
+  self-rated health: leisure -0.035 [-0.044,-0.027] vs work +0.002 [-0.000,+0.004], diff p<0.0001
+  systolic BP: leisure -0.001 [-0.121,+0.119] vs work +0.043 [+0.009,+0.077], diff p=0.49
+  HbA1c: leisure -0.002 [-0.013,+0.008] vs work +0.000 [-0.003,+0.003], diff p=0.67
+  total cholesterol: both null
+  fasting triglycerides (log): leisure -0.0104 [-0.0165,-0.0044] vs work -0.0021, diff p=0.014
+  fasting glucose: both null
+
+DOSE-RESPONSE (adjusted means)
+- Resting pulse by leisure MET-min/week: 0 -> 73.02; 1-499 -> 73.07; 500-999 -> 72.15; 1000+ -> 71.47
+- Resting pulse by work MET-min/week: 0 -> 72.46; 1-499 -> 72.80; 500-999 -> 72.90; 1000+ -> 72.42 (flat)
+- HbA1c by leisure: 0 -> 5.66%; 1000+ -> 5.56%. By work: 5.63% -> 5.62% (flat)
+- Raw means: leisure 1000+ group pulse 70.4 vs 73.4 for zero-leisure. Work 1000+ group 72.5 vs 72.3 for zero-work.
+
+EQUAL-TOTAL TEST (top tertile of total activity, n=1,750; work-dominant n=1,246, leisure-dominant n=504)
+- Median total volume: work-dominant 9,420 vs leisure-dominant 5,040 MET-min/week
+- Work-dominant minus leisure-dominant, adjusted: pulse +1.46 [-0.36,+3.27]; waist +1.91 [-0.37,+4.20];
+  HDL -1.89 [-3.98,+0.21]; BMI +0.58 [-0.32,+1.48]; risk count +0.12 [-0.03,+0.26];
+  SBP +0.37 [-1.72,+2.46]; HbA1c +0.13 [-0.01,+0.27]; self-rated health +0.21 [+0.07,+0.34] (significant)
+- Direction is uniformly "work group worse" despite ~2x the total volume; only self-rated health clears zero.
+
+MORTALITY (underpowered; 122 deaths)
+- Cox per 500 MET-min/week, adjusted: leisure HR 0.988 [0.964,1.012] p=0.31; work HR 1.001 [0.994,1.007] p=0.83
+- CVD death (36 events): leisure HR 0.999 p=0.86; work HR 1.000 p=0.96
+- Sensitivities (no baseline disease; age 40-69): same nulls
+- Kaplan-Meier 8y survival: leisure-only 98.7%; both 97.5%; neither 96.6%; work-only 96.1%; log-rank p=0.0023
+  BUT unadjusted: work-only group is poorer (median income-to-poverty 1.8 vs 3.8) and sicker at baseline
+  (4.6% vs 1.9% prior CVD). The adjusted Cox is the honest test, and it is null for both domains.
+
+ROBUSTNESS (04_checks.py; pulse/HDL/waist leisure vs work betas, diff p)
+- healthy only (no baseline CVD/cancer, n~4,423): pulse -0.412 vs -0.009, p<0.0001; HDL +0.277 vs +0.023, p=0.0002
+- age 40-69: pulse -0.254 vs -0.009, p=0.0010
+- men: pulse -0.413 vs -0.014, p<0.0001; women: -0.266 vs -0.002, p=0.0300
+- + sitting time: pulse -0.391 vs -0.006, p<0.0001
+- survey-weighted: pulse -0.398 vs -0.010, p<0.0001; waist -0.709 vs -0.006, p<0.0001
+- drop top 1% work-MET: pulse -0.402 vs -0.021, p<0.0001
+- vigorous-only minutes: pulse -0.564 vs -0.021, p<0.0001; HDL +0.347 vs +0.070, p=0.0012
+- SBP work coefficient stays positive in every check (+0.02 to +0.06); leisure stays ~0.
+
+VOLUMES
+- Median work MET-min/week among those with any work activity: 3,600. Median leisure among those with any: 960.
+- Work supplies 68% of all MET-minutes in aggregate (unweighted); 33.7% at the person level (survey-weighted).
+- Domains are nearly uncorrelated (r = 0.05 work vs leisure): people do not trade one for the other.
+
+HONEST NULLS / LIMITS
+- HbA1c, total cholesterol, fasting glucose: no association for either domain in the linear model.
+  (HbA1c shows a small leisure gradient only in the top category.)
+- Mortality is underpowered (122 deaths) and inconclusive for both domains; do not overclaim it.
+- Cross-sectional biomarkers: healthy people may choose more leisure activity (reverse causation).
+  The divergence survives among people with no baseline CVD/cancer, which weakens but does not kill that worry.
+- Self-reported activity (GPAQ) overstates volume; the comparison across domains is the finding, not the absolute minutes.
+- No CRP in NHANES 2011-2014 as a standalone file, so no inflammation marker.

@@ -1,0 +1,5296 @@
+SEQN,group
+62161.0,neither
+62164.0,both
+62179.0,neither
+62180.0,neither
+62184.0,both
+62189.0,work only
+62195.0,work only
+62199.0,work only
+62200.0,leisure only
+62202.0,both
+62205.0,leisure only
+62206.0,work only
+62208.0,neither
+62220.0,leisure only
+62221.0,neither
+62222.0,work only
+62228.0,neither
+62229.0,both
+62231.0,neither
+62232.0,work only
+62234.0,both
+62236.0,leisure only
+62239.0,leisure only
+62242.0,both
+62249.0,neither
+62250.0,both
+62265.0,work only
+62269.0,both
+62270.0,neither
+62275.0,leisure only
+62277.0,both
+62282.0,neither
+62288.0,leisure only
+62291.0,both
+62297.0,both
+62316.0,both
+62317.0,both
+62324.0,neither
+62326.0,neither
+62330.0,neither
+62332.0,both
+62336.0,neither
+62339.0,both
+62340.0,work only
+62342.0,both
+62350.0,work only
+62357.0,both
+62365.0,neither
+62367.0,neither
+62371.0,neither
+62372.0,neither
+62374.0,neither
+62375.0,neither
+62379.0,neither
+62383.0,both
+62388.0,neither
+62391.0,leisure only
+62400.0,both
+62402.0,work only
+62404.0,leisure only
+62407.0,work only
+62411.0,both
+62415.0,neither
+62424.0,both
+62425.0,leisure only
+62429.0,leisure only
+62430.0,leisure only
+62434.0,leisure only
+62437.0,work only
+62440.0,both
+62445.0,work only
+62449.0,leisure only
+62457.0,leisure only
+62460.0,leisure only
+62461.0,leisure only
+62464.0,neither
+62465.0,neither
+62467.0,leisure only
+62472.0,leisure only
+62475.0,both
+62480.0,both
+62481.0,neither
+62484.0,work only
+62487.0,both
+62494.0,both
+62501.0,neither
+62506.0,leisure only
+62512.0,neither
+62514.0,neither
+62522.0,work only
+62523.0,neither
+62524.0,leisure only
+62530.0,neither
+62536.0,work only
+62544.0,work only
+62546.0,both
+62548.0,work only
+62549.0,work only
+62551.0,leisure only
+62552.0,neither
+62555.0,both
+62558.0,neither
+62573.0,work only
+62584.0,work only
+62588.0,leisure only
+62595.0,neither
+62596.0,neither
+62601.0,work only
+62611.0,work only
+62612.0,neither
+62613.0,both
+62616.0,neither
+62621.0,both
+62625.0,both
+62630.0,neither
+62639.0,neither
+62640.0,neither
+62646.0,neither
+62651.0,both
+62652.0,work only
+62661.0,both
+62664.0,leisure only
+62668.0,both
+62673.0,neither
+62674.0,neither
+62677.0,leisure only
+62678.0,neither
+62684.0,neither
+62685.0,work only
+62689.0,neither
+62694.0,both
+62705.0,both
+62706.0,neither
+62707.0,neither
+62708.0,neither
+62710.0,neither
+62717.0,work only
+62720.0,neither
+62723.0,leisure only
+62724.0,leisure only
+62735.0,neither
+62737.0,both
+62744.0,leisure only
+62749.0,leisure only
+62750.0,neither
+62752.0,both
+62757.0,leisure only
+62759.0,neither
+62763.0,both
+62768.0,neither
+62777.0,leisure only
+62784.0,work only
+62787.0,neither
+62788.0,both
+62792.0,neither
+62794.0,both
+62798.0,both
+62803.0,work only
+62805.0,leisure only
+62808.0,neither
+62812.0,work only
+62817.0,neither
+62818.0,neither
+62824.0,leisure only
+62828.0,both
+62836.0,both
+62838.0,neither
+62847.0,neither
+62848.0,neither
+62849.0,work only
+62851.0,work only
+62855.0,both
+62859.0,neither
+62860.0,neither
+62868.0,neither
+62871.0,neither
+62875.0,leisure only
+62880.0,neither
+62885.0,neither
+62887.0,work only
+62892.0,both
+62893.0,both
+62895.0,neither
+62898.0,work only
+62908.0,neither
+62912.0,work only
+62913.0,both
+62916.0,neither
+62918.0,leisure only
+62922.0,leisure only
+62927.0,work only
+62930.0,neither
+62936.0,work only
+62939.0,both
+62945.0,leisure only
+62953.0,leisure only
+62955.0,leisure only
+62967.0,leisure only
+62974.0,both
+62979.0,work only
+62981.0,leisure only
+62993.0,neither
+62997.0,work only
+63006.0,neither
+63008.0,neither
+63012.0,both
+63021.0,neither
+63023.0,work only
+63026.0,neither
+63030.0,neither
+63033.0,work only
+63037.0,neither
+63041.0,leisure only
+63044.0,leisure only
+63045.0,neither
+63048.0,neither
+63050.0,leisure only
+63051.0,neither
+63052.0,both
+63057.0,both
+63071.0,leisure only
+63077.0,leisure only
+63088.0,work only
+63089.0,neither
+63103.0,work only
+63108.0,work only
+63109.0,neither
+63110.0,neither
+63112.0,neither
+63119.0,leisure only
+63125.0,neither
+63126.0,leisure only
+63127.0,neither
+63128.0,neither
+63133.0,both
+63137.0,leisure only
+63139.0,leisure only
+63142.0,work only
+63145.0,neither
+63148.0,both
+63151.0,neither
+63154.0,neither
+63161.0,neither
+63164.0,leisure only
+63170.0,neither
+63172.0,neither
+63174.0,work only
+63178.0,work only
+63180.0,neither
+63190.0,neither
+63195.0,neither
+63197.0,neither
+63200.0,both
+63206.0,neither
+63208.0,work only
+63209.0,leisure only
+63211.0,neither
+63213.0,work only
+63214.0,both
+63215.0,neither
+63218.0,neither
+63219.0,leisure only
+63222.0,leisure only
+63223.0,work only
+63224.0,leisure only
+63228.0,leisure only
+63229.0,both
+63230.0,neither
+63234.0,work only
+63242.0,leisure only
+63245.0,neither
+63249.0,leisure only
+63261.0,work only
+63263.0,work only
+63264.0,both
+63273.0,work only
+63281.0,leisure only
+63283.0,work only
+63291.0,leisure only
+63293.0,work only
+63297.0,both
+63298.0,leisure only
+63302.0,both
+63304.0,leisure only
+63305.0,neither
+63306.0,neither
+63308.0,leisure only
+63313.0,neither
+63315.0,neither
+63317.0,both
+63318.0,work only
+63320.0,leisure only
+63323.0,neither
+63324.0,work only
+63331.0,leisure only
+63333.0,both
+63338.0,both
+63340.0,both
+63343.0,leisure only
+63346.0,work only
+63352.0,work only
+63374.0,neither
+63380.0,work only
+63382.0,neither
+63383.0,both
+63390.0,neither
+63401.0,leisure only
+63402.0,neither
+63404.0,neither
+63413.0,neither
+63425.0,neither
+63426.0,work only
+63434.0,work only
+63438.0,leisure only
+63442.0,leisure only
+63457.0,neither
+63461.0,leisure only
+63463.0,work only
+63465.0,work only
+63466.0,neither
+63472.0,work only
+63475.0,work only
+63489.0,leisure only
+63491.0,leisure only
+63496.0,work only
+63504.0,work only
+63508.0,leisure only
+63510.0,both
+63515.0,neither
+63516.0,work only
+63519.0,both
+63523.0,neither
+63529.0,work only
+63534.0,both
+63545.0,leisure only
+63551.0,neither
+63552.0,neither
+63554.0,leisure only
+63559.0,neither
+63560.0,work only
+63571.0,leisure only
+63572.0,both
+63573.0,both
+63576.0,neither
+63602.0,work only
+63607.0,neither
+63609.0,neither
+63613.0,work only
+63615.0,leisure only
+63617.0,leisure only
+63621.0,leisure only
+63626.0,work only
+63633.0,leisure only
+63638.0,leisure only
+63657.0,leisure only
+63663.0,neither
+63664.0,work only
+63669.0,neither
+63673.0,work only
+63684.0,neither
+63685.0,neither
+63690.0,leisure only
+63692.0,neither
+63697.0,both
+63700.0,work only
+63701.0,leisure only
+63707.0,neither
+63710.0,neither
+63713.0,leisure only
+63714.0,neither
+63717.0,work only
+63724.0,neither
+63729.0,neither
+63731.0,neither
+63732.0,work only
+63733.0,work only
+63734.0,both
+63736.0,both
+63744.0,leisure only
+63746.0,neither
+63749.0,neither
+63750.0,leisure only
+63753.0,work only
+63759.0,neither
+63761.0,both
+63762.0,work only
+63766.0,neither
+63769.0,work only
+63772.0,neither
+63773.0,neither
+63780.0,leisure only
+63787.0,work only
+63788.0,leisure only
+63796.0,neither
+63799.0,neither
+63802.0,neither
+63803.0,neither
+63813.0,neither
+63817.0,leisure only
+63818.0,neither
+63820.0,neither
+63825.0,leisure only
+63827.0,work only
+63829.0,leisure only
+63830.0,neither
+63832.0,work only
+63834.0,work only
+63841.0,both
+63845.0,work only
+63847.0,work only
+63848.0,both
+63849.0,leisure only
+63850.0,neither
+63852.0,neither
+63853.0,neither
+63859.0,neither
+63860.0,work only
+63861.0,leisure only
+63868.0,leisure only
+63871.0,neither
+63877.0,neither
+63882.0,neither
+63888.0,both
+63891.0,work only
+63905.0,work only
+63908.0,both
+63912.0,leisure only
+63920.0,leisure only
+63923.0,neither
+63926.0,neither
+63927.0,work only
+63929.0,leisure only
+63936.0,neither
+63941.0,neither
+63943.0,neither
+63945.0,leisure only
+63948.0,leisure only
+63950.0,both
+63953.0,neither
+63956.0,neither
+63959.0,work only
+63964.0,work only
+63966.0,work only
+63967.0,neither
+63974.0,leisure only
+63977.0,leisure only
+63984.0,work only
+63991.0,neither
+63992.0,work only
+63996.0,both
+63998.0,leisure only
+64003.0,neither
+64014.0,neither
+64015.0,neither
+64017.0,leisure only
+64018.0,work only
+64022.0,neither
+64025.0,both
+64029.0,both
+64032.0,leisure only
+64034.0,neither
+64037.0,neither
+64048.0,neither
+64051.0,neither
+64052.0,work only
+64064.0,leisure only
+64065.0,leisure only
+64071.0,neither
+64072.0,work only
+64075.0,work only
+64082.0,work only
+64095.0,both
+64106.0,both
+64121.0,neither
+64132.0,leisure only
+64133.0,neither
+64134.0,work only
+64135.0,leisure only
+64138.0,leisure only
+64139.0,neither
+64146.0,neither
+64147.0,work only
+64149.0,work only
+64154.0,leisure only
+64161.0,neither
+64163.0,leisure only
+64164.0,neither
+64168.0,neither
+64179.0,work only
+64180.0,neither
+64184.0,work only
+64186.0,neither
+64192.0,leisure only
+64193.0,neither
+64207.0,neither
+64217.0,neither
+64218.0,work only
+64220.0,neither
+64222.0,both
+64227.0,neither
+64228.0,neither
+64229.0,work only
+64234.0,leisure only
+64244.0,neither
+64245.0,work only
+64247.0,work only
+64248.0,leisure only
+64252.0,work only
+64257.0,neither
+64259.0,neither
+64263.0,neither
+64265.0,leisure only
+64266.0,leisure only
+64271.0,work only
+64276.0,work only
+64281.0,work only
+64288.0,both
+64290.0,both
+64292.0,work only
+64296.0,both
+64298.0,neither
+64299.0,neither
+64302.0,neither
+64305.0,both
+64308.0,neither
+64310.0,both
+64313.0,both
+64315.0,work only
+64326.0,both
+64330.0,leisure only
+64333.0,work only
+64336.0,work only
+64341.0,both
+64359.0,leisure only
+64363.0,work only
+64370.0,work only
+64371.0,both
+64374.0,leisure only
+64377.0,work only
+64378.0,both
+64379.0,neither
+64380.0,leisure only
+64381.0,leisure only
+64388.0,work only
+64391.0,leisure only
+64397.0,leisure only
+64401.0,leisure only
+64402.0,work only
+64407.0,neither
+64411.0,leisure only
+64413.0,neither
+64417.0,leisure only
+64420.0,neither
+64427.0,both
+64431.0,leisure only
+64436.0,leisure only
+64438.0,neither
+64439.0,work only
+64446.0,work only
+64447.0,neither
+64451.0,work only
+64456.0,leisure only
+64459.0,leisure only
+64465.0,work only
+64469.0,leisure only
+64470.0,neither
+64471.0,leisure only
+64474.0,leisure only
+64475.0,leisure only
+64477.0,neither
+64484.0,leisure only
+64485.0,leisure only
+64491.0,work only
+64494.0,neither
+64495.0,neither
+64499.0,neither
+64500.0,leisure only
+64504.0,neither
+64509.0,leisure only
+64515.0,leisure only
+64524.0,leisure only
+64525.0,work only
+64526.0,neither
+64530.0,neither
+64550.0,leisure only
+64558.0,leisure only
+64562.0,leisure only
+64564.0,neither
+64567.0,leisure only
+64571.0,work only
+64581.0,leisure only
+64582.0,neither
+64585.0,neither
+64586.0,neither
+64591.0,neither
+64592.0,neither
+64593.0,neither
+64598.0,leisure only
+64599.0,both
+64606.0,neither
+64607.0,work only
+64608.0,neither
+64610.0,neither
+64611.0,both
+64613.0,leisure only
+64616.0,both
+64621.0,leisure only
+64632.0,both
+64633.0,leisure only
+64635.0,both
+64644.0,leisure only
+64648.0,leisure only
+64654.0,both
+64656.0,neither
+64658.0,work only
+64661.0,both
+64664.0,leisure only
+64667.0,work only
+64669.0,neither
+64672.0,both
+64675.0,leisure only
+64676.0,neither
+64679.0,both
+64682.0,both
+64687.0,neither
+64689.0,neither
+64694.0,both
+64703.0,leisure only
+64706.0,neither
+64711.0,neither
+64713.0,neither
+64719.0,leisure only
+64720.0,leisure only
+64722.0,neither
+64725.0,leisure only
+64726.0,work only
+64728.0,both
+64733.0,neither
+64740.0,neither
+64741.0,neither
+64746.0,both
+64752.0,neither
+64758.0,neither
+64764.0,work only
+64768.0,work only
+64769.0,leisure only
+64772.0,both
+64777.0,neither
+64779.0,both
+64786.0,neither
+64791.0,leisure only
+64792.0,neither
+64800.0,neither
+64802.0,both
+64805.0,work only
+64807.0,leisure only
+64808.0,neither
+64821.0,neither
+64823.0,leisure only
+64832.0,leisure only
+64833.0,neither
+64839.0,leisure only
+64843.0,neither
+64846.0,neither
+64856.0,neither
+64857.0,both
+64859.0,neither
+64860.0,both
+64861.0,leisure only
+64862.0,work only
+64871.0,leisure only
+64873.0,leisure only
+64875.0,neither
+64876.0,work only
+64880.0,neither
+64881.0,work only
+64882.0,leisure only
+64890.0,neither
+64893.0,work only
+64895.0,neither
+64897.0,leisure only
+64900.0,both
+64904.0,work only
+64914.0,neither
+64923.0,neither
+64933.0,neither
+64935.0,leisure only
+64938.0,leisure only
+64951.0,work only
+64956.0,neither
+64961.0,neither
+64963.0,neither
+64965.0,neither
+64968.0,neither
+64974.0,neither
+64975.0,neither
+64978.0,leisure only
+64979.0,leisure only
+64981.0,leisure only
+64994.0,leisure only
+64998.0,leisure only
+65006.0,leisure only
+65014.0,neither
+65021.0,work only
+65022.0,leisure only
+65027.0,neither
+65047.0,work only
+65049.0,both
+65052.0,neither
+65061.0,neither
+65063.0,neither
+65066.0,neither
+65069.0,both
+65072.0,neither
+65074.0,work only
+65075.0,neither
+65076.0,neither
+65079.0,both
+65084.0,leisure only
+65085.0,neither
+65086.0,both
+65088.0,neither
+65098.0,neither
+65102.0,work only
+65105.0,work only
+65106.0,work only
+65113.0,neither
+65119.0,work only
+65122.0,both
+65124.0,neither
+65126.0,neither
+65129.0,leisure only
+65132.0,neither
+65135.0,leisure only
+65143.0,leisure only
+65144.0,both
+65149.0,leisure only
+65150.0,both
+65162.0,neither
+65172.0,neither
+65173.0,both
+65174.0,leisure only
+65175.0,leisure only
+65176.0,neither
+65177.0,both
+65179.0,leisure only
+65182.0,neither
+65183.0,leisure only
+65188.0,neither
+65191.0,neither
+65192.0,leisure only
+65194.0,leisure only
+65195.0,both
+65198.0,neither
+65199.0,both
+65202.0,leisure only
+65205.0,work only
+65214.0,work only
+65217.0,leisure only
+65225.0,leisure only
+65228.0,neither
+65229.0,both
+65230.0,work only
+65231.0,neither
+65233.0,leisure only
+65237.0,both
+65239.0,neither
+65241.0,neither
+65243.0,both
+65249.0,both
+65255.0,leisure only
+65256.0,leisure only
+65260.0,neither
+65261.0,neither
+65262.0,neither
+65267.0,leisure only
+65269.0,work only
+65271.0,leisure only
+65283.0,neither
+65285.0,neither
+65286.0,leisure only
+65288.0,leisure only
+65291.0,neither
+65298.0,leisure only
+65299.0,both
+65301.0,neither
+65304.0,both
+65308.0,neither
+65310.0,neither
+65316.0,leisure only
+65317.0,both
+65328.0,work only
+65331.0,work only
+65335.0,neither
+65338.0,both
+65340.0,neither
+65341.0,neither
+65344.0,neither
+65346.0,both
+65347.0,both
+65348.0,leisure only
+65353.0,neither
+65358.0,leisure only
+65366.0,work only
+65368.0,work only
+65370.0,work only
+65372.0,leisure only
+65373.0,neither
+65391.0,work only
+65392.0,neither
+65399.0,neither
+65407.0,neither
+65412.0,leisure only
+65423.0,neither
+65434.0,neither
+65446.0,neither
+65447.0,neither
+65451.0,neither
+65454.0,work only
+65457.0,neither
+65458.0,neither
+65460.0,neither
+65462.0,neither
+65464.0,leisure only
+65474.0,neither
+65475.0,both
+65477.0,neither
+65478.0,both
+65479.0,leisure only
+65481.0,neither
+65485.0,work only
+65488.0,neither
+65497.0,neither
+65498.0,leisure only
+65505.0,work only
+65506.0,neither
+65508.0,work only
+65512.0,work only
+65513.0,both
+65517.0,work only
+65518.0,work only
+65520.0,leisure only
+65524.0,both
+65530.0,work only
+65534.0,leisure only
+65536.0,work only
+65537.0,leisure only
+65543.0,both
+65545.0,neither
+65546.0,neither
+65548.0,neither
+65550.0,work only
+65553.0,neither
+65554.0,work only
+65558.0,neither
+65563.0,work only
+65565.0,leisure only
+65567.0,both
+65573.0,neither
+65575.0,both
+65576.0,work only
+65577.0,neither
+65581.0,neither
+65585.0,neither
+65590.0,both
+65593.0,leisure only
+65594.0,neither
+65596.0,neither
+65599.0,leisure only
+65603.0,leisure only
+65604.0,leisure only
+65613.0,leisure only
+65617.0,neither
+65620.0,both
+65623.0,leisure only
+65625.0,both
+65629.0,neither
+65632.0,leisure only
+65633.0,both
+65634.0,both
+65636.0,neither
+65641.0,neither
+65642.0,neither
+65643.0,neither
+65647.0,neither
+65658.0,leisure only
+65661.0,neither
+65662.0,neither
+65669.0,neither
+65672.0,neither
+65676.0,neither
+65680.0,leisure only
+65682.0,leisure only
+65683.0,neither
+65685.0,leisure only
+65688.0,both
+65699.0,neither
+65702.0,both
+65703.0,leisure only
+65719.0,work only
+65730.0,neither
+65742.0,work only
+65743.0,leisure only
+65751.0,neither
+65757.0,work only
+65760.0,neither
+65761.0,leisure only
+65768.0,both
+65771.0,neither
+65773.0,both
+65774.0,neither
+65775.0,neither
+65781.0,neither
+65782.0,neither
+65783.0,leisure only
+65784.0,work only
+65787.0,work only
+65791.0,both
+65797.0,neither
+65798.0,neither
+65807.0,neither
+65808.0,work only
+65823.0,work only
+65824.0,neither
+65827.0,work only
+65828.0,leisure only
+65841.0,leisure only
+65846.0,leisure only
+65852.0,leisure only
+65854.0,work only
+65867.0,neither
+65874.0,neither
+65878.0,leisure only
+65879.0,neither
+65880.0,work only
+65885.0,work only
+65889.0,leisure only
+65893.0,work only
+65898.0,neither
+65905.0,neither
+65909.0,neither
+65910.0,leisure only
+65915.0,leisure only
+65921.0,leisure only
+65923.0,leisure only
+65925.0,leisure only
+65940.0,leisure only
+65946.0,work only
+65950.0,leisure only
+65951.0,neither
+65953.0,neither
+65970.0,both
+65971.0,work only
+65974.0,leisure only
+65978.0,neither
+65980.0,work only
+65986.0,both
+65991.0,neither
+65993.0,work only
+66000.0,neither
+66001.0,leisure only
+66003.0,both
+66008.0,neither
+66010.0,work only
+66015.0,leisure only
+66021.0,leisure only
+66026.0,neither
+66027.0,neither
+66032.0,neither
+66040.0,neither
+66041.0,both
+66059.0,work only
+66075.0,leisure only
+66077.0,leisure only
+66079.0,neither
+66083.0,work only
+66090.0,neither
+66091.0,neither
+66093.0,neither
+66096.0,neither
+66098.0,both
+66101.0,work only
+66103.0,neither
+66109.0,work only
+66111.0,both
+66113.0,both
+66115.0,neither
+66116.0,neither
+66121.0,leisure only
+66124.0,neither
+66125.0,neither
+66132.0,leisure only
+66133.0,neither
+66136.0,both
+66138.0,leisure only
+66142.0,neither
+66147.0,neither
+66160.0,neither
+66162.0,neither
+66165.0,work only
+66167.0,neither
+66169.0,leisure only
+66172.0,both
+66177.0,leisure only
+66178.0,neither
+66184.0,both
+66187.0,both
+66194.0,both
+66201.0,both
+66204.0,neither
+66205.0,leisure only
+66206.0,work only
+66208.0,work only
+66217.0,neither
+66219.0,neither
+66228.0,leisure only
+66234.0,work only
+66237.0,neither
+66240.0,leisure only
+66241.0,work only
+66243.0,neither
+66245.0,leisure only
+66249.0,neither
+66251.0,work only
+66253.0,work only
+66256.0,neither
+66259.0,leisure only
+66261.0,both
+66266.0,neither
+66268.0,leisure only
+66275.0,neither
+66283.0,neither
+66285.0,leisure only
+66287.0,work only
+66289.0,work only
+66291.0,leisure only
+66293.0,both
+66296.0,leisure only
+66298.0,neither
+66300.0,work only
+66303.0,both
+66304.0,leisure only
+66306.0,neither
+66307.0,work only
+66308.0,work only
+66309.0,neither
+66310.0,neither
+66311.0,neither
+66317.0,leisure only
+66326.0,both
+66327.0,neither
+66334.0,both
+66335.0,work only
+66338.0,neither
+66341.0,neither
+66349.0,work only
+66355.0,neither
+66362.0,leisure only
+66369.0,work only
+66378.0,work only
+66382.0,neither
+66384.0,work only
+66386.0,neither
+66391.0,neither
+66393.0,work only
+66395.0,neither
+66399.0,both
+66402.0,neither
+66409.0,leisure only
+66410.0,work only
+66431.0,neither
+66439.0,neither
+66442.0,neither
+66443.0,neither
+66444.0,neither
+66447.0,work only
+66451.0,leisure only
+66453.0,work only
+66460.0,neither
+66462.0,neither
+66465.0,leisure only
+66470.0,leisure only
+66472.0,neither
+66473.0,neither
+66474.0,work only
+66485.0,work only
+66491.0,neither
+66494.0,leisure only
+66497.0,leisure only
+66502.0,leisure only
+66503.0,neither
+66505.0,work only
+66506.0,leisure only
+66511.0,work only
+66514.0,leisure only
+66520.0,leisure only
+66522.0,neither
+66523.0,work only
+66524.0,leisure only
+66525.0,work only
+66531.0,both
+66532.0,leisure only
+66535.0,work only
+66542.0,work only
+66544.0,neither
+66547.0,neither
+66550.0,neither
+66551.0,work only
+66552.0,neither
+66554.0,work only
+66558.0,leisure only
+66559.0,leisure only
+66562.0,leisure only
+66564.0,both
+66565.0,work only
+66568.0,neither
+66573.0,neither
+66575.0,leisure only
+66582.0,leisure only
+66585.0,leisure only
+66587.0,neither
+66589.0,both
+66591.0,leisure only
+66597.0,work only
+66598.0,both
+66599.0,work only
+66600.0,leisure only
+66609.0,leisure only
+66612.0,neither
+66614.0,neither
+66628.0,neither
+66630.0,neither
+66633.0,neither
+66640.0,leisure only
+66642.0,neither
+66644.0,neither
+66653.0,both
+66654.0,work only
+66660.0,neither
+66663.0,leisure only
+66665.0,leisure only
+66670.0,leisure only
+66671.0,neither
+66672.0,leisure only
+66679.0,neither
+66687.0,work only
+66698.0,both
+66699.0,both
+66710.0,neither
+66714.0,neither
+66716.0,both
+66717.0,both
+66720.0,work only
+66722.0,neither
+66724.0,work only
+66725.0,work only
+66731.0,neither
+66735.0,both
+66736.0,leisure only
+66738.0,work only
+66746.0,neither
+66747.0,work only
+66759.0,neither
+66766.0,work only
+66769.0,neither
+66770.0,both
+66771.0,neither
+66785.0,leisure only
+66793.0,neither
+66797.0,leisure only
+66802.0,neither
+66807.0,leisure only
+66808.0,both
+66821.0,neither
+66828.0,both
+66833.0,neither
+66839.0,neither
+66847.0,work only
+66848.0,leisure only
+66851.0,neither
+66854.0,both
+66855.0,leisure only
+66869.0,neither
+66871.0,work only
+66872.0,neither
+66876.0,leisure only
+66879.0,leisure only
+66883.0,work only
+66884.0,neither
+66889.0,both
+66893.0,neither
+66897.0,both
+66898.0,work only
+66902.0,neither
+66907.0,neither
+66911.0,work only
+66914.0,neither
+66921.0,work only
+66923.0,leisure only
+66924.0,both
+66925.0,leisure only
+66926.0,both
+66929.0,work only
+66930.0,neither
+66941.0,both
+66946.0,both
+66947.0,leisure only
+66949.0,neither
+66950.0,neither
+66954.0,leisure only
+66955.0,both
+66961.0,neither
+66964.0,leisure only
+66967.0,neither
+66976.0,both
+66991.0,neither
+66994.0,neither
+66995.0,leisure only
+66996.0,leisure only
+67000.0,neither
+67003.0,leisure only
+67007.0,neither
+67009.0,work only
+67012.0,work only
+67015.0,work only
+67021.0,neither
+67023.0,both
+67032.0,both
+67039.0,work only
+67047.0,neither
+67058.0,neither
+67061.0,neither
+67064.0,neither
+67065.0,work only
+67070.0,neither
+67089.0,neither
+67094.0,leisure only
+67095.0,work only
+67098.0,neither
+67100.0,neither
+67109.0,neither
+67112.0,leisure only
+67113.0,both
+67115.0,neither
+67116.0,leisure only
+67118.0,work only
+67121.0,neither
+67123.0,both
+67129.0,both
+67132.0,neither
+67134.0,leisure only
+67137.0,neither
+67143.0,work only
+67144.0,leisure only
+67149.0,neither
+67153.0,neither
+67169.0,both
+67171.0,neither
+67173.0,work only
+67174.0,leisure only
+67182.0,work only
+67183.0,neither
+67184.0,work only
+67185.0,neither
+67190.0,neither
+67192.0,neither
+67193.0,neither
+67194.0,leisure only
+67195.0,work only
+67198.0,both
+67199.0,leisure only
+67200.0,leisure only
+67201.0,work only
+67203.0,work only
+67210.0,neither
+67214.0,leisure only
+67217.0,neither
+67220.0,leisure only
+67221.0,leisure only
+67223.0,leisure only
+67226.0,neither
+67228.0,leisure only
+67229.0,neither
+67243.0,leisure only
+67252.0,leisure only
+67259.0,work only
+67269.0,leisure only
+67270.0,neither
+67273.0,neither
+67274.0,neither
+67276.0,neither
+67283.0,neither
+67288.0,both
+67293.0,leisure only
+67297.0,both
+67298.0,work only
+67306.0,work only
+67308.0,leisure only
+67310.0,work only
+67312.0,work only
+67315.0,work only
+67318.0,work only
+67321.0,work only
+67330.0,work only
+67332.0,neither
+67333.0,both
+67342.0,neither
+67343.0,work only
+67344.0,both
+67349.0,work only
+67356.0,work only
+67362.0,leisure only
+67363.0,neither
+67365.0,leisure only
+67368.0,work only
+67370.0,work only
+67375.0,neither
+67381.0,neither
+67388.0,neither
+67391.0,neither
+67395.0,neither
+67406.0,leisure only
+67407.0,leisure only
+67408.0,neither
+67411.0,both
+67417.0,leisure only
+67420.0,neither
+67425.0,neither
+67427.0,leisure only
+67429.0,work only
+67434.0,leisure only
+67436.0,leisure only
+67439.0,neither
+67442.0,leisure only
+67445.0,neither
+67446.0,work only
+67447.0,work only
+67449.0,leisure only
+67450.0,neither
+67452.0,neither
+67459.0,neither
+67462.0,leisure only
+67463.0,neither
+67466.0,both
+67469.0,neither
+67470.0,leisure only
+67471.0,work only
+67475.0,neither
+67477.0,work only
+67488.0,neither
+67490.0,work only
+67492.0,leisure only
+67501.0,neither
+67502.0,leisure only
+67503.0,neither
+67516.0,neither
+67517.0,both
+67522.0,both
+67526.0,neither
+67530.0,neither
+67534.0,work only
+67535.0,work only
+67537.0,leisure only
+67538.0,work only
+67544.0,work only
+67560.0,work only
+67571.0,neither
+67584.0,both
+67590.0,both
+67591.0,leisure only
+67592.0,leisure only
+67596.0,neither
+67602.0,work only
+67604.0,neither
+67607.0,neither
+67613.0,both
+67614.0,work only
+67619.0,both
+67620.0,neither
+67621.0,work only
+67627.0,both
+67632.0,neither
+67635.0,work only
+67640.0,work only
+67642.0,leisure only
+67644.0,leisure only
+67646.0,both
+67652.0,work only
+67653.0,neither
+67666.0,neither
+67670.0,leisure only
+67675.0,both
+67677.0,neither
+67683.0,neither
+67696.0,neither
+67698.0,both
+67699.0,both
+67701.0,leisure only
+67708.0,work only
+67710.0,work only
+67713.0,neither
+67716.0,leisure only
+67718.0,leisure only
+67719.0,both
+67720.0,work only
+67722.0,both
+67726.0,work only
+67740.0,leisure only
+67751.0,work only
+67761.0,work only
+67763.0,neither
+67766.0,neither
+67767.0,neither
+67773.0,neither
+67774.0,neither
+67775.0,leisure only
+67782.0,work only
+67786.0,neither
+67787.0,leisure only
+67788.0,both
+67793.0,work only
+67798.0,work only
+67820.0,neither
+67824.0,leisure only
+67826.0,leisure only
+67827.0,leisure only
+67828.0,work only
+67834.0,leisure only
+67841.0,both
+67844.0,work only
+67845.0,leisure only
+67850.0,neither
+67855.0,both
+67857.0,leisure only
+67861.0,neither
+67864.0,leisure only
+67866.0,leisure only
+67870.0,leisure only
+67889.0,work only
+67891.0,leisure only
+67893.0,leisure only
+67898.0,neither
+67902.0,work only
+67912.0,neither
+67917.0,work only
+67919.0,neither
+67924.0,leisure only
+67926.0,neither
+67927.0,leisure only
+67928.0,both
+67930.0,neither
+67935.0,work only
+67938.0,leisure only
+67948.0,leisure only
+67962.0,both
+67964.0,neither
+67966.0,neither
+67967.0,neither
+67969.0,work only
+67972.0,work only
+67974.0,work only
+67979.0,neither
+67984.0,leisure only
+67989.0,leisure only
+67991.0,neither
+67992.0,leisure only
+67998.0,leisure only
+68000.0,work only
+68004.0,neither
+68013.0,neither
+68016.0,neither
+68017.0,work only
+68021.0,work only
+68022.0,both
+68024.0,leisure only
+68027.0,neither
+68029.0,both
+68038.0,neither
+68040.0,work only
+68041.0,neither
+68042.0,leisure only
+68043.0,neither
+68046.0,neither
+68052.0,work only
+68058.0,work only
+68061.0,both
+68062.0,leisure only
+68063.0,both
+68065.0,work only
+68066.0,work only
+68075.0,work only
+68076.0,work only
+68078.0,neither
+68080.0,work only
+68089.0,work only
+68093.0,work only
+68109.0,work only
+68110.0,work only
+68112.0,leisure only
+68117.0,work only
+68119.0,neither
+68120.0,neither
+68127.0,work only
+68131.0,both
+68135.0,leisure only
+68137.0,both
+68139.0,neither
+68142.0,leisure only
+68144.0,work only
+68151.0,leisure only
+68152.0,work only
+68154.0,leisure only
+68155.0,leisure only
+68156.0,leisure only
+68157.0,neither
+68159.0,work only
+68169.0,leisure only
+68170.0,work only
+68171.0,leisure only
+68173.0,work only
+68177.0,neither
+68180.0,leisure only
+68182.0,both
+68185.0,work only
+68196.0,neither
+68197.0,work only
+68205.0,work only
+68210.0,leisure only
+68219.0,both
+68222.0,work only
+68226.0,both
+68227.0,neither
+68229.0,leisure only
+68230.0,both
+68237.0,neither
+68249.0,work only
+68251.0,neither
+68252.0,work only
+68254.0,leisure only
+68255.0,neither
+68256.0,work only
+68263.0,neither
+68270.0,both
+68271.0,work only
+68277.0,neither
+68279.0,leisure only
+68281.0,work only
+68283.0,neither
+68301.0,work only
+68310.0,leisure only
+68311.0,neither
+68312.0,neither
+68319.0,neither
+68322.0,both
+68324.0,neither
+68330.0,neither
+68334.0,both
+68337.0,work only
+68338.0,work only
+68339.0,leisure only
+68344.0,work only
+68348.0,neither
+68351.0,leisure only
+68353.0,both
+68354.0,neither
+68365.0,both
+68374.0,neither
+68380.0,leisure only
+68384.0,both
+68385.0,neither
+68393.0,leisure only
+68394.0,neither
+68401.0,leisure only
+68403.0,neither
+68411.0,both
+68412.0,both
+68416.0,work only
+68420.0,both
+68423.0,neither
+68438.0,leisure only
+68441.0,both
+68444.0,both
+68448.0,leisure only
+68450.0,neither
+68451.0,leisure only
+68452.0,work only
+68458.0,neither
+68464.0,work only
+68468.0,work only
+68469.0,neither
+68474.0,leisure only
+68477.0,leisure only
+68478.0,both
+68484.0,work only
+68485.0,leisure only
+68488.0,leisure only
+68493.0,neither
+68497.0,leisure only
+68498.0,neither
+68499.0,work only
+68505.0,both
+68507.0,work only
+68508.0,leisure only
+68513.0,neither
+68516.0,leisure only
+68517.0,neither
+68518.0,neither
+68523.0,neither
+68526.0,work only
+68556.0,neither
+68560.0,work only
+68565.0,neither
+68567.0,neither
+68571.0,work only
+68572.0,neither
+68573.0,work only
+68575.0,neither
+68580.0,neither
+68581.0,leisure only
+68582.0,work only
+68589.0,work only
+68591.0,neither
+68592.0,neither
+68593.0,both
+68595.0,neither
+68601.0,work only
+68602.0,leisure only
+68612.0,neither
+68619.0,work only
+68624.0,both
+68630.0,both
+68632.0,neither
+68633.0,neither
+68635.0,leisure only
+68640.0,neither
+68646.0,neither
+68647.0,neither
+68648.0,neither
+68652.0,both
+68660.0,work only
+68661.0,neither
+68663.0,both
+68667.0,neither
+68676.0,work only
+68679.0,both
+68680.0,work only
+68683.0,work only
+68686.0,neither
+68687.0,work only
+68688.0,neither
+68690.0,leisure only
+68693.0,both
+68694.0,neither
+68702.0,neither
+68703.0,neither
+68706.0,work only
+68707.0,neither
+68714.0,neither
+68715.0,neither
+68720.0,neither
+68721.0,neither
+68722.0,work only
+68726.0,neither
+68732.0,neither
+68737.0,neither
+68738.0,both
+68739.0,work only
+68740.0,neither
+68741.0,work only
+68746.0,neither
+68749.0,leisure only
+68751.0,work only
+68752.0,neither
+68753.0,neither
+68763.0,work only
+68773.0,neither
+68781.0,leisure only
+68783.0,both
+68790.0,neither
+68802.0,neither
+68807.0,leisure only
+68808.0,neither
+68812.0,both
+68813.0,neither
+68814.0,work only
+68817.0,leisure only
+68827.0,leisure only
+68828.0,both
+68833.0,neither
+68836.0,neither
+68837.0,work only
+68842.0,neither
+68846.0,leisure only
+68847.0,neither
+68850.0,both
+68859.0,leisure only
+68864.0,neither
+68865.0,neither
+68866.0,neither
+68869.0,leisure only
+68871.0,leisure only
+68873.0,both
+68877.0,work only
+68882.0,leisure only
+68884.0,neither
+68886.0,leisure only
+68901.0,leisure only
+68914.0,neither
+68915.0,neither
+68916.0,work only
+68917.0,leisure only
+68931.0,leisure only
+68935.0,work only
+68936.0,neither
+68937.0,leisure only
+68949.0,work only
+68950.0,neither
+68953.0,both
+68955.0,work only
+68961.0,both
+68964.0,both
+68971.0,leisure only
+68976.0,neither
+68978.0,both
+68979.0,leisure only
+68990.0,neither
+68991.0,neither
+68993.0,neither
+68998.0,leisure only
+69006.0,neither
+69009.0,both
+69011.0,work only
+69020.0,leisure only
+69025.0,neither
+69027.0,leisure only
+69034.0,leisure only
+69035.0,work only
+69037.0,neither
+69038.0,leisure only
+69042.0,work only
+69045.0,neither
+69047.0,leisure only
+69055.0,neither
+69056.0,neither
+69060.0,both
+69061.0,neither
+69065.0,leisure only
+69077.0,neither
+69078.0,work only
+69085.0,leisure only
+69086.0,neither
+69089.0,neither
+69091.0,both
+69097.0,neither
+69101.0,work only
+69103.0,work only
+69110.0,neither
+69117.0,work only
+69123.0,neither
+69125.0,both
+69131.0,leisure only
+69137.0,work only
+69146.0,both
+69147.0,neither
+69151.0,leisure only
+69152.0,both
+69158.0,work only
+69161.0,both
+69170.0,leisure only
+69171.0,neither
+69172.0,neither
+69175.0,work only
+69176.0,neither
+69177.0,both
+69181.0,leisure only
+69185.0,leisure only
+69200.0,leisure only
+69201.0,leisure only
+69207.0,neither
+69212.0,neither
+69213.0,neither
+69221.0,work only
+69223.0,leisure only
+69227.0,neither
+69229.0,work only
+69236.0,work only
+69237.0,leisure only
+69241.0,leisure only
+69243.0,leisure only
+69245.0,neither
+69248.0,neither
+69250.0,work only
+69253.0,leisure only
+69256.0,work only
+69257.0,leisure only
+69258.0,neither
+69259.0,leisure only
+69266.0,neither
+69267.0,leisure only
+69272.0,leisure only
+69277.0,leisure only
+69279.0,leisure only
+69286.0,neither
+69287.0,leisure only
+69288.0,neither
+69300.0,leisure only
+69314.0,neither
+69321.0,leisure only
+69322.0,work only
+69324.0,work only
+69325.0,work only
+69337.0,neither
+69339.0,neither
+69343.0,neither
+69351.0,work only
+69354.0,leisure only
+69355.0,neither
+69363.0,leisure only
+69365.0,neither
+69368.0,neither
+69378.0,neither
+69380.0,work only
+69387.0,leisure only
+69391.0,work only
+69392.0,work only
+69393.0,leisure only
+69394.0,neither
+69397.0,leisure only
+69402.0,leisure only
+69403.0,work only
+69404.0,neither
+69405.0,both
+69409.0,leisure only
+69413.0,neither
+69419.0,leisure only
+69422.0,neither
+69427.0,work only
+69434.0,work only
+69436.0,leisure only
+69443.0,neither
+69446.0,work only
+69450.0,work only
+69452.0,neither
+69453.0,work only
+69458.0,leisure only
+69460.0,neither
+69462.0,work only
+69463.0,both
+69464.0,neither
+69472.0,leisure only
+69474.0,neither
+69488.0,work only
+69489.0,both
+69494.0,neither
+69497.0,leisure only
+69498.0,leisure only
+69502.0,neither
+69504.0,leisure only
+69508.0,both
+69509.0,work only
+69511.0,neither
+69513.0,neither
+69514.0,both
+69519.0,work only
+69520.0,leisure only
+69523.0,neither
+69525.0,work only
+69527.0,neither
+69532.0,neither
+69533.0,both
+69534.0,neither
+69536.0,neither
+69537.0,leisure only
+69540.0,leisure only
+69546.0,leisure only
+69556.0,work only
+69560.0,leisure only
+69564.0,leisure only
+69569.0,neither
+69572.0,neither
+69574.0,both
+69577.0,both
+69580.0,work only
+69581.0,both
+69591.0,leisure only
+69594.0,leisure only
+69596.0,neither
+69598.0,neither
+69600.0,leisure only
+69603.0,both
+69613.0,work only
+69616.0,neither
+69617.0,leisure only
+69619.0,work only
+69620.0,work only
+69621.0,neither
+69625.0,neither
+69626.0,neither
+69630.0,both
+69632.0,neither
+69633.0,work only
+69637.0,work only
+69640.0,both
+69644.0,work only
+69647.0,work only
+69650.0,neither
+69656.0,neither
+69661.0,neither
+69665.0,neither
+69668.0,leisure only
+69674.0,work only
+69679.0,leisure only
+69687.0,leisure only
+69688.0,neither
+69689.0,work only
+69692.0,neither
+69693.0,neither
+69697.0,leisure only
+69700.0,neither
+69710.0,neither
+69711.0,work only
+69712.0,neither
+69721.0,work only
+69728.0,neither
+69732.0,leisure only
+69738.0,work only
+69743.0,neither
+69746.0,neither
+69747.0,neither
+69748.0,leisure only
+69750.0,work only
+69755.0,neither
+69764.0,both
+69765.0,neither
+69768.0,work only
+69773.0,neither
+69774.0,work only
+69777.0,neither
+69778.0,neither
+69783.0,neither
+69787.0,neither
+69793.0,both
+69797.0,neither
+69798.0,leisure only
+69803.0,leisure only
+69811.0,work only
+69813.0,leisure only
+69817.0,leisure only
+69822.0,neither
+69832.0,leisure only
+69838.0,work only
+69842.0,neither
+69843.0,leisure only
+69854.0,neither
+69855.0,neither
+69856.0,neither
+69862.0,leisure only
+69868.0,both
+69872.0,work only
+69875.0,work only
+69877.0,neither
+69879.0,both
+69880.0,both
+69884.0,neither
+69892.0,neither
+69893.0,neither
+69896.0,work only
+69899.0,work only
+69902.0,neither
+69906.0,work only
+69910.0,work only
+69916.0,neither
+69922.0,leisure only
+69923.0,leisure only
+69930.0,neither
+69931.0,neither
+69936.0,leisure only
+69940.0,work only
+69943.0,leisure only
+69948.0,neither
+69954.0,neither
+69957.0,leisure only
+69962.0,neither
+69965.0,leisure only
+69973.0,work only
+69981.0,leisure only
+69990.0,neither
+69992.0,leisure only
+69996.0,leisure only
+69997.0,leisure only
+70000.0,neither
+70009.0,leisure only
+70010.0,neither
+70014.0,both
+70018.0,neither
+70026.0,both
+70031.0,both
+70046.0,neither
+70050.0,work only
+70055.0,neither
+70058.0,leisure only
+70063.0,neither
+70064.0,work only
+70066.0,neither
+70069.0,work only
+70072.0,neither
+70075.0,neither
+70077.0,neither
+70078.0,neither
+70082.0,leisure only
+70088.0,neither
+70094.0,neither
+70095.0,neither
+70101.0,neither
+70103.0,neither
+70104.0,leisure only
+70105.0,neither
+70109.0,leisure only
+70115.0,work only
+70117.0,neither
+70122.0,neither
+70125.0,neither
+70130.0,neither
+70134.0,neither
+70136.0,leisure only
+70143.0,neither
+70145.0,leisure only
+70148.0,leisure only
+70150.0,neither
+70152.0,leisure only
+70153.0,work only
+70158.0,neither
+70160.0,neither
+70161.0,neither
+70163.0,neither
+70166.0,both
+70169.0,neither
+70175.0,both
+70176.0,neither
+70186.0,neither
+70191.0,neither
+70192.0,leisure only
+70194.0,leisure only
+70196.0,work only
+70200.0,both
+70202.0,leisure only
+70206.0,leisure only
+70212.0,neither
+70213.0,neither
+70217.0,leisure only
+70222.0,leisure only
+70223.0,work only
+70225.0,neither
+70230.0,neither
+70231.0,neither
+70234.0,work only
+70236.0,neither
+70238.0,both
+70239.0,work only
+70254.0,neither
+70258.0,leisure only
+70263.0,work only
+70265.0,leisure only
+70266.0,neither
+70267.0,work only
+70268.0,work only
+70276.0,neither
+70281.0,neither
+70282.0,both
+70293.0,neither
+70295.0,both
+70299.0,neither
+70301.0,neither
+70302.0,leisure only
+70303.0,both
+70307.0,work only
+70313.0,neither
+70317.0,neither
+70328.0,leisure only
+70333.0,neither
+70337.0,neither
+70338.0,both
+70355.0,leisure only
+70358.0,neither
+70368.0,leisure only
+70369.0,work only
+70378.0,leisure only
+70384.0,both
+70387.0,leisure only
+70394.0,leisure only
+70398.0,work only
+70401.0,neither
+70405.0,neither
+70408.0,leisure only
+70413.0,leisure only
+70414.0,leisure only
+70416.0,both
+70423.0,leisure only
+70424.0,neither
+70427.0,neither
+70429.0,neither
+70430.0,leisure only
+70431.0,neither
+70432.0,neither
+70437.0,leisure only
+70442.0,neither
+70446.0,neither
+70448.0,work only
+70457.0,neither
+70470.0,leisure only
+70473.0,neither
+70474.0,leisure only
+70476.0,both
+70478.0,leisure only
+70479.0,neither
+70480.0,leisure only
+70481.0,both
+70485.0,neither
+70489.0,leisure only
+70499.0,work only
+70501.0,neither
+70504.0,neither
+70511.0,neither
+70512.0,leisure only
+70517.0,neither
+70521.0,leisure only
+70522.0,leisure only
+70523.0,both
+70531.0,neither
+70533.0,leisure only
+70535.0,work only
+70536.0,leisure only
+70545.0,both
+70547.0,work only
+70551.0,work only
+70554.0,neither
+70561.0,leisure only
+70566.0,neither
+70575.0,neither
+70580.0,leisure only
+70581.0,work only
+70584.0,leisure only
+70586.0,neither
+70590.0,neither
+70598.0,neither
+70599.0,work only
+70603.0,neither
+70604.0,leisure only
+70605.0,neither
+70607.0,neither
+70613.0,work only
+70622.0,neither
+70623.0,work only
+70624.0,both
+70626.0,work only
+70627.0,neither
+70629.0,leisure only
+70633.0,leisure only
+70638.0,work only
+70639.0,work only
+70644.0,both
+70647.0,work only
+70654.0,work only
+70663.0,both
+70677.0,leisure only
+70678.0,both
+70681.0,both
+70682.0,neither
+70686.0,neither
+70687.0,neither
+70695.0,neither
+70696.0,neither
+70697.0,leisure only
+70701.0,leisure only
+70702.0,work only
+70703.0,work only
+70704.0,neither
+70708.0,neither
+70713.0,leisure only
+70716.0,leisure only
+70727.0,leisure only
+70730.0,neither
+70736.0,leisure only
+70738.0,leisure only
+70741.0,neither
+70748.0,work only
+70750.0,neither
+70751.0,both
+70753.0,neither
+70755.0,work only
+70757.0,leisure only
+70758.0,both
+70759.0,work only
+70761.0,neither
+70776.0,neither
+70783.0,leisure only
+70786.0,leisure only
+70788.0,neither
+70790.0,leisure only
+70791.0,work only
+70792.0,neither
+70797.0,neither
+70801.0,leisure only
+70806.0,work only
+70807.0,work only
+70811.0,work only
+70812.0,neither
+70816.0,neither
+70821.0,both
+70825.0,neither
+70837.0,neither
+70838.0,work only
+70850.0,work only
+70851.0,leisure only
+70860.0,both
+70865.0,both
+70869.0,neither
+70871.0,work only
+70878.0,neither
+70881.0,leisure only
+70887.0,neither
+70899.0,leisure only
+70900.0,neither
+70906.0,work only
+70908.0,leisure only
+70911.0,neither
+70913.0,leisure only
+70920.0,neither
+70923.0,leisure only
+70925.0,neither
+70927.0,work only
+70931.0,both
+70935.0,neither
+70936.0,work only
+70938.0,both
+70939.0,neither
+70940.0,both
+70941.0,leisure only
+70962.0,neither
+70964.0,neither
+70969.0,work only
+70970.0,both
+70974.0,neither
+70975.0,leisure only
+70979.0,leisure only
+70980.0,work only
+70981.0,neither
+70982.0,neither
+70983.0,both
+70987.0,both
+70993.0,both
+70995.0,neither
+70996.0,leisure only
+70997.0,neither
+71008.0,leisure only
+71011.0,neither
+71015.0,leisure only
+71036.0,leisure only
+71037.0,leisure only
+71039.0,leisure only
+71042.0,work only
+71046.0,work only
+71053.0,both
+71054.0,work only
+71059.0,neither
+71060.0,work only
+71061.0,work only
+71063.0,neither
+71065.0,both
+71072.0,leisure only
+71078.0,neither
+71079.0,neither
+71083.0,work only
+71090.0,leisure only
+71091.0,neither
+71093.0,work only
+71094.0,leisure only
+71095.0,leisure only
+71107.0,leisure only
+71108.0,neither
+71112.0,neither
+71113.0,neither
+71114.0,leisure only
+71118.0,neither
+71119.0,both
+71122.0,leisure only
+71123.0,leisure only
+71133.0,leisure only
+71140.0,neither
+71143.0,leisure only
+71146.0,both
+71155.0,leisure only
+71157.0,neither
+71158.0,neither
+71159.0,leisure only
+71161.0,both
+71164.0,leisure only
+71172.0,leisure only
+71182.0,both
+71183.0,work only
+71189.0,leisure only
+71195.0,neither
+71197.0,neither
+71200.0,leisure only
+71201.0,neither
+71204.0,work only
+71206.0,both
+71208.0,both
+71211.0,neither
+71216.0,neither
+71217.0,work only
+71218.0,leisure only
+71219.0,neither
+71222.0,both
+71224.0,both
+71227.0,both
+71239.0,neither
+71245.0,both
+71252.0,neither
+71259.0,both
+71264.0,leisure only
+71271.0,work only
+71272.0,both
+71274.0,both
+71280.0,work only
+71282.0,neither
+71286.0,work only
+71288.0,leisure only
+71289.0,both
+71292.0,neither
+71295.0,both
+71296.0,neither
+71300.0,neither
+71306.0,both
+71307.0,neither
+71308.0,neither
+71312.0,neither
+71315.0,neither
+71316.0,work only
+71321.0,neither
+71322.0,leisure only
+71324.0,both
+71328.0,neither
+71333.0,leisure only
+71336.0,neither
+71341.0,neither
+71343.0,leisure only
+71344.0,neither
+71348.0,neither
+71351.0,neither
+71354.0,work only
+71356.0,both
+71357.0,leisure only
+71361.0,neither
+71365.0,leisure only
+71368.0,leisure only
+71371.0,neither
+71372.0,work only
+71374.0,neither
+71381.0,work only
+71388.0,neither
+71393.0,leisure only
+71395.0,leisure only
+71397.0,neither
+71407.0,neither
+71409.0,both
+71412.0,neither
+71413.0,work only
+71416.0,leisure only
+71417.0,neither
+71419.0,leisure only
+71422.0,both
+71428.0,work only
+71430.0,work only
+71433.0,both
+71449.0,leisure only
+71451.0,work only
+71452.0,leisure only
+71460.0,work only
+71465.0,both
+71467.0,both
+71473.0,neither
+71476.0,both
+71478.0,work only
+71481.0,neither
+71482.0,both
+71488.0,both
+71489.0,neither
+71494.0,neither
+71495.0,work only
+71496.0,neither
+71505.0,neither
+71515.0,neither
+71516.0,leisure only
+71517.0,neither
+71528.0,leisure only
+71529.0,work only
+71532.0,leisure only
+71535.0,neither
+71540.0,neither
+71542.0,neither
+71544.0,neither
+71545.0,leisure only
+71547.0,both
+71554.0,work only
+71561.0,neither
+71565.0,both
+71566.0,neither
+71567.0,leisure only
+71569.0,both
+71571.0,work only
+71575.0,work only
+71577.0,neither
+71578.0,both
+71580.0,neither
+71581.0,both
+71582.0,work only
+71584.0,leisure only
+71585.0,neither
+71594.0,leisure only
+71595.0,neither
+71598.0,neither
+71599.0,neither
+71604.0,both
+71605.0,neither
+71609.0,work only
+71615.0,work only
+71619.0,work only
+71625.0,work only
+71626.0,both
+71628.0,neither
+71631.0,leisure only
+71635.0,both
+71640.0,neither
+71643.0,neither
+71650.0,work only
+71651.0,neither
+71656.0,neither
+71657.0,leisure only
+71658.0,both
+71659.0,work only
+71670.0,work only
+71671.0,work only
+71677.0,both
+71679.0,neither
+71681.0,neither
+71688.0,neither
+71695.0,neither
+71698.0,neither
+71706.0,both
+71717.0,neither
+71725.0,neither
+71728.0,leisure only
+71732.0,work only
+71737.0,work only
+71741.0,neither
+71745.0,both
+71748.0,both
+71751.0,work only
+71752.0,work only
+71755.0,work only
+71756.0,work only
+71757.0,leisure only
+71760.0,leisure only
+71763.0,neither
+71765.0,leisure only
+71769.0,work only
+71770.0,neither
+71778.0,leisure only
+71784.0,neither
+71786.0,leisure only
+71792.0,leisure only
+71796.0,leisure only
+71798.0,work only
+71799.0,both
+71800.0,both
+71802.0,both
+71810.0,work only
+71813.0,leisure only
+71819.0,work only
+71820.0,leisure only
+71824.0,neither
+71828.0,neither
+71831.0,neither
+71836.0,work only
+71839.0,both
+71841.0,work only
+71847.0,leisure only
+71848.0,leisure only
+71849.0,both
+71857.0,leisure only
+71863.0,leisure only
+71867.0,leisure only
+71868.0,neither
+71870.0,neither
+71873.0,leisure only
+71875.0,leisure only
+71878.0,neither
+71881.0,both
+71886.0,both
+71891.0,neither
+71895.0,neither
+71898.0,neither
+71902.0,both
+71904.0,work only
+71908.0,work only
+71909.0,neither
+71911.0,work only
+71912.0,work only
+71915.0,neither
+73558.0,neither
+73562.0,work only
+73566.0,work only
+73567.0,work only
+73568.0,neither
+73577.0,neither
+73581.0,leisure only
+73582.0,neither
+73585.0,leisure only
+73589.0,leisure only
+73592.0,both
+73595.0,work only
+73596.0,neither
+73600.0,both
+73603.0,neither
+73613.0,neither
+73616.0,leisure only
+73619.0,work only
+73623.0,neither
+73629.0,leisure only
+73631.0,work only
+73632.0,neither
+73633.0,leisure only
+73642.0,neither
+73645.0,work only
+73654.0,neither
+73655.0,both
+73656.0,neither
+73658.0,leisure only
+73660.0,leisure only
+73661.0,both
+73663.0,work only
+73671.0,neither
+73673.0,neither
+73675.0,neither
+73676.0,work only
+73677.0,neither
+73678.0,work only
+73684.0,neither
+73688.0,leisure only
+73692.0,neither
+73697.0,both
+73698.0,both
+73701.0,leisure only
+73702.0,work only
+73706.0,work only
+73708.0,neither
+73714.0,work only
+73715.0,leisure only
+73716.0,leisure only
+73718.0,neither
+73720.0,work only
+73729.0,neither
+73738.0,work only
+73740.0,neither
+73757.0,leisure only
+73770.0,neither
+73772.0,leisure only
+73785.0,leisure only
+73795.0,work only
+73801.0,leisure only
+73805.0,work only
+73806.0,neither
+73807.0,neither
+73808.0,neither
+73809.0,neither
+73810.0,neither
+73813.0,neither
+73816.0,work only
+73820.0,neither
+73821.0,neither
+73823.0,work only
+73831.0,work only
+73833.0,work only
+73837.0,leisure only
+73843.0,leisure only
+73846.0,work only
+73847.0,both
+73850.0,leisure only
+73852.0,neither
+73858.0,neither
+73859.0,both
+73860.0,work only
+73862.0,leisure only
+73863.0,leisure only
+73865.0,work only
+73866.0,neither
+73870.0,work only
+73875.0,both
+73878.0,work only
+73880.0,work only
+73884.0,work only
+73888.0,neither
+73899.0,neither
+73900.0,leisure only
+73901.0,leisure only
+73902.0,leisure only
+73906.0,work only
+73908.0,work only
+73910.0,neither
+73913.0,leisure only
+73916.0,work only
+73918.0,both
+73926.0,neither
+73928.0,leisure only
+73932.0,work only
+73934.0,work only
+73937.0,neither
+73941.0,both
+73945.0,work only
+73949.0,both
+73955.0,both
+73957.0,neither
+73962.0,work only
+73964.0,work only
+73974.0,both
+73977.0,neither
+73981.0,both
+73985.0,work only
+73990.0,neither
+73993.0,both
+73994.0,work only
+73995.0,leisure only
+73998.0,leisure only
+73999.0,leisure only
+74001.0,work only
+74002.0,work only
+74003.0,neither
+74004.0,neither
+74005.0,both
+74006.0,neither
+74008.0,neither
+74010.0,neither
+74011.0,neither
+74013.0,neither
+74016.0,leisure only
+74022.0,work only
+74025.0,work only
+74027.0,leisure only
+74029.0,leisure only
+74032.0,leisure only
+74037.0,both
+74038.0,work only
+74045.0,neither
+74046.0,leisure only
+74047.0,work only
+74049.0,neither
+74050.0,neither
+74051.0,leisure only
+74054.0,leisure only
+74055.0,neither
+74057.0,neither
+74059.0,leisure only
+74072.0,leisure only
+74078.0,both
+74087.0,leisure only
+74096.0,work only
+74097.0,leisure only
+74099.0,work only
+74110.0,neither
+74115.0,work only
+74116.0,both
+74118.0,neither
+74119.0,work only
+74124.0,leisure only
+74126.0,neither
+74127.0,both
+74131.0,neither
+74134.0,neither
+74142.0,neither
+74143.0,both
+74144.0,work only
+74146.0,neither
+74154.0,both
+74159.0,both
+74164.0,neither
+74170.0,leisure only
+74172.0,neither
+74173.0,neither
+74178.0,both
+74180.0,neither
+74184.0,neither
+74186.0,work only
+74190.0,leisure only
+74191.0,work only
+74196.0,work only
+74198.0,work only
+74201.0,neither
+74207.0,leisure only
+74214.0,neither
+74222.0,both
+74224.0,work only
+74230.0,both
+74235.0,neither
+74239.0,neither
+74243.0,work only
+74251.0,work only
+74259.0,both
+74264.0,neither
+74265.0,leisure only
+74270.0,neither
+74275.0,leisure only
+74276.0,neither
+74278.0,neither
+74279.0,work only
+74281.0,work only
+74283.0,work only
+74284.0,neither
+74285.0,leisure only
+74290.0,leisure only
+74292.0,neither
+74293.0,neither
+74295.0,leisure only
+74296.0,both
+74300.0,neither
+74301.0,work only
+74312.0,leisure only
+74317.0,leisure only
+74318.0,leisure only
+74323.0,leisure only
+74328.0,work only
+74331.0,neither
+74338.0,leisure only
+74340.0,work only
+74341.0,leisure only
+74345.0,leisure only
+74348.0,both
+74349.0,work only
+74366.0,work only
+74378.0,work only
+74379.0,leisure only
+74381.0,leisure only
+74383.0,both
+74384.0,both
+74386.0,both
+74388.0,neither
+74393.0,leisure only
+74394.0,neither
+74396.0,neither
+74400.0,work only
+74403.0,work only
+74411.0,neither
+74412.0,neither
+74417.0,neither
+74418.0,leisure only
+74422.0,leisure only
+74424.0,leisure only
+74425.0,neither
+74433.0,work only
+74436.0,work only
+74437.0,neither
+74440.0,leisure only
+74441.0,neither
+74445.0,both
+74449.0,work only
+74454.0,leisure only
+74455.0,both
+74460.0,neither
+74462.0,work only
+74463.0,neither
+74466.0,work only
+74476.0,work only
+74479.0,neither
+74489.0,leisure only
+74493.0,work only
+74498.0,leisure only
+74502.0,leisure only
+74504.0,both
+74505.0,work only
+74510.0,neither
+74511.0,leisure only
+74524.0,leisure only
+74529.0,work only
+74532.0,both
+74534.0,neither
+74543.0,leisure only
+74547.0,work only
+74551.0,leisure only
+74556.0,work only
+74557.0,work only
+74563.0,neither
+74564.0,neither
+74570.0,both
+74571.0,both
+74582.0,work only
+74583.0,work only
+74589.0,both
+74594.0,both
+74596.0,work only
+74600.0,neither
+74601.0,neither
+74609.0,leisure only
+74612.0,neither
+74613.0,work only
+74624.0,work only
+74628.0,neither
+74632.0,leisure only
+74633.0,neither
+74636.0,neither
+74638.0,leisure only
+74641.0,leisure only
+74642.0,leisure only
+74650.0,neither
+74654.0,leisure only
+74655.0,neither
+74656.0,work only
+74660.0,neither
+74673.0,work only
+74680.0,both
+74683.0,leisure only
+74686.0,work only
+74689.0,neither
+74692.0,work only
+74697.0,work only
+74698.0,work only
+74702.0,neither
+74707.0,leisure only
+74711.0,leisure only
+74728.0,neither
+74731.0,work only
+74733.0,both
+74734.0,work only
+74743.0,leisure only
+74744.0,work only
+74745.0,work only
+74751.0,leisure only
+74756.0,neither
+74766.0,both
+74769.0,leisure only
+74781.0,both
+74787.0,work only
+74794.0,both
+74797.0,neither
+74801.0,leisure only
+74803.0,work only
+74814.0,work only
+74815.0,both
+74817.0,neither
+74818.0,work only
+74822.0,neither
+74824.0,leisure only
+74826.0,both
+74831.0,neither
+74832.0,neither
+74839.0,leisure only
+74843.0,both
+74845.0,leisure only
+74859.0,neither
+74860.0,leisure only
+74866.0,both
+74867.0,neither
+74872.0,leisure only
+74874.0,neither
+74879.0,neither
+74882.0,work only
+74883.0,both
+74889.0,work only
+74891.0,neither
+74897.0,work only
+74902.0,both
+74905.0,leisure only
+74918.0,work only
+74919.0,neither
+74923.0,both
+74928.0,work only
+74933.0,neither
+74938.0,leisure only
+74941.0,neither
+74942.0,leisure only
+74945.0,both
+74950.0,leisure only
+74954.0,both
+74963.0,work only
+74969.0,neither
+74971.0,leisure only
+74972.0,leisure only
+74974.0,neither
+74990.0,both
+74996.0,leisure only
+75004.0,neither
+75018.0,work only
+75023.0,both
+75032.0,both
+75047.0,neither
+75058.0,neither
+75060.0,work only
+75061.0,leisure only
+75063.0,both
+75066.0,leisure only
+75071.0,neither
+75075.0,leisure only
+75085.0,neither
+75092.0,neither
+75093.0,work only
+75097.0,leisure only
+75104.0,leisure only
+75105.0,leisure only
+75109.0,leisure only
+75111.0,leisure only
+75114.0,neither
+75118.0,neither
+75123.0,leisure only
+75124.0,both
+75127.0,neither
+75128.0,neither
+75132.0,work only
+75136.0,work only
+75146.0,neither
+75149.0,neither
+75155.0,neither
+75156.0,both
+75157.0,leisure only
+75159.0,work only
+75175.0,leisure only
+75181.0,neither
+75187.0,neither
+75188.0,leisure only
+75190.0,neither
+75196.0,neither
+75202.0,work only
+75211.0,neither
+75212.0,work only
+75216.0,work only
+75220.0,work only
+75221.0,both
+75236.0,leisure only
+75251.0,both
+75252.0,neither
+75256.0,neither
+75260.0,both
+75268.0,work only
+75269.0,both
+75270.0,work only
+75274.0,neither
+75278.0,both
+75283.0,leisure only
+75289.0,neither
+75302.0,leisure only
+75305.0,neither
+75306.0,neither
+75307.0,leisure only
+75309.0,neither
+75321.0,work only
+75325.0,work only
+75327.0,leisure only
+75328.0,work only
+75329.0,neither
+75330.0,both
+75331.0,leisure only
+75332.0,work only
+75333.0,both
+75334.0,neither
+75339.0,work only
+75340.0,neither
+75344.0,neither
+75346.0,both
+75361.0,both
+75362.0,both
+75364.0,leisure only
+75370.0,leisure only
+75375.0,work only
+75377.0,leisure only
+75389.0,neither
+75393.0,work only
+75395.0,both
+75403.0,work only
+75407.0,leisure only
+75409.0,neither
+75417.0,work only
+75418.0,neither
+75419.0,both
+75422.0,work only
+75423.0,both
+75425.0,both
+75428.0,neither
+75440.0,neither
+75444.0,neither
+75445.0,both
+75446.0,work only
+75447.0,neither
+75450.0,work only
+75451.0,both
+75458.0,work only
+75462.0,neither
+75465.0,neither
+75467.0,work only
+75468.0,neither
+75469.0,neither
+75472.0,leisure only
+75476.0,both
+75486.0,neither
+75492.0,both
+75499.0,both
+75504.0,both
+75506.0,neither
+75517.0,neither
+75519.0,leisure only
+75521.0,neither
+75524.0,neither
+75526.0,leisure only
+75528.0,neither
+75529.0,both
+75532.0,both
+75533.0,leisure only
+75534.0,neither
+75538.0,neither
+75540.0,neither
+75544.0,work only
+75546.0,work only
+75550.0,leisure only
+75556.0,both
+75557.0,neither
+75558.0,both
+75566.0,work only
+75571.0,neither
+75576.0,leisure only
+75588.0,both
+75590.0,neither
+75591.0,leisure only
+75592.0,both
+75595.0,neither
+75601.0,work only
+75612.0,neither
+75616.0,work only
+75619.0,both
+75621.0,neither
+75636.0,work only
+75643.0,both
+75646.0,both
+75647.0,work only
+75653.0,work only
+75654.0,work only
+75655.0,work only
+75660.0,neither
+75662.0,leisure only
+75663.0,neither
+75666.0,leisure only
+75669.0,neither
+75670.0,neither
+75681.0,work only
+75682.0,leisure only
+75684.0,leisure only
+75686.0,both
+75689.0,work only
+75690.0,both
+75698.0,neither
+75699.0,neither
+75700.0,leisure only
+75702.0,work only
+75704.0,both
+75705.0,neither
+75706.0,neither
+75709.0,neither
+75710.0,neither
+75714.0,neither
+75721.0,leisure only
+75723.0,leisure only
+75724.0,neither
+75725.0,leisure only
+75726.0,neither
+75737.0,work only
+75738.0,neither
+75742.0,both
+75743.0,neither
+75751.0,leisure only
+75755.0,leisure only
+75758.0,leisure only
+75762.0,work only
+75763.0,neither
+75768.0,neither
+75781.0,neither
+75784.0,work only
+75785.0,neither
+75786.0,work only
+75788.0,neither
+75789.0,neither
+75790.0,work only
+75797.0,work only
+75817.0,neither
+75823.0,neither
+75824.0,leisure only
+75825.0,neither
+75828.0,neither
+75835.0,both
+75837.0,work only
+75839.0,neither
+75840.0,neither
+75841.0,work only
+75845.0,work only
+75848.0,leisure only
+75850.0,neither
+75856.0,neither
+75858.0,neither
+75861.0,leisure only
+75869.0,both
+75871.0,leisure only
+75872.0,neither
+75874.0,work only
+75882.0,work only
+75883.0,neither
+75885.0,neither
+75888.0,neither
+75890.0,neither
+75893.0,neither
+75894.0,neither
+75895.0,neither
+75896.0,leisure only
+75898.0,work only
+75900.0,leisure only
+75903.0,work only
+75905.0,neither
+75907.0,neither
+75908.0,work only
+75910.0,neither
+75911.0,neither
+75915.0,leisure only
+75919.0,both
+75922.0,work only
+75924.0,neither
+75928.0,neither
+75929.0,work only
+75936.0,work only
+75938.0,neither
+75949.0,neither
+75951.0,leisure only
+75952.0,neither
+75954.0,neither
+75957.0,both
+75962.0,neither
+75966.0,both
+75969.0,both
+75970.0,work only
+75973.0,leisure only
+75977.0,both
+75980.0,neither
+75985.0,work only
+75986.0,both
+75992.0,neither
+75993.0,neither
+75997.0,both
+76007.0,neither
+76008.0,neither
+76010.0,work only
+76012.0,work only
+76015.0,both
+76018.0,work only
+76019.0,neither
+76023.0,leisure only
+76024.0,leisure only
+76025.0,leisure only
+76030.0,leisure only
+76034.0,neither
+76039.0,neither
+76040.0,neither
+76041.0,neither
+76048.0,neither
+76054.0,leisure only
+76060.0,neither
+76062.0,work only
+76064.0,both
+76067.0,both
+76069.0,neither
+76071.0,neither
+76073.0,work only
+76075.0,both
+76078.0,neither
+76081.0,neither
+76082.0,leisure only
+76084.0,neither
+76087.0,neither
+76088.0,leisure only
+76090.0,neither
+76095.0,neither
+76096.0,neither
+76097.0,both
+76103.0,leisure only
+76104.0,neither
+76107.0,work only
+76108.0,neither
+76109.0,leisure only
+76112.0,leisure only
+76119.0,work only
+76120.0,leisure only
+76126.0,neither
+76129.0,both
+76133.0,neither
+76136.0,work only
+76138.0,leisure only
+76140.0,work only
+76146.0,neither
+76148.0,work only
+76154.0,leisure only
+76161.0,work only
+76164.0,work only
+76174.0,neither
+76178.0,neither
+76180.0,work only
+76181.0,both
+76184.0,both
+76186.0,work only
+76187.0,neither
+76190.0,work only
+76193.0,neither
+76204.0,leisure only
+76206.0,leisure only
+76208.0,both
+76212.0,leisure only
+76215.0,neither
+76218.0,neither
+76220.0,neither
+76226.0,neither
+76231.0,work only
+76232.0,neither
+76236.0,leisure only
+76238.0,neither
+76240.0,work only
+76241.0,work only
+76243.0,neither
+76248.0,both
+76253.0,neither
+76256.0,neither
+76261.0,both
+76267.0,neither
+76269.0,leisure only
+76270.0,work only
+76271.0,leisure only
+76272.0,neither
+76282.0,work only
+76284.0,work only
+76285.0,leisure only
+76286.0,both
+76288.0,neither
+76289.0,both
+76290.0,leisure only
+76295.0,work only
+76298.0,neither
+76301.0,neither
+76302.0,work only
+76306.0,neither
+76310.0,neither
+76314.0,neither
+76322.0,work only
+76326.0,neither
+76335.0,neither
+76342.0,both
+76347.0,work only
+76356.0,both
+76365.0,work only
+76366.0,leisure only
+76367.0,leisure only
+76369.0,work only
+76375.0,work only
+76376.0,neither
+76380.0,neither
+76383.0,work only
+76387.0,neither
+76388.0,neither
+76390.0,leisure only
+76397.0,work only
+76400.0,work only
+76405.0,both
+76406.0,neither
+76411.0,both
+76415.0,work only
+76418.0,leisure only
+76424.0,both
+76425.0,both
+76427.0,leisure only
+76433.0,work only
+76437.0,neither
+76446.0,neither
+76451.0,neither
+76453.0,leisure only
+76459.0,neither
+76464.0,leisure only
+76466.0,neither
+76472.0,neither
+76476.0,neither
+76480.0,leisure only
+76481.0,work only
+76482.0,leisure only
+76487.0,neither
+76488.0,leisure only
+76489.0,neither
+76490.0,both
+76491.0,neither
+76494.0,work only
+76500.0,both
+76506.0,neither
+76509.0,leisure only
+76511.0,neither
+76514.0,leisure only
+76518.0,both
+76528.0,leisure only
+76536.0,neither
+76540.0,neither
+76541.0,both
+76548.0,neither
+76551.0,neither
+76553.0,neither
+76556.0,work only
+76557.0,neither
+76560.0,leisure only
+76561.0,work only
+76567.0,both
+76568.0,neither
+76569.0,neither
+76571.0,leisure only
+76574.0,work only
+76578.0,neither
+76584.0,leisure only
+76586.0,neither
+76587.0,leisure only
+76589.0,neither
+76596.0,work only
+76597.0,neither
+76598.0,both
+76601.0,work only
+76602.0,leisure only
+76606.0,leisure only
+76612.0,work only
+76613.0,leisure only
+76614.0,neither
+76619.0,leisure only
+76623.0,neither
+76626.0,both
+76629.0,work only
+76630.0,leisure only
+76632.0,neither
+76633.0,neither
+76635.0,leisure only
+76637.0,work only
+76638.0,both
+76639.0,leisure only
+76641.0,neither
+76643.0,neither
+76645.0,work only
+76649.0,neither
+76654.0,work only
+76656.0,work only
+76665.0,leisure only
+76668.0,leisure only
+76670.0,both
+76671.0,neither
+76672.0,both
+76675.0,both
+76676.0,both
+76680.0,neither
+76684.0,both
+76700.0,leisure only
+76702.0,work only
+76703.0,work only
+76707.0,neither
+76708.0,leisure only
+76712.0,leisure only
+76723.0,leisure only
+76731.0,both
+76736.0,neither
+76737.0,leisure only
+76740.0,leisure only
+76742.0,neither
+76753.0,work only
+76755.0,leisure only
+76756.0,neither
+76764.0,leisure only
+76767.0,neither
+76777.0,work only
+76796.0,neither
+76797.0,neither
+76802.0,work only
+76805.0,neither
+76814.0,neither
+76825.0,both
+76826.0,leisure only
+76828.0,neither
+76837.0,leisure only
+76840.0,neither
+76842.0,neither
+76847.0,leisure only
+76854.0,work only
+76856.0,both
+76859.0,work only
+76863.0,work only
+76867.0,both
+76868.0,neither
+76878.0,leisure only
+76884.0,neither
+76885.0,neither
+76886.0,both
+76889.0,neither
+76891.0,both
+76893.0,both
+76899.0,both
+76901.0,work only
+76902.0,leisure only
+76915.0,work only
+76919.0,neither
+76928.0,neither
+76934.0,leisure only
+76935.0,both
+76937.0,leisure only
+76940.0,work only
+76944.0,neither
+76945.0,neither
+76950.0,both
+76953.0,work only
+76955.0,both
+76958.0,neither
+76960.0,neither
+76963.0,leisure only
+76965.0,leisure only
+76966.0,leisure only
+76968.0,neither
+76969.0,work only
+76973.0,work only
+76974.0,neither
+76979.0,neither
+76988.0,leisure only
+76990.0,leisure only
+76996.0,neither
+77000.0,neither
+77001.0,work only
+77007.0,neither
+77010.0,work only
+77011.0,neither
+77013.0,neither
+77014.0,neither
+77016.0,work only
+77017.0,work only
+77019.0,work only
+77020.0,both
+77024.0,both
+77025.0,work only
+77028.0,both
+77032.0,neither
+77035.0,leisure only
+77047.0,both
+77050.0,work only
+77054.0,neither
+77063.0,neither
+77070.0,work only
+77073.0,neither
+77074.0,work only
+77075.0,neither
+77076.0,leisure only
+77082.0,leisure only
+77090.0,work only
+77095.0,leisure only
+77098.0,leisure only
+77100.0,neither
+77103.0,work only
+77109.0,neither
+77112.0,both
+77113.0,neither
+77116.0,both
+77123.0,both
+77131.0,leisure only
+77132.0,leisure only
+77136.0,leisure only
+77140.0,leisure only
+77141.0,leisure only
+77147.0,neither
+77150.0,neither
+77151.0,both
+77153.0,both
+77154.0,neither
+77156.0,work only
+77157.0,leisure only
+77158.0,work only
+77159.0,work only
+77164.0,neither
+77167.0,neither
+77170.0,leisure only
+77171.0,work only
+77174.0,both
+77177.0,leisure only
+77185.0,neither
+77192.0,neither
+77196.0,work only
+77205.0,neither
+77213.0,both
+77215.0,work only
+77217.0,neither
+77220.0,both
+77221.0,both
+77224.0,both
+77228.0,both
+77229.0,neither
+77230.0,neither
+77234.0,work only
+77236.0,leisure only
+77240.0,neither
+77241.0,both
+77244.0,leisure only
+77248.0,leisure only
+77251.0,leisure only
+77254.0,leisure only
+77257.0,work only
+77259.0,work only
+77265.0,both
+77280.0,work only
+77284.0,work only
+77287.0,work only
+77289.0,leisure only
+77295.0,neither
+77299.0,neither
+77302.0,neither
+77308.0,leisure only
+77310.0,leisure only
+77311.0,neither
+77315.0,neither
+77319.0,neither
+77322.0,neither
+77323.0,neither
+77328.0,work only
+77331.0,leisure only
+77332.0,work only
+77336.0,work only
+77337.0,neither
+77339.0,leisure only
+77340.0,both
+77341.0,neither
+77342.0,neither
+77346.0,work only
+77349.0,neither
+77360.0,work only
+77365.0,leisure only
+77367.0,neither
+77368.0,neither
+77369.0,both
+77374.0,neither
+77380.0,leisure only
+77381.0,leisure only
+77386.0,both
+77387.0,work only
+77388.0,neither
+77392.0,neither
+77396.0,neither
+77405.0,work only
+77414.0,both
+77419.0,work only
+77431.0,work only
+77436.0,neither
+77438.0,both
+77448.0,neither
+77452.0,work only
+77453.0,leisure only
+77459.0,leisure only
+77460.0,both
+77463.0,neither
+77464.0,neither
+77468.0,both
+77470.0,both
+77471.0,work only
+77475.0,work only
+77477.0,neither
+77483.0,leisure only
+77492.0,work only
+77498.0,leisure only
+77499.0,neither
+77502.0,neither
+77507.0,neither
+77509.0,work only
+77513.0,both
+77521.0,both
+77528.0,work only
+77529.0,neither
+77539.0,work only
+77540.0,leisure only
+77541.0,leisure only
+77542.0,both
+77543.0,work only
+77546.0,leisure only
+77547.0,leisure only
+77550.0,work only
+77551.0,neither
+77556.0,leisure only
+77560.0,leisure only
+77563.0,neither
+77572.0,neither
+77575.0,both
+77577.0,leisure only
+77578.0,neither
+77581.0,work only
+77584.0,work only
+77585.0,neither
+77591.0,leisure only
+77592.0,neither
+77596.0,neither
+77597.0,neither
+77600.0,neither
+77603.0,work only
+77604.0,both
+77605.0,neither
+77609.0,both
+77611.0,work only
+77616.0,both
+77617.0,work only
+77618.0,both
+77620.0,leisure only
+77630.0,both
+77631.0,neither
+77632.0,leisure only
+77638.0,neither
+77639.0,neither
+77644.0,work only
+77645.0,neither
+77647.0,both
+77653.0,neither
+77655.0,leisure only
+77656.0,neither
+77662.0,leisure only
+77663.0,work only
+77664.0,neither
+77666.0,neither
+77667.0,neither
+77668.0,leisure only
+77670.0,leisure only
+77673.0,leisure only
+77674.0,leisure only
+77675.0,neither
+77678.0,leisure only
+77679.0,both
+77680.0,both
+77682.0,neither
+77689.0,neither
+77691.0,leisure only
+77696.0,neither
+77698.0,work only
+77705.0,both
+77707.0,both
+77708.0,leisure only
+77717.0,neither
+77718.0,both
+77720.0,work only
+77721.0,leisure only
+77723.0,both
+77725.0,work only
+77727.0,neither
+77732.0,work only
+77743.0,neither
+77745.0,neither
+77746.0,work only
+77750.0,neither
+77756.0,neither
+77758.0,neither
+77763.0,neither
+77768.0,neither
+77772.0,neither
+77774.0,work only
+77779.0,work only
+77780.0,work only
+77791.0,neither
+77796.0,neither
+77800.0,work only
+77801.0,work only
+77803.0,neither
+77805.0,both
+77806.0,leisure only
+77807.0,work only
+77811.0,neither
+77813.0,neither
+77820.0,leisure only
+77821.0,leisure only
+77836.0,leisure only
+77837.0,both
+77838.0,leisure only
+77841.0,both
+77843.0,neither
+77844.0,neither
+77853.0,work only
+77855.0,leisure only
+77856.0,leisure only
+77864.0,both
+77865.0,work only
+77866.0,leisure only
+77872.0,neither
+77887.0,work only
+77889.0,work only
+77893.0,neither
+77900.0,both
+77903.0,leisure only
+77910.0,leisure only
+77912.0,neither
+77915.0,neither
+77930.0,neither
+77932.0,leisure only
+77935.0,leisure only
+77939.0,leisure only
+77941.0,work only
+77943.0,work only
+77948.0,both
+77952.0,leisure only
+77957.0,work only
+77959.0,work only
+77960.0,both
+77963.0,work only
+77965.0,both
+77966.0,work only
+77972.0,neither
+77977.0,leisure only
+77990.0,leisure only
+77991.0,neither
+77995.0,both
+77997.0,leisure only
+77999.0,work only
+78001.0,neither
+78002.0,neither
+78004.0,leisure only
+78008.0,both
+78012.0,neither
+78013.0,neither
+78015.0,work only
+78018.0,work only
+78019.0,work only
+78024.0,work only
+78027.0,neither
+78028.0,leisure only
+78034.0,leisure only
+78035.0,work only
+78036.0,both
+78044.0,leisure only
+78048.0,leisure only
+78051.0,leisure only
+78052.0,leisure only
+78061.0,leisure only
+78070.0,work only
+78074.0,work only
+78080.0,neither
+78082.0,leisure only
+78085.0,work only
+78088.0,neither
+78093.0,leisure only
+78095.0,leisure only
+78096.0,both
+78104.0,both
+78107.0,both
+78108.0,neither
+78111.0,neither
+78121.0,work only
+78130.0,neither
+78138.0,work only
+78140.0,leisure only
+78145.0,neither
+78148.0,leisure only
+78165.0,both
+78166.0,leisure only
+78170.0,leisure only
+78174.0,work only
+78179.0,leisure only
+78183.0,neither
+78185.0,neither
+78186.0,neither
+78187.0,leisure only
+78188.0,both
+78191.0,work only
+78192.0,neither
+78193.0,work only
+78197.0,both
+78198.0,neither
+78199.0,neither
+78203.0,neither
+78207.0,neither
+78211.0,leisure only
+78217.0,leisure only
+78220.0,leisure only
+78221.0,both
+78229.0,neither
+78235.0,neither
+78236.0,leisure only
+78237.0,leisure only
+78239.0,leisure only
+78244.0,work only
+78251.0,neither
+78253.0,work only
+78256.0,neither
+78267.0,leisure only
+78268.0,work only
+78269.0,neither
+78270.0,neither
+78275.0,both
+78280.0,both
+78282.0,leisure only
+78291.0,neither
+78292.0,leisure only
+78294.0,work only
+78296.0,work only
+78305.0,neither
+78309.0,neither
+78312.0,leisure only
+78322.0,leisure only
+78323.0,neither
+78327.0,leisure only
+78329.0,work only
+78334.0,work only
+78338.0,work only
+78342.0,neither
+78349.0,leisure only
+78350.0,work only
+78351.0,work only
+78352.0,leisure only
+78354.0,work only
+78355.0,both
+78356.0,neither
+78359.0,neither
+78360.0,neither
+78362.0,neither
+78367.0,work only
+78369.0,neither
+78371.0,neither
+78375.0,both
+78376.0,neither
+78379.0,neither
+78381.0,both
+78391.0,neither
+78394.0,neither
+78395.0,neither
+78400.0,neither
+78411.0,neither
+78419.0,neither
+78420.0,neither
+78423.0,leisure only
+78434.0,neither
+78438.0,both
+78439.0,leisure only
+78441.0,both
+78442.0,neither
+78443.0,leisure only
+78446.0,leisure only
+78457.0,work only
+78460.0,leisure only
+78464.0,neither
+78468.0,both
+78473.0,neither
+78474.0,both
+78478.0,leisure only
+78479.0,both
+78480.0,neither
+78495.0,neither
+78497.0,neither
+78499.0,neither
+78508.0,work only
+78510.0,neither
+78518.0,leisure only
+78522.0,neither
+78526.0,leisure only
+78528.0,leisure only
+78531.0,neither
+78533.0,both
+78542.0,neither
+78549.0,work only
+78551.0,both
+78560.0,leisure only
+78562.0,work only
+78566.0,work only
+78568.0,neither
+78572.0,neither
+78575.0,neither
+78583.0,work only
+78586.0,leisure only
+78595.0,leisure only
+78599.0,work only
+78612.0,neither
+78613.0,leisure only
+78615.0,neither
+78619.0,neither
+78620.0,work only
+78621.0,neither
+78626.0,work only
+78631.0,neither
+78633.0,work only
+78638.0,work only
+78645.0,work only
+78649.0,both
+78650.0,leisure only
+78651.0,both
+78654.0,neither
+78655.0,both
+78658.0,leisure only
+78660.0,work only
+78662.0,neither
+78664.0,work only
+78665.0,neither
+78667.0,neither
+78669.0,neither
+78672.0,leisure only
+78673.0,work only
+78674.0,neither
+78676.0,work only
+78678.0,leisure only
+78682.0,leisure only
+78683.0,leisure only
+78689.0,neither
+78692.0,neither
+78694.0,neither
+78695.0,both
+78703.0,neither
+78705.0,both
+78708.0,work only
+78714.0,neither
+78716.0,leisure only
+78718.0,leisure only
+78719.0,work only
+78720.0,neither
+78724.0,both
+78735.0,neither
+78736.0,work only
+78739.0,both
+78741.0,neither
+78742.0,both
+78744.0,leisure only
+78746.0,leisure only
+78755.0,neither
+78757.0,neither
+78760.0,work only
+78762.0,work only
+78766.0,leisure only
+78767.0,leisure only
+78768.0,neither
+78770.0,leisure only
+78776.0,leisure only
+78777.0,both
+78778.0,leisure only
+78781.0,both
+78790.0,neither
+78791.0,leisure only
+78794.0,neither
+78797.0,neither
+78799.0,leisure only
+78809.0,neither
+78812.0,work only
+78814.0,work only
+78818.0,work only
+78821.0,neither
+78822.0,neither
+78823.0,neither
+78827.0,neither
+78828.0,neither
+78829.0,work only
+78832.0,leisure only
+78833.0,leisure only
+78834.0,leisure only
+78836.0,work only
+78847.0,neither
+78854.0,neither
+78862.0,neither
+78865.0,neither
+78870.0,work only
+78880.0,work only
+78883.0,work only
+78885.0,neither
+78890.0,both
+78896.0,neither
+78900.0,leisure only
+78901.0,leisure only
+78903.0,neither
+78907.0,neither
+78909.0,both
+78910.0,neither
+78911.0,work only
+78916.0,leisure only
+78920.0,both
+78922.0,work only
+78924.0,work only
+78926.0,work only
+78930.0,work only
+78931.0,neither
+78934.0,leisure only
+78940.0,neither
+78942.0,both
+78962.0,leisure only
+78964.0,neither
+78967.0,both
+78970.0,leisure only
+78973.0,both
+78979.0,leisure only
+78983.0,neither
+78987.0,both
+78989.0,work only
+78991.0,leisure only
+78994.0,neither
+78999.0,both
+79000.0,work only
+79005.0,neither
+79006.0,neither
+79007.0,neither
+79019.0,neither
+79022.0,work only
+79023.0,both
+79024.0,neither
+79026.0,leisure only
+79033.0,both
+79042.0,work only
+79044.0,leisure only
+79049.0,neither
+79057.0,neither
+79060.0,leisure only
+79061.0,work only
+79063.0,work only
+79064.0,work only
+79067.0,work only
+79068.0,leisure only
+79069.0,neither
+79075.0,work only
+79086.0,neither
+79088.0,neither
+79089.0,work only
+79099.0,leisure only
+79110.0,leisure only
+79112.0,both
+79114.0,leisure only
+79121.0,neither
+79127.0,work only
+79128.0,work only
+79137.0,both
+79138.0,neither
+79142.0,leisure only
+79146.0,leisure only
+79147.0,neither
+79148.0,neither
+79152.0,leisure only
+79153.0,both
+79155.0,leisure only
+79161.0,work only
+79164.0,work only
+79165.0,neither
+79169.0,both
+79173.0,work only
+79175.0,both
+79176.0,both
+79177.0,leisure only
+79187.0,leisure only
+79190.0,work only
+79191.0,leisure only
+79193.0,both
+79198.0,work only
+79202.0,work only
+79207.0,work only
+79208.0,work only
+79210.0,both
+79211.0,work only
+79213.0,neither
+79215.0,work only
+79217.0,leisure only
+79223.0,work only
+79226.0,leisure only
+79231.0,leisure only
+79234.0,work only
+79241.0,leisure only
+79246.0,neither
+79247.0,leisure only
+79253.0,neither
+79259.0,neither
+79263.0,leisure only
+79268.0,neither
+79269.0,leisure only
+79271.0,both
+79273.0,both
+79274.0,neither
+79275.0,work only
+79276.0,neither
+79281.0,leisure only
+79292.0,work only
+79293.0,leisure only
+79298.0,neither
+79300.0,work only
+79304.0,both
+79311.0,neither
+79314.0,work only
+79320.0,neither
+79330.0,neither
+79333.0,neither
+79334.0,work only
+79338.0,leisure only
+79339.0,neither
+79341.0,neither
+79359.0,work only
+79364.0,neither
+79365.0,leisure only
+79366.0,both
+79369.0,work only
+79371.0,neither
+79373.0,neither
+79374.0,leisure only
+79376.0,work only
+79387.0,leisure only
+79389.0,leisure only
+79390.0,both
+79395.0,both
+79398.0,neither
+79399.0,both
+79409.0,leisure only
+79415.0,both
+79421.0,leisure only
+79422.0,leisure only
+79423.0,neither
+79425.0,neither
+79431.0,leisure only
+79434.0,leisure only
+79436.0,work only
+79438.0,leisure only
+79442.0,work only
+79444.0,neither
+79446.0,leisure only
+79449.0,both
+79459.0,leisure only
+79462.0,leisure only
+79463.0,leisure only
+79464.0,leisure only
+79466.0,neither
+79471.0,leisure only
+79473.0,neither
+79476.0,neither
+79477.0,neither
+79479.0,both
+79480.0,neither
+79482.0,both
+79487.0,neither
+79499.0,both
+79501.0,work only
+79503.0,neither
+79505.0,work only
+79512.0,work only
+79517.0,both
+79521.0,leisure only
+79536.0,neither
+79544.0,leisure only
+79545.0,neither
+79549.0,leisure only
+79563.0,both
+79564.0,neither
+79567.0,neither
+79569.0,work only
+79573.0,both
+79574.0,leisure only
+79575.0,neither
+79581.0,neither
+79589.0,work only
+79596.0,leisure only
+79603.0,both
+79606.0,work only
+79611.0,leisure only
+79612.0,leisure only
+79620.0,neither
+79627.0,neither
+79638.0,leisure only
+79639.0,neither
+79644.0,work only
+79646.0,both
+79649.0,both
+79650.0,neither
+79658.0,work only
+79660.0,work only
+79661.0,neither
+79662.0,neither
+79663.0,neither
+79664.0,leisure only
+79667.0,leisure only
+79668.0,both
+79671.0,leisure only
+79673.0,neither
+79675.0,leisure only
+79678.0,neither
+79682.0,both
+79691.0,both
+79693.0,neither
+79707.0,neither
+79714.0,both
+79715.0,work only
+79717.0,both
+79719.0,neither
+79720.0,both
+79721.0,neither
+79725.0,neither
+79733.0,neither
+79739.0,work only
+79741.0,leisure only
+79757.0,neither
+79758.0,both
+79760.0,leisure only
+79763.0,work only
+79768.0,neither
+79774.0,neither
+79776.0,work only
+79784.0,leisure only
+79788.0,work only
+79793.0,leisure only
+79794.0,neither
+79795.0,leisure only
+79798.0,leisure only
+79799.0,leisure only
+79802.0,work only
+79804.0,neither
+79805.0,leisure only
+79809.0,both
+79815.0,leisure only
+79821.0,neither
+79823.0,work only
+79824.0,work only
+79831.0,both
+79833.0,leisure only
+79834.0,neither
+79835.0,neither
+79837.0,neither
+79843.0,both
+79846.0,leisure only
+79847.0,work only
+79848.0,neither
+79853.0,work only
+79859.0,work only
+79863.0,work only
+79868.0,leisure only
+79870.0,neither
+79872.0,leisure only
+79873.0,work only
+79877.0,neither
+79881.0,neither
+79886.0,leisure only
+79888.0,leisure only
+79890.0,neither
+79894.0,neither
+79898.0,work only
+79899.0,neither
+79901.0,neither
+79906.0,work only
+79912.0,work only
+79916.0,neither
+79919.0,neither
+79920.0,leisure only
+79923.0,leisure only
+79924.0,both
+79925.0,both
+79926.0,work only
+79927.0,neither
+79934.0,neither
+79936.0,neither
+79938.0,work only
+79939.0,neither
+79946.0,both
+79955.0,leisure only
+79957.0,neither
+79960.0,neither
+79962.0,leisure only
+79963.0,leisure only
+79965.0,neither
+79969.0,neither
+79978.0,both
+79982.0,work only
+79985.0,neither
+79989.0,work only
+79992.0,work only
+79996.0,neither
+80002.0,leisure only
+80005.0,work only
+80006.0,leisure only
+80009.0,work only
+80010.0,leisure only
+80015.0,neither
+80016.0,work only
+80017.0,neither
+80020.0,neither
+80022.0,neither
+80025.0,work only
+80026.0,neither
+80027.0,neither
+80034.0,neither
+80041.0,work only
+80043.0,both
+80047.0,work only
+80048.0,both
+80049.0,leisure only
+80051.0,leisure only
+80055.0,work only
+80057.0,work only
+80058.0,work only
+80059.0,both
+80060.0,leisure only
+80061.0,neither
+80062.0,both
+80066.0,leisure only
+80073.0,neither
+80075.0,leisure only
+80083.0,neither
+80087.0,both
+80094.0,neither
+80095.0,leisure only
+80097.0,neither
+80100.0,neither
+80101.0,both
+80102.0,neither
+80103.0,both
+80107.0,work only
+80114.0,neither
+80125.0,work only
+80127.0,neither
+80136.0,work only
+80137.0,work only
+80138.0,leisure only
+80139.0,work only
+80143.0,both
+80144.0,both
+80145.0,both
+80152.0,neither
+80154.0,work only
+80156.0,work only
+80158.0,work only
+80168.0,work only
+80175.0,work only
+80178.0,both
+80187.0,neither
+80188.0,both
+80190.0,neither
+80193.0,work only
+80197.0,neither
+80199.0,leisure only
+80200.0,work only
+80202.0,neither
+80204.0,work only
+80210.0,leisure only
+80215.0,neither
+80217.0,neither
+80220.0,neither
+80226.0,work only
+80227.0,work only
+80231.0,work only
+80234.0,work only
+80235.0,leisure only
+80236.0,work only
+80237.0,leisure only
+80238.0,work only
+80240.0,both
+80244.0,neither
+80247.0,work only
+80252.0,work only
+80257.0,neither
+80259.0,neither
+80260.0,neither
+80261.0,neither
+80265.0,leisure only
+80266.0,leisure only
+80269.0,leisure only
+80273.0,work only
+80277.0,both
+80279.0,neither
+80281.0,neither
+80285.0,leisure only
+80286.0,both
+80295.0,neither
+80300.0,work only
+80301.0,work only
+80303.0,neither
+80304.0,both
+80308.0,leisure only
+80312.0,neither
+80322.0,leisure only
+80323.0,both
+80327.0,leisure only
+80332.0,both
+80336.0,both
+80339.0,work only
+80340.0,both
+80344.0,both
+80349.0,leisure only
+80351.0,neither
+80352.0,both
+80357.0,work only
+80360.0,neither
+80364.0,leisure only
+80365.0,leisure only
+80366.0,work only
+80368.0,work only
+80369.0,neither
+80371.0,work only
+80372.0,leisure only
+80379.0,neither
+80380.0,both
+80384.0,neither
+80386.0,leisure only
+80387.0,neither
+80388.0,neither
+80391.0,work only
+80394.0,neither
+80403.0,work only
+80408.0,leisure only
+80411.0,work only
+80413.0,leisure only
+80414.0,leisure only
+80417.0,leisure only
+80427.0,work only
+80430.0,work only
+80434.0,neither
+80437.0,neither
+80440.0,neither
+80441.0,leisure only
+80446.0,leisure only
+80448.0,leisure only
+80453.0,leisure only
+80456.0,leisure only
+80468.0,neither
+80477.0,both
+80479.0,leisure only
+80481.0,both
+80482.0,work only
+80486.0,leisure only
+80489.0,work only
+80490.0,neither
+80492.0,neither
+80493.0,neither
+80496.0,neither
+80498.0,work only
+80503.0,work only
+80505.0,neither
+80506.0,work only
+80512.0,neither
+80513.0,work only
+80516.0,leisure only
+80517.0,neither
+80520.0,both
+80521.0,neither
+80523.0,both
+80525.0,neither
+80526.0,work only
+80528.0,work only
+80531.0,work only
+80535.0,leisure only
+80537.0,neither
+80539.0,both
+80543.0,leisure only
+80545.0,work only
+80552.0,leisure only
+80559.0,both
+80560.0,both
+80561.0,neither
+80564.0,leisure only
+80578.0,leisure only
+80583.0,both
+80585.0,leisure only
+80587.0,leisure only
+80588.0,neither
+80590.0,work only
+80592.0,both
+80594.0,neither
+80595.0,leisure only
+80603.0,neither
+80611.0,leisure only
+80618.0,work only
+80619.0,neither
+80623.0,leisure only
+80628.0,neither
+80632.0,both
+80639.0,neither
+80646.0,leisure only
+80647.0,leisure only
+80648.0,leisure only
+80653.0,work only
+80654.0,work only
+80657.0,both
+80658.0,work only
+80662.0,neither
+80663.0,leisure only
+80667.0,work only
+80669.0,work only
+80672.0,neither
+80680.0,neither
+80684.0,both
+80686.0,leisure only
+80688.0,both
+80692.0,leisure only
+80693.0,both
+80703.0,work only
+80705.0,neither
+80706.0,leisure only
+80712.0,neither
+80713.0,work only
+80714.0,both
+80726.0,leisure only
+80729.0,neither
+80732.0,leisure only
+80733.0,work only
+80738.0,neither
+80740.0,leisure only
+80742.0,neither
+80745.0,work only
+80749.0,leisure only
+80755.0,both
+80756.0,leisure only
+80757.0,neither
+80761.0,both
+80767.0,leisure only
+80769.0,both
+80770.0,neither
+80773.0,work only
+80778.0,leisure only
+80782.0,neither
+80788.0,leisure only
+80790.0,leisure only
+80794.0,leisure only
+80795.0,neither
+80798.0,both
+80805.0,work only
+80808.0,neither
+80810.0,leisure only
+80814.0,both
+80816.0,neither
+80821.0,work only
+80823.0,neither
+80825.0,work only
+80826.0,neither
+80833.0,both
+80847.0,leisure only
+80850.0,work only
+80851.0,both
+80854.0,neither
+80865.0,neither
+80868.0,work only
+80876.0,neither
+80879.0,leisure only
+80880.0,neither
+80884.0,neither
+80885.0,leisure only
+80892.0,neither
+80904.0,work only
+80905.0,both
+80912.0,neither
+80916.0,work only
+80917.0,work only
+80921.0,both
+80923.0,leisure only
+80928.0,work only
+80929.0,work only
+80932.0,leisure only
+80934.0,work only
+80936.0,neither
+80939.0,leisure only
+80945.0,leisure only
+80946.0,both
+80965.0,both
+80966.0,leisure only
+80967.0,both
+80968.0,leisure only
+80973.0,neither
+80976.0,leisure only
+80979.0,leisure only
+80981.0,neither
+80982.0,leisure only
+80985.0,neither
+80989.0,work only
+80990.0,neither
+80997.0,work only
+81000.0,neither
+81004.0,work only
+81008.0,leisure only
+81010.0,neither
+81011.0,neither
+81013.0,work only
+81014.0,both
+81022.0,leisure only
+81023.0,neither
+81034.0,neither
+81037.0,neither
+81041.0,leisure only
+81042.0,leisure only
+81051.0,work only
+81052.0,neither
+81057.0,neither
+81061.0,work only
+81068.0,leisure only
+81069.0,work only
+81070.0,neither
+81075.0,both
+81078.0,neither
+81083.0,work only
+81084.0,leisure only
+81087.0,both
+81092.0,both
+81093.0,neither
+81099.0,work only
+81107.0,work only
+81110.0,leisure only
+81115.0,neither
+81119.0,leisure only
+81122.0,neither
+81131.0,neither
+81139.0,both
+81144.0,neither
+81147.0,neither
+81149.0,work only
+81151.0,neither
+81152.0,work only
+81154.0,neither
+81155.0,neither
+81159.0,both
+81161.0,both
+81165.0,neither
+81169.0,both
+81170.0,neither
+81173.0,work only
+81174.0,neither
+81178.0,leisure only
+81186.0,leisure only
+81192.0,neither
+81193.0,leisure only
+81202.0,neither
+81203.0,leisure only
+81207.0,neither
+81209.0,neither
+81210.0,neither
+81212.0,both
+81213.0,work only
+81214.0,neither
+81216.0,both
+81217.0,work only
+81218.0,leisure only
+81219.0,both
+81225.0,both
+81226.0,neither
+81230.0,neither
+81231.0,work only
+81232.0,work only
+81235.0,work only
+81237.0,leisure only
+81238.0,both
+81241.0,both
+81244.0,neither
+81250.0,work only
+81260.0,leisure only
+81266.0,work only
+81270.0,neither
+81273.0,both
+81275.0,both
+81283.0,leisure only
+81284.0,neither
+81287.0,work only
+81290.0,both
+81291.0,neither
+81292.0,neither
+81295.0,leisure only
+81296.0,neither
+81303.0,both
+81304.0,work only
+81306.0,neither
+81313.0,both
+81319.0,both
+81320.0,work only
+81322.0,neither
+81323.0,neither
+81332.0,neither
+81344.0,neither
+81345.0,leisure only
+81347.0,leisure only
+81348.0,leisure only
+81349.0,neither
+81357.0,both
+81366.0,work only
+81368.0,neither
+81372.0,leisure only
+81373.0,both
+81374.0,leisure only
+81375.0,neither
+81379.0,leisure only
+81384.0,neither
+81387.0,leisure only
+81406.0,neither
+81408.0,neither
+81412.0,leisure only
+81424.0,leisure only
+81427.0,both
+81428.0,neither
+81429.0,neither
+81441.0,both
+81444.0,work only
+81450.0,leisure only
+81452.0,leisure only
+81460.0,both
+81461.0,leisure only
+81464.0,neither
+81470.0,leisure only
+81475.0,neither
+81481.0,neither
+81482.0,neither
+81485.0,neither
+81489.0,neither
+81490.0,work only
+81491.0,neither
+81494.0,both
+81503.0,neither
+81508.0,neither
+81509.0,neither
+81514.0,work only
+81519.0,leisure only
+81534.0,work only
+81537.0,work only
+81544.0,leisure only
+81550.0,both
+81553.0,leisure only
+81556.0,both
+81559.0,work only
+81563.0,work only
+81564.0,neither
+81571.0,leisure only
+81574.0,work only
+81578.0,neither
+81580.0,work only
+81584.0,neither
+81590.0,work only
+81593.0,neither
+81594.0,work only
+81596.0,neither
+81598.0,work only
+81599.0,both
+81604.0,work only
+81605.0,neither
+81606.0,leisure only
+81607.0,both
+81608.0,leisure only
+81614.0,neither
+81617.0,work only
+81624.0,neither
+81626.0,neither
+81629.0,neither
+81633.0,both
+81643.0,work only
+81645.0,both
+81647.0,work only
+81648.0,neither
+81659.0,neither
+81661.0,neither
+81664.0,neither
+81665.0,neither
+81668.0,leisure only
+81669.0,work only
+81671.0,neither
+81672.0,work only
+81677.0,both
+81679.0,leisure only
+81681.0,leisure only
+81683.0,work only
+81686.0,leisure only
+81695.0,leisure only
+81697.0,both
+81698.0,leisure only
+81706.0,work only
+81711.0,neither
+81712.0,work only
+81714.0,leisure only
+81717.0,leisure only
+81719.0,leisure only
+81721.0,work only
+81722.0,neither
+81725.0,leisure only
+81741.0,work only
+81752.0,neither
+81766.0,both
+81768.0,both
+81772.0,work only
+81776.0,work only
+81783.0,both
+81784.0,neither
+81787.0,work only
+81795.0,leisure only
+81801.0,leisure only
+81802.0,neither
+81806.0,neither
+81809.0,neither
+81816.0,neither
+81822.0,both
+81823.0,work only
+81825.0,neither
+81826.0,work only
+81828.0,leisure only
+81829.0,work only
+81830.0,both
+81834.0,both
+81836.0,leisure only
+81837.0,neither
+81844.0,work only
+81847.0,work only
+81848.0,neither
+81850.0,neither
+81854.0,leisure only
+81855.0,both
+81858.0,neither
+81860.0,neither
+81865.0,work only
+81867.0,neither
+81882.0,neither
+81886.0,work only
+81889.0,work only
+81891.0,both
+81893.0,neither
+81895.0,work only
+81899.0,work only
+81903.0,work only
+81904.0,neither
+81919.0,neither
+81920.0,neither
+81923.0,both
+81925.0,leisure only
+81932.0,work only
+81942.0,both
+81944.0,neither
+81945.0,leisure only
+81950.0,work only
+81953.0,both
+81954.0,neither
+81955.0,leisure only
+81957.0,neither
+81965.0,neither
+81967.0,both
+81969.0,work only
+81971.0,both
+81974.0,neither
+81975.0,neither
+81978.0,neither
+81979.0,leisure only
+81980.0,leisure only
+81985.0,work only
+81992.0,leisure only
+81993.0,neither
+82001.0,leisure only
+82003.0,both
+82006.0,leisure only
+82011.0,both
+82019.0,work only
+82020.0,neither
+82028.0,leisure only
+82037.0,work only
+82039.0,leisure only
+82043.0,leisure only
+82053.0,neither
+82057.0,both
+82058.0,leisure only
+82059.0,leisure only
+82060.0,work only
+82068.0,neither
+82075.0,both
+82077.0,neither
+82079.0,neither
+82085.0,neither
+82086.0,both
+82087.0,work only
+82089.0,neither
+82090.0,neither
+82091.0,neither
+82095.0,both
+82106.0,work only
+82107.0,work only
+82108.0,leisure only
+82111.0,leisure only
+82117.0,work only
+82124.0,work only
+82125.0,neither
+82126.0,leisure only
+82127.0,leisure only
+82128.0,neither
+82134.0,leisure only
+82140.0,neither
+82147.0,leisure only
+82148.0,neither
+82151.0,both
+82152.0,neither
+82153.0,neither
+82157.0,neither
+82158.0,neither
+82160.0,neither
+82161.0,work only
+82162.0,neither
+82164.0,work only
+82165.0,neither
+82170.0,leisure only
+82172.0,work only
+82173.0,work only
+82176.0,both
+82181.0,neither
+82188.0,neither
+82189.0,neither
+82190.0,work only
+82192.0,leisure only
+82194.0,neither
+82197.0,neither
+82200.0,work only
+82207.0,leisure only
+82209.0,neither
+82211.0,leisure only
+82213.0,leisure only
+82216.0,leisure only
+82219.0,neither
+82221.0,neither
+82223.0,leisure only
+82225.0,work only
+82230.0,work only
+82238.0,work only
+82243.0,both
+82252.0,work only
+82257.0,work only
+82259.0,neither
+82270.0,leisure only
+82271.0,work only
+82275.0,neither
+82278.0,both
+82281.0,work only
+82282.0,leisure only
+82285.0,neither
+82290.0,work only
+82291.0,neither
+82309.0,leisure only
+82312.0,neither
+82315.0,neither
+82319.0,neither
+82320.0,neither
+82321.0,both
+82325.0,work only
+82329.0,leisure only
+82330.0,work only
+82335.0,work only
+82342.0,leisure only
+82346.0,neither
+82353.0,work only
+82354.0,work only
+82360.0,leisure only
+82369.0,neither
+82372.0,work only
+82375.0,neither
+82376.0,work only
+82380.0,neither
+82383.0,neither
+82384.0,neither
+82388.0,leisure only
+82391.0,both
+82393.0,leisure only
+82395.0,leisure only
+82397.0,work only
+82398.0,work only
+82401.0,leisure only
+82402.0,neither
+82404.0,both
+82405.0,work only
+82410.0,both
+82412.0,neither
+82413.0,work only
+82414.0,work only
+82417.0,both
+82420.0,work only
+82423.0,work only
+82425.0,both
+82426.0,neither
+82427.0,neither
+82428.0,leisure only
+82429.0,neither
+82430.0,both
+82436.0,neither
+82439.0,both
+82446.0,neither
+82448.0,neither
+82449.0,work only
+82451.0,neither
+82452.0,neither
+82454.0,neither
+82461.0,work only
+82462.0,work only
+82465.0,both
+82467.0,neither
+82479.0,leisure only
+82483.0,neither
+82485.0,neither
+82486.0,neither
+82487.0,neither
+82489.0,neither
+82492.0,neither
+82495.0,neither
+82501.0,neither
+82513.0,neither
+82517.0,neither
+82527.0,leisure only
+82529.0,neither
+82531.0,neither
+82535.0,neither
+82536.0,work only
+82538.0,work only
+82540.0,work only
+82542.0,neither
+82550.0,work only
+82554.0,neither
+82557.0,leisure only
+82559.0,neither
+82560.0,leisure only
+82561.0,both
+82562.0,leisure only
+82569.0,work only
+82574.0,work only
+82577.0,leisure only
+82580.0,both
+82587.0,neither
+82589.0,leisure only
+82591.0,both
+82597.0,neither
+82603.0,neither
+82605.0,neither
+82609.0,neither
+82611.0,leisure only
+82615.0,neither
+82617.0,work only
+82618.0,neither
+82621.0,neither
+82627.0,both
+82636.0,neither
+82638.0,neither
+82640.0,leisure only
+82644.0,neither
+82650.0,neither
+82660.0,neither
+82665.0,neither
+82668.0,work only
+82669.0,neither
+82671.0,leisure only
+82678.0,neither
+82680.0,both
+82682.0,neither
+82684.0,neither
+82685.0,both
+82691.0,work only
+82696.0,leisure only
+82703.0,work only
+82704.0,neither
+82710.0,work only
+82712.0,neither
+82718.0,both
+82720.0,leisure only
+82721.0,work only
+82724.0,work only
+82731.0,work only
+82733.0,leisure only
+82736.0,both
+82745.0,work only
+82746.0,work only
+82748.0,neither
+82750.0,work only
+82756.0,leisure only
+82759.0,neither
+82762.0,neither
+82766.0,work only
+82772.0,neither
+82773.0,leisure only
+82776.0,both
+82782.0,both
+82784.0,work only
+82788.0,leisure only
+82791.0,both
+82794.0,both
+82803.0,neither
+82810.0,leisure only
+82811.0,both
+82813.0,neither
+82814.0,work only
+82826.0,leisure only
+82827.0,work only
+82839.0,leisure only
+82840.0,both
+82841.0,neither
+82845.0,neither
+82846.0,neither
+82850.0,work only
+82851.0,work only
+82860.0,leisure only
+82862.0,work only
+82874.0,neither
+82888.0,work only
+82895.0,neither
+82896.0,neither
+82897.0,neither
+82898.0,neither
+82903.0,neither
+82904.0,neither
+82907.0,leisure only
+82913.0,leisure only
+82920.0,leisure only
+82924.0,both
+82925.0,neither
+82926.0,work only
+82929.0,neither
+82932.0,work only
+82933.0,both
+82938.0,work only
+82939.0,leisure only
+82940.0,both
+82943.0,leisure only
+82949.0,neither
+82953.0,leisure only
+82961.0,leisure only
+82971.0,both
+82975.0,neither
+82976.0,leisure only
+82978.0,leisure only
+82987.0,both
+82996.0,work only
+82998.0,neither
+82999.0,leisure only
+83002.0,neither
+83004.0,neither
+83009.0,work only
+83011.0,leisure only
+83014.0,leisure only
+83018.0,neither
+83027.0,leisure only
+83031.0,neither
+83041.0,neither
+83042.0,neither
+83045.0,work only
+83047.0,neither
+83048.0,work only
+83050.0,work only
+83058.0,leisure only
+83063.0,leisure only
+83064.0,both
+83067.0,work only
+83068.0,neither
+83074.0,leisure only
+83078.0,leisure only
+83081.0,work only
+83082.0,work only
+83083.0,neither
+83084.0,leisure only
+83087.0,work only
+83092.0,neither
+83094.0,neither
+83097.0,work only
+83099.0,neither
+83101.0,work only
+83103.0,both
+83104.0,neither
+83106.0,work only
+83108.0,neither
+83110.0,leisure only
+83116.0,neither
+83123.0,work only
+83124.0,both
+83125.0,leisure only
+83127.0,work only
+83130.0,neither
+83131.0,leisure only
+83136.0,both
+83138.0,work only
+83151.0,neither
+83152.0,both
+83154.0,leisure only
+83157.0,leisure only
+83158.0,neither
+83165.0,neither
+83171.0,neither
+83172.0,both
+83174.0,neither
+83177.0,leisure only
+83180.0,work only
+83182.0,neither
+83187.0,leisure only
+83192.0,neither
+83196.0,neither
+83197.0,neither
+83206.0,leisure only
+83208.0,neither
+83212.0,work only
+83214.0,neither
+83218.0,neither
+83220.0,both
+83222.0,neither
+83233.0,both
+83236.0,neither
+83249.0,leisure only
+83250.0,neither
+83253.0,work only
+83263.0,neither
+83271.0,work only
+83272.0,neither
+83276.0,both
+83278.0,leisure only
+83280.0,work only
+83286.0,neither
+83287.0,neither
+83289.0,both
+83291.0,work only
+83292.0,neither
+83305.0,leisure only
+83309.0,neither
+83313.0,neither
+83314.0,work only
+83316.0,neither
+83326.0,leisure only
+83328.0,work only
+83329.0,neither
+83333.0,leisure only
+83336.0,leisure only
+83338.0,leisure only
+83356.0,neither
+83358.0,work only
+83360.0,both
+83364.0,work only
+83365.0,neither
+83369.0,neither
+83372.0,work only
+83374.0,neither
+83382.0,leisure only
+83388.0,leisure only
+83389.0,both
+83392.0,work only
+83393.0,work only
+83396.0,neither
+83412.0,neither
+83414.0,neither
+83417.0,work only
+83423.0,neither
+83426.0,neither
+83428.0,leisure only
+83429.0,work only
+83430.0,leisure only
+83433.0,both
+83438.0,work only
+83439.0,both
+83448.0,both
+83452.0,neither
+83455.0,neither
+83456.0,neither
+83465.0,leisure only
+83476.0,leisure only
+83478.0,leisure only
+83480.0,leisure only
+83492.0,work only
+83497.0,work only
+83506.0,neither
+83520.0,leisure only
+83522.0,work only
+83524.0,leisure only
+83525.0,work only
+83526.0,neither
+83536.0,leisure only
+83541.0,leisure only
+83546.0,leisure only
+83552.0,work only
+83554.0,work only
+83558.0,leisure only
+83562.0,both
+83563.0,neither
+83568.0,neither
+83569.0,work only
+83575.0,both
+83578.0,leisure only
+83580.0,neither
+83581.0,both
+83583.0,both
+83586.0,neither
+83589.0,neither
+83592.0,work only
+83597.0,both
+83613.0,work only
+83618.0,work only
+83619.0,leisure only
+83624.0,neither
+83632.0,work only
+83633.0,neither
+83634.0,neither
+83643.0,leisure only
+83646.0,work only
+83655.0,work only
+83658.0,neither
+83664.0,both
+83665.0,neither
+83667.0,neither
+83668.0,neither
+83669.0,work only
+83672.0,both
+83674.0,both
+83676.0,neither
+83688.0,leisure only
+83689.0,leisure only
+83690.0,neither
+83694.0,work only
+83701.0,neither
+83705.0,neither
+83709.0,both
+83712.0,neither
+83713.0,neither
+83715.0,neither
+83721.0,leisure only
+83723.0,neither
+83726.0,leisure only
+83729.0,leisure only
