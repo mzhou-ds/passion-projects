@@ -1,0 +1,59 @@
+THE BRAND IS THE NUTRIENT — Build #87, 2026-12-06, nutrition
+Sample: 57,201 US grocery products (Open Food Facts), 37,000 with usable
+nutrients across 206 categories; 5,154 products in 25 curated single foods.
+
+HEADLINE: About half of what is in your food is not the food, it is the
+brand. Within-category shares of variance, whole shelf: sugar 41%,
+sodium 63%, saturated fat 48%, fibre 69%, Nutri-Score 52%. Inside 25
+single foods: sugar 53%, sodium 51%, fibre 62%. Bootstrap 95% CIs on the
+shelf-wide between-share: sugar 49-66%, sodium 27-50%, fibre 21-41%.
+
+BRAND SIGNATURES: pooled brand ICC within a food is 0.20 (sugar), 0.20
+(sodium), 0.26 (saturated fat), 0.20 (fibre). By food, sugar brand ICC:
+muesli 38%, instant noodles 36%, Greek yogurt 30%, white bread 29%,
+peanut butter 23%, salad dressing 16%, orange juice 0%, canned tuna 0%.
+OLS: brand dummies lift R-squared for log sugar 0.53 to 0.64 (+0.11) and
+for log sodium 0.68 to 0.75 (+0.07). Named brand medians, sugar g/100g:
+Nature Valley muesli 25.9 vs Nutrail 3.3; PBfit peanut butter 18.8 vs 365
+Whole Foods Market 6.3; Wonder bread 7.6 vs Mission 2.2.
+
+SPREAD LEADERBOARD (sugar p90-p10 gap, g/100g): chocolate spread 36.9
+(22.3 to 59.2); hot sauce 29.7 (0 to 29.7); muesli 21.4 (5.2 to 26.7);
+mustard 19.9 (0 to 19.9); ketchup 19.5 (4.5 to 24.0); salad dressing 19.4
+(0 to 19.4); flavoured milk 13.6; peanut butter 12.5 (3.1 to 15.6);
+Greek yogurt 11.7 (2.9 to 14.7). Sodium gaps (g/100g): hot sauce 0.16 to
+3.40 (21x); mustard 0.15 to 2.40; instant noodles 0.26 to 2.06; pickles
+0.22 to 1.86; canned soup 0.10 to 0.67.
+
+PEANUT BUTTER: 326 products, sugar 0 g (natural) to 39.6 g (Goober grape
+stripes), median 9.1; multimodal distribution, one cluster per recipe.
+
+SAME DAY, TWO BRANDS (10 foods, realistic portions): sugar p10 28.5 g /
+median 49.4 g / p90 80.1 g; sodium p10 1,138 mg / median 2,345 mg / p90
+4,134 mg (limit 2,300 mg). Biggest single swaps: flavoured milk glass
+32.5 g sugar; Greek yogurt pot 20.0 g; instant noodle pack 1,538 mg
+sodium; canned soup bowl 1,380 mg sodium.
+
+CATEGORY-SWITCH BENCHMARK: median biscuit to median white bread saves
+14.4 g sugar per 60 g; white bread p90 to p10 brand switch saves 4.7 g
+per 60 g. Per food the category switch wins; across the day, brand
+switching saves 51.6 g sugar and 2,996 mg sodium with the menu unchanged.
+
+HONEST FOODS (brand does not matter): orange juice (sugar gap 1.4 g/100g,
+brand ICC 0%), whole milk (0.7 g), cheddar (0 g sugar), canned tuna
+(brand ICC 0%). Rule: the more a food is a recipe, the more the brand
+can be a different food.
+
+ROBUSTNESS (within-category shares): log scale sugar 0.51, sodium 0.40;
+equal category weights sugar 0.49, sodium 0.51; drop top brand sugar 0.57,
+sodium 0.51; drop top 3 brands sugar 0.58, sodium 0.52; foods with 50+
+products sugar 0.60, sodium 0.51. Median dispersion: within-food IQR is
+91% of the median (sugar) and 54% (sodium) vs 116% and 117% between
+foods. Noise floor: duplicate listings explain 0.5% of sugar variance,
+0.2% of sodium variance.
+
+LIMITATIONS: uniform product sample, not sales-weighted; crowdsourced
+categories are loose (white breads include tortillas); some 0.0 values
+are transcription errors, hence p10/p90 not min/max; day scenario picks
+p10 in every food at once (optimistic end of the shelf); WHO 25 g line is
+free sugars while day totals are total sugars (includes lactose).

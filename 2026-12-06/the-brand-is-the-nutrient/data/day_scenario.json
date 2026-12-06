@@ -1,0 +1,382 @@
+{
+  "day": [
+    {
+      "food": "White bread",
+      "grams": 60,
+      "note": "breakfast, 2 slices",
+      "sugar_p10_g": 0.0,
+      "sugar_med_g": 2.79,
+      "sugar_p90_g": 4.74,
+      "sodium_p10_mg": 180.0,
+      "sodium_med_mg": 277.0,
+      "sodium_p90_mg": 408.0
+    },
+    {
+      "food": "Peanut butter",
+      "grams": 32,
+      "note": "breakfast, 2 tbsp",
+      "sugar_p10_g": 1.0,
+      "sugar_med_g": 2.91,
+      "sugar_p90_g": 5.0,
+      "sodium_p10_mg": 3.0,
+      "sodium_med_mg": 107.0,
+      "sodium_p90_mg": 150.0
+    },
+    {
+      "food": "Orange juice",
+      "grams": 240,
+      "note": "breakfast, 1 glass",
+      "sugar_p10_g": 20.58,
+      "sugar_med_g": 22.12,
+      "sugar_p90_g": 24.03,
+      "sodium_p10_mg": 0.0,
+      "sodium_med_mg": 0.0,
+      "sodium_p90_mg": 15.0
+    },
+    {
+      "food": "Plain yogurt",
+      "grams": 170,
+      "note": "breakfast, 1 pot",
+      "sugar_p10_g": 4.22,
+      "sugar_med_g": 7.0,
+      "sugar_p90_g": 16.89,
+      "sodium_p10_mg": 38.0,
+      "sodium_med_mg": 68.0,
+      "sodium_p90_mg": 122.0
+    },
+    {
+      "food": "Canned soup",
+      "grams": 240,
+      "note": "lunch, 1 bowl",
+      "sugar_p10_g": 0.0,
+      "sugar_med_g": 1.97,
+      "sugar_p90_g": 7.2,
+      "sodium_p10_mg": 236.0,
+      "sodium_med_mg": 712.0,
+      "sodium_p90_mg": 1616.0
+    },
+    {
+      "food": "Salad dressing",
+      "grams": 30,
+      "note": "lunch, 2 tbsp",
+      "sugar_p10_g": 0.0,
+      "sugar_med_g": 1.07,
+      "sugar_p90_g": 5.83,
+      "sodium_p10_mg": 99.0,
+      "sodium_med_mg": 251.0,
+      "sodium_p90_mg": 360.0
+    },
+    {
+      "food": "White bread",
+      "grams": 30,
+      "note": "lunch, 1 slice",
+      "sugar_p10_g": 0.0,
+      "sugar_med_g": 1.4,
+      "sugar_p90_g": 2.37,
+      "sodium_p10_mg": 90.0,
+      "sodium_med_mg": 138.0,
+      "sodium_p90_mg": 204.0
+    },
+    {
+      "food": "Pasta sauce",
+      "grams": 125,
+      "note": "dinner, 1/2 cup",
+      "sugar_p10_g": 2.01,
+      "sugar_med_g": 5.53,
+      "sugar_p90_g": 8.33,
+      "sodium_p10_mg": 336.0,
+      "sodium_med_mg": 480.0,
+      "sodium_p90_mg": 821.0
+    },
+    {
+      "food": "Potato crisps",
+      "grams": 30,
+      "note": "snack, small bag",
+      "sugar_p10_g": 0.0,
+      "sugar_med_g": 1.07,
+      "sugar_p90_g": 2.14,
+      "sodium_p10_mg": 92.0,
+      "sodium_med_mg": 171.0,
+      "sodium_p90_mg": 268.0
+    },
+    {
+      "food": "Ketchup",
+      "grams": 15,
+      "note": "dinner, 1 tbsp",
+      "sugar_p10_g": 0.67,
+      "sugar_med_g": 3.53,
+      "sugar_p90_g": 3.59,
+      "sodium_p10_mg": 64.0,
+      "sodium_med_mg": 141.0,
+      "sodium_p90_mg": 170.0
+    }
+  ],
+  "totals": {
+    "sugar_p10_g": 28.5,
+    "sugar_med_g": 49.4,
+    "sugar_p90_g": 80.1,
+    "sodium_p10_mg": 1138,
+    "sodium_med_mg": 2345,
+    "sodium_p90_mg": 4134
+  },
+  "benchmark": {
+    "Biscuits": {
+      "n": 667,
+      "median_sugar_100g": 28.57
+    },
+    "Sweetened beverages": {
+      "n": 265,
+      "median_sugar_100g": 9.3
+    },
+    "White bread (median)": {
+      "median_sugar_100g": 4.65
+    },
+    "Orange juice (median)": {
+      "median_sugar_100g": 9.22
+    },
+    "White bread p90->p10 saving per 60g": 4.74,
+    "Biscuit->white-bread saving per 60g": 14.35
+  },
+  "swaps": [
+    {
+      "food": "Instant noodles",
+      "grams": 85,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 1538.1
+    },
+    {
+      "food": "Canned soup",
+      "grams": 240,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 1380.2
+    },
+    {
+      "food": "Pasta sauce",
+      "grams": 125,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 485.0
+    },
+    {
+      "food": "Flavoured milk",
+      "grams": 240,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 470.6
+    },
+    {
+      "food": "Pickles",
+      "grams": 30,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 463.2
+    },
+    {
+      "food": "Salad dressing",
+      "grams": 30,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 261.0
+    },
+    {
+      "food": "Bagels",
+      "grams": 90,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 239.9
+    },
+    {
+      "food": "White bread",
+      "grams": 60,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 227.9
+    },
+    {
+      "food": "Mustard",
+      "grams": 10,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 224.9
+    },
+    {
+      "food": "Hummus",
+      "grams": 60,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 194.8
+    },
+    {
+      "food": "Potato crisps",
+      "grams": 30,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 175.7
+    },
+    {
+      "food": "Hot sauce",
+      "grams": 5,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 161.8
+    },
+    {
+      "food": "Peanut butter",
+      "grams": 32,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 147.7
+    },
+    {
+      "food": "Muesli",
+      "grams": 40,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 137.7
+    },
+    {
+      "food": "Ketchup",
+      "grams": 15,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 105.1
+    },
+    {
+      "food": "Plain yogurt",
+      "grams": 170,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 84.0
+    },
+    {
+      "food": "Almond butter",
+      "grams": 32,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 82.5
+    },
+    {
+      "food": "Mayonnaise",
+      "grams": 15,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 61.1
+    },
+    {
+      "food": "Greek yogurt",
+      "grams": 170,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 60.7
+    },
+    {
+      "food": "Chocolate spread",
+      "grams": 15,
+      "nutrient": "mg sodium",
+      "p90_minus_p10": 43.1
+    },
+    {
+      "food": "Flavoured milk",
+      "grams": 240,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 32.5
+    },
+    {
+      "food": "Greek yogurt",
+      "grams": 170,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 20.0
+    },
+    {
+      "food": "Plain yogurt",
+      "grams": 170,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 12.7
+    },
+    {
+      "food": "Muesli",
+      "grams": 40,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 8.6
+    },
+    {
+      "food": "Bagels",
+      "grams": 90,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 7.6
+    },
+    {
+      "food": "Canned soup",
+      "grams": 240,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 7.2
+    },
+    {
+      "food": "Pasta sauce",
+      "grams": 125,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 6.3
+    },
+    {
+      "food": "Salad dressing",
+      "grams": 30,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 5.8
+    },
+    {
+      "food": "Instant noodles",
+      "grams": 85,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 5.8
+    },
+    {
+      "food": "Chocolate spread",
+      "grams": 15,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 5.5
+    },
+    {
+      "food": "White bread",
+      "grams": 60,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 4.7
+    },
+    {
+      "food": "Peanut butter",
+      "grams": 32,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 4.0
+    },
+    {
+      "food": "Pickles",
+      "grams": 30,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 3.1
+    },
+    {
+      "food": "Almond butter",
+      "grams": 32,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 3.0
+    },
+    {
+      "food": "Ketchup",
+      "grams": 15,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 2.9
+    },
+    {
+      "food": "Potato crisps",
+      "grams": 30,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 2.1
+    },
+    {
+      "food": "Hummus",
+      "grams": 60,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 2.1
+    },
+    {
+      "food": "Mustard",
+      "grams": 10,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 2.0
+    },
+    {
+      "food": "Hot sauce",
+      "grams": 5,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 1.5
+    },
+    {
+      "food": "Mayonnaise",
+      "grams": 15,
+      "nutrient": "g sugar",
+      "p90_minus_p10": 1.0
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "shelf_wide": {
+    "sugars_100g": {
+      "k": 206,
+      "N": 36951,
+      "var_between": 142.29780681392972,
+      "var_within": 96.93290917009921,
+      "icc_between": 0.5948141158572193,
+      "within_share": 0.4051858841427807,
+      "ci95": [
+        0.4938861994555574,
+        0.6562252475379382
+      ],
+      "label": "Sugar (g/100g)"
+    },
+    "sodium_100g": {
+      "k": 206,
+      "N": 36966,
+      "var_between": 0.085688168840995,
+      "var_within": 0.14344212954245852,
+      "icc_between": 0.37397135798075193,
+      "within_share": 0.626028642019248,
+      "ci95": [
+        0.27456960598635066,
+        0.49590262014063174
+      ],
+      "label": "Sodium (g/100g)"
+    },
+    "saturated-fat_100g": {
+      "k": 204,
+      "N": 35979,
+      "var_between": 16.797538888798698,
+      "var_within": 15.517446981089295,
+      "icc_between": 0.5198064748173421,
+      "within_share": 0.4801935251826579,
+      "ci95": [
+        0.41806330266380226,
+        0.5832299540332082
+      ],
+      "label": "Saturated fat (g/100g)"
+    },
+    "fiber_100g": {
+      "k": 188,
+      "N": 33570,
+      "var_between": 7.360493106840276,
+      "var_within": 16.302126901417505,
+      "icc_between": 0.3110599377529458,
+      "within_share": 0.6889400622470542,
+      "ci95": [
+        0.20722279460394336,
+        0.4119553511312855
+      ],
+      "label": "Fibre (g/100g)"
+    },
+    "nutriscore_num": {
+      "k": 188,
+      "N": 33884,
+      "var_between": 0.8263555788569329,
+      "var_within": 0.8971143791303788,
+      "icc_between": 0.4794719948713005,
+      "within_share": 0.5205280051286996,
+      "ci95": [
+        0.36167747885819707,
+        0.5731788764652683
+      ],
+      "label": "Nutri-Score (A=5..E=1)"
+    }
+  },
+  "curated_only": {
+    "sugars_100g": {
+      "k": 25,
+      "N": 4936,
+      "var_between": 34.581925095371986,
+      "var_within": 38.624724083184105,
+      "icc_between": 0.47238776099455493,
+      "within_share": 0.5276122390054451,
+      "label": "Sugar (g/100g)"
+    },
+    "sodium_100g": {
+      "k": 25,
+      "N": 5043,
+      "var_between": 0.13765770326192028,
+      "var_within": 0.14319041136437066,
+      "icc_between": 0.49014999956504524,
+      "within_share": 0.5098500004349548,
+      "label": "Sodium (g/100g)"
+    },
+    "saturated-fat_100g": {
+      "k": 25,
+      "N": 4861,
+      "var_between": 13.979933071588812,
+      "var_within": 9.001930499441482,
+      "icc_between": 0.608302848390901,
+      "within_share": 0.391697151609099,
+      "label": "Saturated fat (g/100g)"
+    },
+    "fiber_100g": {
+      "k": 23,
+      "N": 4463,
+      "var_between": 9.766487509433597,
+      "var_within": 16.088617589611747,
+      "icc_between": 0.37773923068656207,
+      "within_share": 0.6222607693134379,
+      "label": "Fibre (g/100g)"
+    },
+    "nutriscore_num": {
+      "k": 24,
+      "N": 4655,
+      "var_between": 0.9407881048588419,
+      "var_within": 0.8478247246707881,
+      "icc_between": 0.5259875638408849,
+      "within_share": 0.47401243615911515,
+      "label": "Nutri-Score (A=5..E=1)"
+    }
+  },
+  "brand_within_food": [
+    {
+      "nutrient": "sugars_100g",
+      "pooled_brand_icc": 0.20277276525555132,
+      "per_food": [
+        {
+          "food": "Bagels",
+          "icc_brand": 0.11043419603172747,
+          "n": 88,
+          "n_brands": 10
+        },
+        {
+          "food": "Canned soup",
+          "icc_brand": 0.018407368674806756,
+          "n": 80,
+          "n_brands": 8
+        },
+        {
+          "food": "Canned tuna",
+          "icc_brand": 0.0,
+          "n": 65,
+          "n_brands": 5
+        },
+        {
+          "food": "Cheddar cheese",
+          "icc_brand": 0.08240265620283732,
+          "n": 43,
+          "n_brands": 6
+        },
+        {
+          "food": "Greek yogurt",
+          "icc_brand": 0.296698618638505,
+          "n": 548,
+          "n_brands": 41
+        },
+        {
+          "food": "Hummus",
+          "icc_brand": 0.08489868138049049,
+          "n": 37,
+          "n_brands": 5
+        },
+        {
+          "food": "Instant noodles",
+          "icc_brand": 0.3622320783545006,
+          "n": 54,
+          "n_brands": 6
+        },
+        {
+          "food": "Mayonnaise",
+          "icc_brand": 0.05260715307234748,
+          "n": 54,
+          "n_brands": 6
+        },
+        {
+          "food": "Muesli",
+          "icc_brand": 0.37960252392915933,
+          "n": 173,
+          "n_brands": 19
+        },
+        {
+          "food": "Mustard",
+          "icc_brand": 0.12108789872189707,
+          "n": 21,
+          "n_brands": 3
+        },
+        {
+          "food": "Orange juice",
+          "icc_brand": 0.0,
+          "n": 23,
+          "n_brands": 2
+        },
+        {
+          "food": "Pasta sauce",
+          "icc_brand": 0.08503359693278682,
+          "n": 48,
+          "n_brands": 6
+        },
+        {
+          "food": "Peanut butter",
+          "icc_brand": 0.22980445497139357,
+          "n": 136,
+          "n_brands": 12
+        },
+        {
+          "food": "Potato crisps",
+          "icc_brand": 0.05825902579107344,
+          "n": 275,
+          "n_brands": 19
+        },
+        {
+          "food": "Salad dressing",
+          "icc_brand": 0.1636887477685704,
+          "n": 115,
+          "n_brands": 14
+        },
+        {
+          "food": "White bread",
+          "icc_brand": 0.2920184911899778,
+          "n": 175,
+          "n_brands": 21
+        }
+      ]
+    },
+    {
+      "nutrient": "sodium_100g",
+      "pooled_brand_icc": 0.20005544186066335,
+      "per_food": [
+        {
+          "food": "Bagels",
+          "icc_brand": 0.12290333283287977,
+          "n": 89,
+          "n_brands": 10
+        },
+        {
+          "food": "Canned soup",
+          "icc_brand": 0.09428071112607289,
+          "n": 81,
+          "n_brands": 8
+        },
+        {
+          "food": "Canned tuna",
+          "icc_brand": 0.2275884249405665,
+          "n": 92,
+          "n_brands": 6
+        },
+        {
+          "food": "Cheddar cheese",
+          "icc_brand": 0.017298567016785622,
+          "n": 49,
+          "n_brands": 6
+        },
+        {
+          "food": "Greek yogurt",
+          "icc_brand": 0.2751386184881528,
+          "n": 547,
+          "n_brands": 41
+        },
+        {
+          "food": "Hummus",
+          "icc_brand": 0.0,
+          "n": 37,
+          "n_brands": 5
+        },
+        {
+          "food": "Instant noodles",
+          "icc_brand": 0.08561401600399876,
+          "n": 53,
+          "n_brands": 6
+        },
+        {
+          "food": "Mayonnaise",
+          "icc_brand": 0.0,
+          "n": 61,
+          "n_brands": 7
+        },
+        {
+          "food": "Muesli",
+          "icc_brand": 0.5471472949524913,
+          "n": 166,
+          "n_brands": 18
+        },
+        {
+          "food": "Mustard",
+          "icc_brand": 0.0,
+          "n": 20,
+          "n_brands": 3
+        },
+        {
+          "food": "Orange juice",
+          "icc_brand": 0.0,
+          "n": 23,
+          "n_brands": 2
+        },
+        {
+          "food": "Pasta sauce",
+          "icc_brand": 0.0,
+          "n": 48,
+          "n_brands": 6
+        },
+        {
+          "food": "Peanut butter",
+          "icc_brand": 0.24560694100194805,
+          "n": 135,
+          "n_brands": 12
+        },
+        {
+          "food": "Pickles",
+          "icc_brand": 0.0,
+          "n": 29,
+          "n_brands": 5
+        },
+        {
+          "food": "Potato crisps",
+          "icc_brand": 0.044397321181987484,
+          "n": 276,
+          "n_brands": 19
+        },
+        {
+          "food": "Salad dressing",
+          "icc_brand": 0.08348214486589331,
+          "n": 118,
+          "n_brands": 14
+        },
+        {
+          "food": "White bread",
+          "icc_brand": 0.33384925873577803,
+          "n": 175,
+          "n_brands": 21
+        }
+      ]
+    },
+    {
+      "nutrient": "saturated-fat_100g",
+      "pooled_brand_icc": 0.25534346826631704,
+      "per_food": [
+        {
+          "food": "Bagels",
+          "icc_brand": 0.23751969852068242,
+          "n": 76,
+          "n_brands": 9
+        },
+        {
+          "food": "Canned soup",
+          "icc_brand": 0.0,
+          "n": 71,
+          "n_brands": 7
+        },
+        {
+          "food": "Canned tuna",
+          "icc_brand": 0.02854185456571608,
+          "n": 84,
+          "n_brands": 7
+        },
+        {
+          "food": "Cheddar cheese",
+          "icc_brand": 0.20238796012633034,
+          "n": 50,
+          "n_brands": 6
+        },
+        {
+          "food": "Greek yogurt",
+          "icc_brand": 0.22214502537541445,
+          "n": 483,
+          "n_brands": 36
+        },
+        {
+          "food": "Hummus",
+          "icc_brand": 0.5449811422329818,
+          "n": 37,
+          "n_brands": 5
+        },
+        {
+          "food": "Instant noodles",
+          "icc_brand": 0.4414613405236741,
+          "n": 54,
+          "n_brands": 6
+        },
+        {
+          "food": "Mayonnaise",
+          "icc_brand": 0.20915483437989646,
+          "n": 59,
+          "n_brands": 7
+        },
+        {
+          "food": "Muesli",
+          "icc_brand": 0.4105264874258204,
+          "n": 169,
+          "n_brands": 18
+        },
+        {
+          "food": "Mustard",
+          "icc_brand": 0.02674832044707826,
+          "n": 21,
+          "n_brands": 3
+        },
+        {
+          "food": "Orange juice",
+          "icc_brand": 0.01974353755342989,
+          "n": 23,
+          "n_brands": 2
+        },
+        {
+          "food": "Pasta sauce",
+          "icc_brand": 0.0,
+          "n": 47,
+          "n_brands": 6
+        },
+        {
+          "food": "Peanut butter",
+          "icc_brand": 0.20037243994248294,
+          "n": 136,
+          "n_brands": 12
+        },
+        {
+          "food": "Pickles",
+          "icc_brand": 0.0,
+          "n": 23,
+          "n_brands": 4
+        },
+        {
+          "food": "Potato crisps",
+          "icc_brand": 0.3746714193007273,
+          "n": 270,
+          "n_brands": 17
+        },
+        {
+          "food": "Salad dressing",
+          "icc_brand": 0.20272007961051194,
+          "n": 112,
+          "n_brands": 13
+        },
+        {
+          "food": "White bread",
+          "icc_brand": 0.387455751813072,
+          "n": 168,
+          "n_brands": 21
+        }
+      ]
+    },
+    {
+      "nutrient": "fiber_100g",
+      "pooled_brand_icc": 0.20363345891100415,
+      "per_food": [
+        {
+          "food": "Bagels",
+          "icc_brand": 0.14338814034607233,
+          "n": 81,
+          "n_brands": 9
+        },
+        {
+          "food": "Canned soup",
+          "icc_brand": 0.07923427150442852,
+          "n": 74,
+          "n_brands": 7
+        },
+        {
+          "food": "Canned tuna",
+          "icc_brand": 0.12188704304715522,
+          "n": 58,
+          "n_brands": 5
+        },
+        {
+          "food": "Cheddar cheese",
+          "icc_brand": 0.0,
+          "n": 37,
+          "n_brands": 5
+        },
+        {
+          "food": "Greek yogurt",
+          "icc_brand": 0.19433325390375006,
+          "n": 501,
+          "n_brands": 38
+        },
+        {
+          "food": "Hummus",
+          "icc_brand": 0.06113056798284752,
+          "n": 38,
+          "n_brands": 5
+        },
+        {
+          "food": "Instant noodles",
+          "icc_brand": 0.35341127348779366,
+          "n": 48,
+          "n_brands": 5
+        },
+        {
+          "food": "Mayonnaise",
+          "icc_brand": 0.0,
+          "n": 52,
+          "n_brands": 6
+        },
+        {
+          "food": "Muesli",
+          "icc_brand": 0.07267290895057704,
+          "n": 165,
+          "n_brands": 18
+        },
+        {
+          "food": "Mustard",
+          "icc_brand": 0.06435349993698074,
+          "n": 20,
+          "n_brands": 3
+        },
+        {
+          "food": "Orange juice",
+          "icc_brand": 0.0,
+          "n": 23,
+          "n_brands": 2
+        },
+        {
+          "food": "Pasta sauce",
+          "icc_brand": 0.1883794501378599,
+          "n": 48,
+          "n_brands": 6
+        },
+        {
+          "food": "Peanut butter",
+          "icc_brand": 0.4935449977363551,
+          "n": 135,
+          "n_brands": 12
+        },
+        {
+          "food": "Potato crisps",
+          "icc_brand": 0.3637486252159584,
+          "n": 252,
+          "n_brands": 16
+        },
+        {
+          "food": "Salad dressing",
+          "icc_brand": 0.3695063380466966,
+          "n": 85,
+          "n_brands": 11
+        },
+        {
+          "food": "White bread",
+          "icc_brand": 0.05493057457222956,
+          "n": 161,
+          "n_brands": 19
+        }
+      ]
+    }
+  ],
+  "ols_r2": [
+    {
+      "nutrient": "sugars_100g",
+      "n": 2740,
+      "r2_category_only": 0.531,
+      "r2_category_plus_brand": 0.643,
+      "brand_added_r2": 0.112
+    },
+    {
+      "nutrient": "sodium_100g",
+      "n": 2824,
+      "r2_category_only": 0.679,
+      "r2_category_plus_brand": 0.752,
+      "brand_added_r2": 0.072
+    }
+  ]
+}

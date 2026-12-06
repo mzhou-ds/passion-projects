@@ -1,0 +1,61 @@
+{
+  "log_scale_within_share": {
+    "sugars_100g": 0.509,
+    "sodium_100g": 0.397,
+    "saturated-fat_100g": 0.381,
+    "fiber_100g": 0.291,
+    "nutriscore_num": 0.469
+  },
+  "equal_weights_within_share": {
+    "sugars_100g": 0.488,
+    "sodium_100g": 0.511,
+    "saturated-fat_100g": 0.105,
+    "fiber_100g": 0.591,
+    "nutriscore_num": 0.451
+  },
+  "drop_top_brand_within_share": {
+    "sugars_100g": 0.565,
+    "sodium_100g": 0.506,
+    "saturated-fat_100g": 0.255,
+    "fiber_100g": 0.62,
+    "nutriscore_num": 0.473
+  },
+  "drop_top3_brands_within_share": {
+    "sugars_100g": 0.584,
+    "sodium_100g": 0.518,
+    "saturated-fat_100g": 0.274,
+    "fiber_100g": 0.63,
+    "nutriscore_num": 0.487
+  },
+  "median_dispersion": {
+    "sugars_100g": {
+      "mean_within_iqr_over_median": 0.91,
+      "between_foods_iqr_over_median": 1.16
+    },
+    "sodium_100g": {
+      "mean_within_iqr_over_median": 0.54,
+      "between_foods_iqr_over_median": 1.17
+    }
+  },
+  "min50_within_share": {
+    "sugars_100g": 0.603,
+    "sodium_100g": 0.509,
+    "saturated-fat_100g": 0.392,
+    "fiber_100g": 0.631,
+    "nutriscore_num": 0.479
+  },
+  "noise_floor": {
+    "sugars_100g": {
+      "n_duplicate_products": 2738,
+      "median_within_duplicate_sd": 0.311,
+      "median_within_food_sd": 4.557,
+      "noise_share_of_variance": 0.005
+    },
+    "sodium_100g": {
+      "n_duplicate_products": 2738,
+      "median_within_duplicate_sd": 0.012,
+      "median_within_food_sd": 0.269,
+      "noise_share_of_variance": 0.002
+    }
+  }
+}
