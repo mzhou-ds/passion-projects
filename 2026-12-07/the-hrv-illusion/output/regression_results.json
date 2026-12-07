@@ -1,0 +1,46 @@
+{
+  "between_person": {
+    "n_subjects": 40,
+    "pearson_r_logRMSSD_vs_HR": -0.2639582584771688,
+    "R2_logRMSSD_from_HR": 0.07,
+    "R2_logRMSSD_from_HR_and_agegroup": 0.621,
+    "R2_logRMSSD_from_agegroup_only": 0.42,
+    "R2_logSDNN_from_HR": 0.045,
+    "slope_logRMSSD_per_bpm": -0.0178,
+    "pearson_r_within_young": -0.585,
+    "pearson_r_within_older": -0.594,
+    "partial_r_HR_vs_logRMSSD_controlling_agegroup": -0.589,
+    "partial_R2_HR_beyond_agegroup": 0.347
+  },
+  "age_gap": {
+    "raw_logRMSSD_gap_young_minus_older": 0.762,
+    "raw_gap_ratio": 2.14,
+    "raw_ttest_p": 6.250800159983047e-06,
+    "HR_adjusted_logRMSSD_gap": 0.844,
+    "HR_adjusted_gap_ratio": 2.32,
+    "HR_adjusted_ttest_p": 3.988413960847435e-08,
+    "pct_of_gap_explained_by_HR": -10.7,
+    "HR_corrected_RMSSD_per_RR_gap_log": 0.84,
+    "HR_corrected_gap_ratio": 2.32,
+    "HR_corrected_ttest_p": 4.5046087794696545e-08
+  },
+  "within_person": {
+    "n_windows": 926,
+    "median_within_subject_r_HR_vs_logRMSSD": -0.701,
+    "mean_within_subject_r": -0.573,
+    "n_subjects_with_windows": 39,
+    "pooled_demeaned_r": -0.544,
+    "frac_subjects_negative_r": 0.95,
+    "pooled_within_person_slope_logRMSSD_per_bpm": -0.0461,
+    "pct_RMSSD_change_per_5bpm_HR_drop": 25.9
+  },
+  "recovery_score": {
+    "corr_zRMSSD_vs_HR": -0.264,
+    "R2_of_recovery_score_from_HR": 0.07,
+    "corr_zRMSSD_vs_age": -0.67
+  },
+  "stability": {
+    "median_within_subject_CV_resting_HR_pct": 3.2,
+    "median_within_subject_CV_RMSSD_pct": 12.8
+  }
+}

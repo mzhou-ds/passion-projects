@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The HRV Illusion — Explorer</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 0 auto; padding: 24px; color: #222; line-height: 1.5; }
+  h1 { font-size: 1.5em; margin-bottom: 0.2em; }
+  p.sub { color: #555; margin-top: 0; }
+  .controls { display: flex; flex-wrap: wrap; gap: 16px; margin: 18px 0; }
+  label { font-size: 0.9em; color: #444; display: block; margin-bottom: 4px; }
+  input, select { font-size: 1em; padding: 6px 8px; border: 1px solid #aaa; border-radius: 6px; width: 140px; }
+  .card { border: 1px solid #ddd; border-radius: 10px; padding: 14px 18px; margin: 14px 0; background: #fafafa; }
+  .big { font-size: 1.6em; font-weight: 700; }
+  .muted { color: #666; font-size: 0.9em; }
+  svg { width: 100%; height: auto; background: #fff; border: 1px solid #ddd; border-radius: 8px; }
+  .legend { font-size: 0.85em; color: #555; }
+</style>
+</head>
+<body>
+<h1>The HRV Illusion — Explorer</h1>
+<p class="sub">Plot your own morning numbers against the 40 Fantasia subjects (lab-grade resting ECG).
+See where you rank, what heart rate is doing to your number, and what a 5 bpm change would do to it.</p>
+
+<div class="controls">
+  <div><label>Age group</label>
+    <select id="group"><option value="young">Young (21–34)</option><option value="older">Older (68–85)</option></select>
+  </div>
+  <div><label>Resting heart rate (bpm)</label><input id="hr" type="number" value="60" min="35" max="110" step="0.5"></div>
+  <div><label>Morning RMSSD (ms)</label><input id="rmssd" type="number" value="55" min="5" max="250" step="1"></div>
+</div>
+
+<div class="card">
+  <div>Your raw RMSSD percentile within your age group: <span class="big" id="pct">–</span></div>
+  <div>Your heart-rate-corrected HRV (RMSSD ÷ mean RR): <span class="big" id="corr">–</span>
+    <span class="muted">(group median: <span id="corrMed">–</span>)</span></div>
+  <div>If your heart rate were 5 bpm lower this morning, same recovery, your RMSSD would read about
+    <span class="big" id="plus5">–</span> ms instead of <span id="curRmssd">–</span> ms
+    <span class="muted">(+26% — the within-person slope from 926 five-minute windows).</span></div>
+</div>
+
+<svg id="plot" viewBox="0 0 760 480" role="img" aria-label="RMSSD versus heart rate scatter"></svg>
+<p class="legend">Green dots: young subjects. Rust squares: older subjects. Dashed lines: within-group fit.
+Black star: you. The vertical gap between the two clouds is the age gap in HRV — it survives heart-rate correction.</p>
+
+<script>
+const SUBJECTS = [{"s": "f1y01", "g": "young", "age": 23, "hr": 73.2, "rmssd": 70.0}, {"s": "f1y02", "g": "young", "age": 28, "hr": 58.2, "rmssd": 70.4}, {"s": "f1y03", "g": "young", "age": 34, "hr": 63.0, "rmssd": 34.6}, {"s": "f1y04", "g": "young", "age": 31, "hr": 45.7, "rmssd": 101.4}, {"s": "f1y05", "g": "young", "age": 23, "hr": 57.3, "rmssd": 50.7}, {"s": "f1y06", "g": "young", "age": 30, "hr": 58.9, "rmssd": 53.1}, {"s": "f1y07", "g": "young", "age": 21, "hr": 49.7, "rmssd": 124.4}, {"s": "f1y08", "g": "young", "age": 30, "hr": 60.0, "rmssd": 52.2}, {"s": "f1y09", "g": "young", "age": 32, "hr": 66.7, "rmssd": 41.1}, {"s": "f1y10", "g": "young", "age": 21, "hr": 72.2, "rmssd": 60.3}, {"s": "f1o01", "g": "older", "age": 77, "hr": 59.3, "rmssd": 15.3}, {"s": "f1o02", "g": "older", "age": 73, "hr": 56.5, "rmssd": 15.0}, {"s": "f1o03", "g": "older", "age": 73, "hr": 59.8, "rmssd": 22.3}, {"s": "f1o04", "g": "older", "age": 81, "hr": 51.6, "rmssd": 38.5}, {"s": "f1o05", "g": "older", "age": 76, "hr": 55.2, "rmssd": 11.3}, {"s": "f1o06", "g": "older", "age": 74, "hr": 51.4, "rmssd": 19.5}, {"s": "f1o07", "g": "older", "age": 68, "hr": 59.2, "rmssd": 26.5}, {"s": "f1o08", "g": "older", "age": 73, "hr": 70.6, "rmssd": 23.5}, {"s": "f1o09", "g": "older", "age": 71, "hr": 40.4, "rmssd": 61.3}, {"s": "f1o10", "g": "older", "age": 71, "hr": 68.2, "rmssd": 20.9}, {"s": "f2y01", "g": "young", "age": 23, "hr": 68.8, "rmssd": 48.1}, {"s": "f2y02", "g": "young", "age": 23, "hr": 56.2, "rmssd": 72.6}, {"s": "f2y03", "g": "young", "age": 28, "hr": 58.0, "rmssd": 28.7}, {"s": "f2y04", "g": "young", "age": 27, "hr": 73.1, "rmssd": 25.1}, {"s": "f2y05", "g": "young", "age": 25, "hr": 79.0, "rmssd": 20.4}, {"s": "f2y06", "g": "young", "age": 26, "hr": 58.5, "rmssd": 33.7}, {"s": "f2y07", "g": "young", "age": 31, "hr": 55.7, "rmssd": 77.9}, {"s": "f2y08", "g": "young", "age": 21, "hr": 61.2, "rmssd": 90.1}, {"s": "f2y09", "g": "young", "age": 21, "hr": 72.3, "rmssd": 53.2}, {"s": "f2y10", "g": "young", "age": 21, "hr": 59.6, "rmssd": 47.7}, {"s": "f2o01", "g": "older", "age": 73, "hr": 61.7, "rmssd": 30.6}, {"s": "f2o02", "g": "older", "age": 75, "hr": 54.4, "rmssd": 29.9}, {"s": "f2o03", "g": "older", "age": 85, "hr": 56.0, "rmssd": 30.9}, {"s": "f2o04", "g": "older", "age": 70, "hr": 58.8, "rmssd": 32.8}, {"s": "f2o05", "g": "older", "age": 83, "hr": 72.0, "rmssd": 12.5}, {"s": "f2o06", "g": "older", "age": 70, "hr": 44.8, "rmssd": 43.3}, {"s": "f2o07", "g": "older", "age": 77, "hr": 50.7, "rmssd": 25.7}, {"s": "f2o08", "g": "older", "age": 71, "hr": 58.9, "rmssd": 41.2}, {"s": "f2o09", "g": "older", "age": 77, "hr": 52.2, "rmssd": 22.5}, {"s": "f2o10", "g": "older", "age": 73, "hr": 74.7, "rmssd": 13.1}];
+const SLOPE = -0.0461; // within-person log RMSSD change per bpm (from analyze.py)
+
+const svg = document.getElementById('plot');
+const W = 760, H = 480, ML = 64, MR = 24, MT = 28, MB = 52;
+const x0 = 38, x1 = 95, y0 = 1.6, y1 = 5.0; // log RMSSD range
+const X = hr => ML + (hr - x0) / (x1 - x0) * (W - ML - MR);
+const Y = lr => MT + (y1 - lr) / (y1 - y0) * (H - MT - MB);
+
+function line(xa, ya, xb, yb, attrs) {
+  const el = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+  el.setAttribute('x1', xa); el.setAttribute('y1', ya);
+  el.setAttribute('x2', xb); el.setAttribute('y2', yb);
+  for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+  svg.appendChild(el);
+}
+function text(x, y, s, attrs) {
+  const el = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+  el.setAttribute('x', x); el.setAttribute('y', y); el.textContent = s;
+  for (const [k, v] of Object.entries(attrs || {})) el.setAttribute(k, v);
+  svg.appendChild(el);
+}
+
+function draw() {
+  svg.innerHTML = '';
+  // gridlines + axes
+  for (let hr = 40; hr <= 90; hr += 10) {
+    line(X(hr), MT, X(hr), H - MB, {stroke: '#e8e8e8', 'stroke-width': 1});
+    text(X(hr), H - MB + 20, hr, {'text-anchor': 'middle', 'font-size': 12, fill: '#555'});
+  }
+  for (let lr = 2; lr <= 5; lr += 0.5) {
+    line(ML, Y(lr), W - MR, Y(lr), {stroke: '#e8e8e8', 'stroke-width': 1});
+    text(ML - 8, Y(lr) + 4, Math.round(Math.exp(lr)) + '', {'text-anchor': 'end', 'font-size': 12, fill: '#555'});
+  }
+  line(ML, H - MB, W - MR, H - MB, {stroke: '#555', 'stroke-width': 1});
+  line(ML, MT, ML, H - MB, {stroke: '#555', 'stroke-width': 1});
+  text((W) / 2, H - 8, 'Resting heart rate (bpm)', {'text-anchor': 'middle', 'font-size': 13, fill: '#333'});
+  text(16, H / 2, 'RMSSD (ms, log scale)', {'text-anchor': 'middle', 'font-size': 13, fill: '#333', transform: `rotate(-90 16 ${H / 2})`});
+
+  // per-group regression lines
+  for (const [g, color] of [['young', '#2a7f62'], ['older', '#c25e3a']]) {
+    const d = SUBJECTS.filter(p => p.g === g);
+    const xs = d.map(p => p.hr), ys = d.map(p => Math.log(p.rmssd));
+    const mx = xs.reduce((a, b) => a + b, 0) / xs.length, my = ys.reduce((a, b) => a + b, 0) / ys.length;
+    const b = xs.reduce((s, x, i) => s + (x - mx) * (ys[i] - my), 0) / xs.reduce((s, x) => s + (x - mx) ** 2, 0);
+    const a = my - b * mx;
+    const xa = Math.min(...xs) - 2, xb = Math.max(...xs) + 2;
+    line(X(xa), Y(a + b * xa), X(xb), Y(a + b * xb), {stroke: color, 'stroke-width': 2, 'stroke-dasharray': '6 4'});
+  }
+  // subjects
+  for (const p of SUBJECTS) {
+    const el = document.createElementNS('http://www.w3.org/2000/svg', p.g === 'young' ? 'circle' : 'rect');
+    if (p.g === 'young') {
+      el.setAttribute('cx', X(p.hr)); el.setAttribute('cy', Y(Math.log(p.rmssd))); el.setAttribute('r', 6);
+    } else {
+      el.setAttribute('x', X(p.hr) - 5); el.setAttribute('y', Y(Math.log(p.rmssd)) - 5);
+      el.setAttribute('width', 10); el.setAttribute('height', 10);
+    }
+    el.setAttribute('fill', p.g === 'young' ? '#2a7f62' : '#c25e3a');
+    el.setAttribute('stroke', '#fff'); el.setAttribute('stroke-width', 1);
+    el.innerHTML = `<title>${p.s}, age ${p.age}: ${p.hr} bpm, RMSSD ${p.rmssd} ms</title>`;
+    svg.appendChild(el);
+  }
+  // you
+  const hr = parseFloat(document.getElementById('hr').value);
+  const rm = parseFloat(document.getElementById('rmssd').value);
+  if (isFinite(hr) && isFinite(rm) && rm > 0) {
+    const star = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+    star.setAttribute('x', X(hr)); star.setAttribute('y', Y(Math.log(rm)) + 8);
+    star.setAttribute('text-anchor', 'middle'); star.setAttribute('font-size', 26);
+    star.textContent = '★';
+    svg.appendChild(star);
+    text(X(hr), Y(Math.log(rm)) - 14, 'YOU', {'text-anchor': 'middle', 'font-size': 12, 'font-weight': 'bold'});
+  }
+}
+
+function update() {
+  draw();
+  const g = document.getElementById('group').value;
+  const hr = parseFloat(document.getElementById('hr').value);
+  const rm = parseFloat(document.getElementById('rmssd').value);
+  if (!isFinite(hr) || !isFinite(rm) || rm <= 0) return;
+  const peers = SUBJECTS.filter(p => p.g === g).map(p => p.rmssd).sort((a, b) => a - b);
+  const pct = 100 * peers.filter(v => v <= rm).length / peers.length;
+  document.getElementById('pct').textContent = Math.round(pct) + 'th';
+  const meanRR = 60000 / hr;
+  const corr = rm / meanRR;
+  const medCorr = SUBJECTS.filter(p => p.g === g).map(p => p.rmssd / (60000 / p.hr));
+  document.getElementById('corr').textContent = corr.toFixed(3);
+  document.getElementById('corrMed').textContent = medCorr.sort((a, b) => a - b)[Math.floor(medCorr.length / 2)].toFixed(3);
+  document.getElementById('plus5').textContent = Math.round(rm * Math.exp(-SLOPE * 5));
+  document.getElementById('curRmssd').textContent = Math.round(rm);
+}
+
+for (const id of ['group', 'hr', 'rmssd']) document.getElementById(id).addEventListener('input', update);
+update();
+</script>
+</body>
+</html>

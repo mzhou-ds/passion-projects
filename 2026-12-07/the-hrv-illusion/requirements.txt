@@ -1,0 +1,5 @@
+wfdb==6.1.0
+numpy
+scipy
+pandas
+matplotlib

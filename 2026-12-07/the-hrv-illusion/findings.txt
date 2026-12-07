@@ -1,0 +1,20 @@
+THE HRV ILLUSION — build #87, biohacking, 2026-12-07
+Data: PhysioNet Fantasia, 40 healthy adults (20 young 21-34y, 20 older 68-85y),
+~2h supine resting ECG each, 278,548 beats, 926 five-minute windows.
+
+1. WITHIN YOU, YOUR RECOVERY SCORE IS YOUR HEART RATE. Median within-person
+   correlation between heart rate and log RMSSD is -0.70 (95% of subjects
+   negative). A 5 bpm lower heart rate mechanically lifts RMSSD ~26%, with
+   zero change in recovery. The daily green/red morning is mostly HR moving.
+2. BETWEEN PEOPLE, HRV IS REAL. Young average 57.8 ms RMSSD vs older 26.8 ms
+   (2.14x gap). Older adults have slightly LOWER heart rate, so adjusting for
+   HR makes the gap BIGGER (2.32x). The age gap is genuine lost variability,
+   not a heart-rate artifact. Within your age group, HR predicts HRV at
+   r = -0.59; age + HR together explain 62% of between-person variance.
+3. A SINGLE MORNING READING IS NOISE. At rest, RMSSD bounces 12.8% window to
+   window vs 3.2% for heart rate. A 10% morning move is usually nothing.
+4. THE FIX IS ONE LINE. RMSSD divided by mean RR interval corrects for heart
+   rate. No major wearable reports it.
+
+Takeaway: track resting heart rate daily (free, stable, honest). Use HRV
+slowly, as a weeks-long average compared with your own age group.
