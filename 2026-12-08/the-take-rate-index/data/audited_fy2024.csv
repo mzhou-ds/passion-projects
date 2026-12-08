@@ -1,0 +1,14 @@
+# Audited FY2024 take rates: revenue / gross transaction volume.
+# All figures from company earnings releases / SEC filings (see SOURCES.md).
+# GMV definitions differ by company (see README methodology) -- that is part of the finding.
+platform,segment,gmv_usd_b,revenue_usd_b,take_rate_pct
+Uber (blended),All segments,162.773,43.978,27.0
+Uber Mobility,Mobility,83.024,25.090,30.2
+Lyft,Rides,16.099,5.786,35.9
+DoorDash,Marketplace,80.231,10.722,13.4
+Instacart,Marketplace,33.461,3.378,10.1
+Airbnb,Lodging,81.784,11.102,13.6
+Booking Holdings,Travel,165.600,23.739,14.3
+Etsy,Goods,12.587,2.808,22.3
+eBay,Goods,74.667,10.283,13.8
+Shopify (control),Commerce infrastructure,292.300,8.880,3.0

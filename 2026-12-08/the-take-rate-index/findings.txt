@@ -1,0 +1,39 @@
+# Findings — The Take Rate Index (Build #90, 2026-12-08)
+
+1. DoorDash reports the lowest take rate in food and rides (13.4% of GOV)
+   but extracts the most per dollar of underlying value: about $15 on a
+   $30 food order (25% restaurant commission + 15% service fee + $2.99
+   delivery fee) = 50% of the food's value. Uber Eats is identical at ~50%.
+   The reported rate divides by a denominator that already contains the
+   consumer's fees.
+
+2. Lyft keeps a bigger cut than Uber: 35.9% of gross bookings in 2024 vs
+   30.2% for Uber Mobility. A Lyft driver kept 64 cents per fare dollar in
+   2024, vs 73 cents in 2018 (take rate 26.8%). The 5.7-point gap vs Uber is
+   worth ~$920M a year at Lyft's volume. Lyft eased to 34.1% in 2025 after
+   its 70% driver-pay commitment.
+
+3. Etsy's revenue growth is now entirely toll, not volume: take rate
+   17.3% (2021) to 24.2% (2025) while GMS fell $13.5B to $11.9B. Log
+   decomposition: -58% volume share, +157% toll share. Base sale costs a
+   seller ~$10 per $100; an Offsite Ads sale costs ~$22. In 2025 Etsy
+   marketplace revenue fell YoY for the first time even as the take rate
+   hit 24.2%.
+
+4. Take-rate creep is the norm once a marketplace has won: Lyft +9.1pp
+   (2018-2024), Etsy +6.9pp (2021-2025), eBay +3.6pp (2019-2025), Uber
+   Mobility margin +1.6pp in one year (Q4 2023 to Q4 2024). Airbnb is the
+   exception: flat at ~13-14% since 2020, and its 2025 single-fee change
+   cut the total toll on a stay from 17.2% to 15.5% (host now pays it all;
+   hosts must raise rates ~15% to hold net).
+
+5. Growth decomposition (log shares of revenue growth): Etsy -58% volume /
+   +157% toll; eBay +24% / +74%; Lyft +70% / +30%; DoorDash +83% / +18%;
+   Shopify +90% / +10%; Airbnb +93% / +6%. The volume growers (Airbnb,
+   Shopify, DoorDash) vs the toll raisers (Etsy, eBay).
+
+6. Who pays: rides and goods put the toll on one side (driver / seller);
+   Booking.com puts it on the property and charges the guest $0; food
+   delivery taxes both sides, which is why its total reaches 50%.
+   Shopify at 3.0% is the control: sell the tools, not the demand, and
+   the take rate stays low forever.

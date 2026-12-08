@@ -1,0 +1,32 @@
+# Take-rate history: revenue / gross transaction volume, percent.
+# Sources: company S-1 / 10-K / earnings releases (see SOURCES.md).
+# Lyft 2016-2018 from the S-1 "revenue as a percentage of bookings" chart.
+# Etsy 2021-2025 and eBay 2019-2025 from 10-K-derived tables; Airbnb computed
+# from reported GBV and revenue; Shopify from reported GMV and revenue.
+platform,year,take_rate_pct,gmv_usd_b,revenue_usd_b
+Lyft,2016,18.0,,
+Lyft,2017,23.1,,
+Lyft,2018,26.8,8.1,2.16
+Lyft,2024,35.9,16.099,5.786
+Lyft,2025,34.1,18.5,6.316
+Etsy,2021,17.3,13.5,2.329
+Etsy,2022,19.3,13.32,2.57
+Etsy,2023,20.9,13.161,2.748
+Etsy,2024,22.3,12.587,2.808
+Etsy,2025,24.2,11.917,2.884
+eBay,2019,10.3,72.1,7.4
+eBay,2020,10.2,78.7,8.9
+eBay,2021,11.9,76.9,10.4
+eBay,2023,13.8,73.2,10.11
+eBay,2024,13.8,74.7,10.28
+eBay,2025,13.9,79.6,11.10
+Airbnb,2021,12.8,46.877,5.992
+Airbnb,2022,13.3,63.212,8.399
+Airbnb,2023,13.5,73.252,9.917
+Airbnb,2024,13.6,81.784,11.102
+Airbnb,2025,13.4,91.273,12.241
+Shopify,2022,2.84,197.2,5.600
+Shopify,2023,3.00,235.9,7.068
+Shopify,2024,3.04,292.3,8.880
+Shopify,2025,3.05,378.4,11.556
+Uber Mobility,2024,30.2,83.024,25.090

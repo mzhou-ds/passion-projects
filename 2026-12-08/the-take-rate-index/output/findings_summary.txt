@@ -1,0 +1,31 @@
+AUDITED TAKE RATES FY2024 (revenue / gross volume)
+  Lyft                   $   16.1B GMV  $  5.79B rev  35.9%
+  Uber Mobility          $   83.0B GMV  $ 25.09B rev  30.2%
+  Uber (blended)         $  162.8B GMV  $ 43.98B rev  27.0%
+  Etsy                   $   12.6B GMV  $  2.81B rev  22.3%
+  Booking Holdings       $  165.6B GMV  $ 23.74B rev  14.3%
+  eBay                   $   74.7B GMV  $ 10.28B rev  13.8%
+  Airbnb                 $   81.8B GMV  $ 11.10B rev  13.6%
+  DoorDash               $   80.2B GMV  $ 10.72B rev  13.4%
+  Instacart              $   33.5B GMV  $  3.38B rev  10.1%
+  Shopify (control)      $  292.3B GMV  $  8.88B rev  3.0%
+
+PER-$100 TOTAL EXTRACTION (headline scenarios)
+  Uber Eats                    supplier  25.0%  consumer  25.0%  total 50.0%
+  DoorDash                     supplier  25.0%  consumer  25.0%  total 50.0%
+  Lyft                         supplier  35.9%  consumer   0.0%  total 35.9%
+  Uber Mobility                supplier  30.2%  consumer   0.0%  total 30.2%
+  Etsy (ad-driven sale)        supplier  22.0%  consumer   0.0%  total 21.9%
+  Airbnb (split fee)           supplier   3.0%  consumer  14.2%  total 17.2%
+  Booking.com                  supplier  15.0%  consumer   0.0%  total 15.0%
+  eBay                         supplier  13.7%  consumer   0.0%  total 13.7%
+  Etsy (base)                  supplier  10.0%  consumer   0.0%  total 9.9%
+  Instacart*                   supplier   0.0%  consumer   9.0%  total 9.0%
+
+GROWTH DECOMPOSITION (log shares)
+  Etsy       2021-2025  revenue +24%  volume share -58%  toll share 157%
+  eBay       2019-2025  revenue +50%  volume share 24%  toll share 74%
+  Lyft       2018-2024  revenue +168%  volume share 70%  toll share 30%
+  Airbnb     2021-2025  revenue +104%  volume share 93%  toll share 6%
+  DoorDash   2022-2024  revenue +63%  volume share 83%  toll share 18%
+  Shopify    2022-2025  revenue +106%  volume share 90%  toll share 10%

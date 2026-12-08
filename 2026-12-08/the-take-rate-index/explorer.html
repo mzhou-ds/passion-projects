@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Take Rate Index — Toll Calculator</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 24px 16px 48px;
+         color: #1a202c; background: #fff; line-height: 1.5; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  .sub { color: #4a5568; margin: 0 0 24px; }
+  label { display: block; font-weight: 600; margin: 18px 0 6px; }
+  select, input[type=range] { width: 100%; }
+  select { padding: 10px; font-size: 16px; border: 1px solid #cbd5e0;
+           border-radius: 8px; background: #fff; }
+  .row { display: flex; gap: 16px; flex-wrap: wrap; }
+  .row > div { flex: 1; min-width: 200px; }
+  .toggle { display: flex; align-items: center; gap: 8px; font-weight: 600;
+            margin-top: 18px; }
+  .toggle input { width: 20px; height: 20px; }
+  .out { margin-top: 28px; border: 1px solid #e2e8f0; border-radius: 12px;
+         padding: 20px; background: #f7fafc; }
+  .big { font-size: 40px; font-weight: 800; color: #c05621; line-height: 1.1; }
+  .big small { font-size: 16px; font-weight: 600; color: #4a5568; }
+  .bar { height: 26px; border-radius: 6px; overflow: hidden; display: flex;
+         margin: 14px 0 8px; background: #e2e8f0; }
+  .bar div { height: 100%; }
+  .sup { background: #c05621; }
+  .con { background: #b7791f; }
+  .keep { background: #2a9d8f; }
+  .legend { font-size: 14px; color: #4a5568; }
+  .legend b { color: #1a202c; }
+  .sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px;
+        margin-right: 5px; vertical-align: -1px; }
+  .note { font-size: 13px; color: #718096; margin-top: 16px; }
+  .foot { font-size: 13px; color: #718096; margin-top: 28px;
+          border-top: 1px solid #e2e8f0; padding-top: 12px; }
+</style>
+</head>
+<body>
+<h1>The Take Rate Index</h1>
+<p class="sub">How much of your $100 does the marketplace keep? Pick a platform
+and an order. The toll is counted from <b>both</b> sides, on the value of
+the thing itself, before tax and tip.</p>
+
+<div class="row">
+  <div>
+    <label for="platform">Platform</label>
+    <select id="platform"></select>
+  </div>
+  <div>
+    <label for="amount">Order value: <span id="amountLabel">$30</span></label>
+    <input type="range" id="amount" min="10" max="200" step="5" value="30">
+  </div>
+</div>
+
+<div class="row" id="planRow">
+  <div>
+    <label for="plan">Plan (food delivery)</label>
+    <select id="plan">
+      <option value="basic">Basic — 15% commission</option>
+      <option value="plus" selected>Plus — 25% commission</option>
+      <option value="premier">Premier — 30% commission</option>
+    </select>
+  </div>
+  <div>
+    <label class="toggle"><input type="checkbox" id="member">
+      Membership (DashPass / Uber One)</label>
+    <div class="note" style="margin-top:6px">$0 delivery fee, reduced
+      service fee (5% on DoorDash).</div>
+  </div>
+</div>
+
+<div class="out">
+  <div class="big"><span id="tollPct">50%</span>
+    <small>of the value goes to the platform</small></div>
+  <div class="bar">
+    <div class="sup" id="barSup" style="width:25%"></div>
+    <div class="con" id="barCon" style="width:25%"></div>
+    <div class="keep" id="barKeep" style="width:50%"></div>
+  </div>
+  <div class="legend">
+    <span><span class="sw sup"></span>Supplier pays <b id="supUsd">$7.50</b></span><br>
+    <span><span class="sw con"></span>Consumer pays in fees <b id="conUsd">$7.49</b></span><br>
+    <span><span class="sw keep"></span>Supplier keeps <b id="keepUsd">$22.50</b></span><br>
+    <span>Consumer's checkout total: <b id="checkout">$37.49</b>
+      (before tax and tip)</span>
+  </div>
+  <p class="note" id="note"></p>
+</div>
+
+<p class="foot">Build #90, Musing with Mike. Fee schedules as published late 2026;
+audited take rates from FY2024 filings. Delivery fee point estimate
+$2.99 (typical range $1.99–$4.99). Menu markup excluded. Full method
+and sources in the project README.</p>
+
+<script>
+const PLATFORMS = {
+  doordash: { name: "DoorDash — food delivery", kind: "food",
+    note: "Commission is a % of the food subtotal. Service fee 15% (5% with DashPass). Delivery fee ~$2.99." },
+  ubereats: { name: "Uber Eats — food delivery", kind: "food",
+    note: "Commission 20/25/30% by plan. Service fee flat 15%. Delivery fee ~$2.99." },
+  lyft: { name: "Lyft — ride", kind: "ride", take: 0.359,
+    note: "Audited FY2024 take rate: revenue $5.79B on $16.10B gross bookings. The driver bears the whole toll." },
+  uber: { name: "Uber Mobility — ride", kind: "ride", take: 0.302,
+    note: "Audited FY2024 Mobility take rate: revenue $25.09B on $83.02B gross bookings." },
+  airbnb: { name: "Airbnb — night (split fee)", kind: "stay", sup: 0.03, con: 0.142,
+    note: "Legacy split fee: host 3%, guest ~14.2%. The 2025 single fee is 15.5% host-only, $0 guest." },
+  booking: { name: "Booking.com — night", kind: "stay", sup: 0.15, con: 0,
+    note: "Standard ~15% property commission. The guest pays no platform fee." },
+  etsy: { name: "Etsy — item (base sale)", kind: "goods", sup: 0.0995, con: 0,
+    note: "Base: 6.5% transaction + 3% + $0.25 payments + $0.20 listing. An Offsite Ads sale costs ~22%." },
+  ebay: { name: "eBay — item", kind: "goods", sup: 0.1365, con: 0,
+    note: "13.25% final value fee + $0.40 per-order fee. Payment processing included." },
+  instacart: { name: "Instacart — grocery basket", kind: "grocery", sup: null, con: 0.0899,
+    note: "Consumer side only: ~5% service fee + ~$3.99 delivery. The retailer commission is not disclosed, so this is a lower bound." },
+};
+const COMMISSION = { basic: 0.15, plus: 0.25, premier: 0.30 };
+const $ = id => document.getElementById(id);
+const money = n => "$" + n.toFixed(2);
+
+const sel = $("platform");
+for (const [k, v] of Object.entries(PLATFORMS)) {
+  const o = document.createElement("option");
+  o.value = k; o.textContent = v.name; sel.appendChild(o);
+}
+sel.value = "doordash";
+
+function calc() {
+  const p = PLATFORMS[sel.value];
+  let amt = parseFloat($("amount").value);
+  const isFood = p.kind === "food";
+  $("planRow").style.display = isFood ? "flex" : "none";
+  if (p.kind === "food" && amt > 100) amt = 100;
+  $("amountLabel").textContent = "$" + amt;
+  let sup = 0, con = 0;
+  if (isFood) {
+    const comm = COMMISSION[$("plan").value];
+    const member = $("member").checked;
+    sup = amt * comm;
+    const svc = member ? 0.05 : 0.15;
+    const del = member ? 0 : 2.99;
+    con = amt * svc + del;
+  } else if (p.kind === "ride") {
+    sup = amt * p.take;
+  } else if (p.sup === null) {
+    con = amt * p.con;
+  } else {
+    sup = amt * p.sup + (p.kind === "goods" && sel.value === "etsy" ? 0.45 : 0);
+    con = amt * p.con;
+    if (sel.value === "etsy") sup = amt * 0.065 + amt * 0.03 + 0.45;
+    if (sel.value === "ebay") sup = amt * 0.1325 + 0.40;
+  }
+  const toll = sup + con;
+  const keep = amt - sup;
+  const pct = 100 * toll / amt;
+  $("tollPct").textContent = pct.toFixed(0) + "%";
+  $("barSup").style.width = (100 * sup / amt) + "%";
+  $("barCon").style.width = (100 * con / amt) + "%";
+  $("barKeep").style.width = (100 * keep / amt) + "%";
+  $("supUsd").textContent = money(sup);
+  $("conUsd").textContent = money(con);
+  $("keepUsd").textContent = money(keep);
+  $("checkout").textContent = money(amt + con);
+  $("note").textContent = p.note;
+}
+["platform", "plan", "member", "amount"].forEach(id =>
+  $(id).addEventListener("input", calc));
+calc();
+</script>
+</body>
+</html>
