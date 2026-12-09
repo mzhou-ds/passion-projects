@@ -1,0 +1,40 @@
+2024 distinctive >=10x: CA 9.7% of babies, US 3.3%; >=30x: CA 6.0%, US 0.75%
+1991 distinctive >=10x: CA 12.4%, US 3.7%
+cosine 1991 0.902 -> 2024 0.892; top-100 overlap 1991 72 -> 2024 72
+effective names 2024: CA 491, US 559; top-10 share CA 8.2%, US 7.5%
+most Canadian names 2024: Arnaud (273 CA vs 0 US), Flavie (178 CA vs 0 US), Ophelie (153 CA vs 0 US), Raphaelle (149 CA vs 0 US), Clemence (140 CA vs 0 US), Laurence (103 CA vs 0 US)
+most American names 2024: Ailany (2606 US vs 0 CA), Ximena (1750 US vs 0 CA), Baker (1091 US vs 0 CA), Jesus (2221 US vs 6 CA), Ezequiel (1023 US vs 5 CA), Jaziel (1602 US vs 10 CA)
+CA top-200 boys not in US top-200: Muhammad, Louis, Raphael, Edouard, Emile, Ali, Zorawar, Jules, Ibrahim, Victor, Zayn, Milan, Laurent, Arjan, Henri, Arnaud, Mohamed, Marcus, Omar, Mohammad, Jake, Eloi, Tristan, Nash, Rory, Riley, Rayan, Blake, Kian, Olivier, Simon, Yusuf, Matheo, Malik, Oscar, Romeo, Ayden, Casey, Leonard, Antoine, Malcolm, Gavin, Robin, Bowen, Paul, Mohammed, Hamza, Hugo, Rafael, Cohen, Mark, Musa, Gurbaaz, Kabir, Alexis, Lewis, Edward
+US top-200 boys not in CA top-200: Santiago, Thiago, Angel, Christian, Gael, Robert, Jose, Jeremiah, Adriel, Damian, Emiliano, Jameson, Giovanni, Greyson, Graham, Luis, Ryder, Carlos, Juan, Calvin, Dean, Diego, Bryson, Malachi, Emilio, Ivan, Stetson, Legend, Matias, Jett, Jesus, Ace, Alan, Beckham, Jayce, Braxton, Amari, Chase, Rhett, Kingston, Judah, Antonio, Emmanuel, Ryker, Jesse, Alejandro, Barrett, Ashton, Miguel, Brayden, Peter, Camden, Tatum, Kevin, Andres, Justin, Tucker
+CA top-200 girls not in US top-200: Florence, Beatrice, Lea, Livia, Romy, Rehmat, Lena, Asees, Maryam, Norah, Billie, Fatima, Elodie, Leonie, Lennon, Celine, Flora, Kiara, Mira, Anaya, Talia, Lara, Wren, Ophelia, Camille, Elora, Aya, Maeva, Adele, Blake, Estelle, Maisie, Jind, Jeanne, Elise, Raya, Scottie, Flavie, Kayla, Laura, Madeleine, Inaya, Lina, Zara, Liana, Rosie, Tessa, Zahra, Thea, Eleonore, Gia, Gabrielle, Annabelle, Ophelie, Aisha, Selena, Serena, Ayra, Mariam, Mya, Raphaelle, Aliyah, Vienna
+US top-200 girls not in CA top-200: Genesis, Leilani, Vivian, Liliana, Kennedy, Caroline, Lucia, Allison, Ailany, Cora, Parker, Natalia, Savannah, Alaia, Raelynn, Hadley, Serenity, Eliza, Margaret, Melanie, Ashley, Samantha, Catalina, Mary, Nevaeh, Skylar, Ember, Magnolia, Elliana, Alana, Sage, Valerie, Wrenley, Kehlani, Emerson, Emersyn, Oaklynn, Oakley, Blakely, Piper, Valeria, Adalynn, Everleigh, Genevieve, Isabel, Ruth, Evangeline, Ximena, Katherine, Alani, Lilah, Brianna, Bailey, Vivienne, Andrea, Lia, Kylie, Reese, Ada, Annie, Ariella, Arianna, Sutton
+rising names (first top-100 in both, 1995-2015): n=115, median lag 0 yr, mean +0.08, CA first 37%, same year 20%, US first 43%
+lag vs taste (log peak-share ratio) correlation: -0.56
+  US-loved names: n=20, mean lag +4.2 yr (negative = Canada first)
+  even names: n=70, mean lag +0.0 yr (negative = Canada first)
+  CA-loved names: n=25, mean lag -3.0 yr (negative = Canada first)
+Canada-first examples: Colton (1996 vs 2008), Charlotte (1997 vs 2008), Liam (1995 vs 2006), Clara (2006 vs 2015), Nolan (2002 vs 2011), Alice (2006 vs 2014), Annabelle (2005 vs 2012), Sadie (2007 vs 2013)
+US-first examples: Ariana (2001 vs 2014), Chase (1995 vs 2007), Autumn (1997 vs 2008), Evelyn (2002 vs 2011), Lillian (2002 vs 2011), Elijah (1995 vs 2004), Isaiah (1996 vs 2005), Arianna (2003 vs 2010)
+gap -> 5y growth corr: US 0.139, CA 0.177 (n=45451 name-years)
+gap -> 10y growth corr: US 0.197, CA 0.207 (n=35590 name-years)
+Canada nearest places 2024: MA 0.093, WA 0.102, PA 0.103, VA 0.105, IL 0.112, MI 0.114, NY 0.119, CT 0.120
+Canada farthest: NM 0.252, WV 0.266, MS 0.285, VT 0.298, WY 0.312
+1995: Canada NN dist 0.102 (PA) vs median state 0.020; isolation rank 2/52
+2005: Canada NN dist 0.102 (PA) vs median state 0.026; isolation rank 4/52
+2015: Canada NN dist 0.095 (MA) vs median state 0.028; isolation rank 6/52
+2024: Canada NN dist 0.093 (MA) vs median state 0.036; isolation rank 8/52
+CA 1991 girls: -ie 9.5%, -y 13.3%, -e 28.8%, mean length 6.52
+CA 1991 boys: -son 1.3%, mean length 6.12
+CA 2024 girls: -ie 6.9%, -y 8.5%, -e 22.8%, mean length 5.67
+CA 2024 boys: -son 3.4%, mean length 5.56
+US 1991 girls: -ie 5.3%, -y 16.5%, -e 17.7%, mean length 6.39
+US 1991 boys: -son 1.0%, mean length 5.99
+US 2024 girls: -ie 5.4%, -y 11.1%, -e 18.1%, mean length 5.90
+US 2024 boys: -son 4.1%, mean length 5.67
+CA 1991: 3.7% of babies got a name used at least 10% for the other sex
+CA 2024: 7.1% of babies got a name used at least 10% for the other sex
+US 1991: 3.9% of babies got a name used at least 10% for the other sex
+US 2024: 6.8% of babies got a name used at least 10% for the other sex
+Michael CA: 1991 2.77% (rank 1), 2000 1.32% (rank 7), 2010 0.59% (rank 23), 2024 0.29% (rank 55)
+Michael US: 1991 3.01% (rank 1), 2000 1.63% (rank 2), 2010 0.91% (rank 3), 2024 0.48% (rank 18)
+explorer payload: 516 names
