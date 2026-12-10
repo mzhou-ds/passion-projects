@@ -1,0 +1,1182 @@
+{
+ "n_couples_all": 770115,
+ "n_both_employed": 369404,
+ "weighted_both_employed": 37396032.0,
+ "same_occ_share": 0.051571351122421165,
+ "same_ind_share": 0.11531174669485005,
+ "same_socmaj_share": 0.1337665379168283,
+ "opp_n": 360915,
+ "opp_same_occ": 0.05106387970020917,
+ "exp_random": 0.00588911771774292,
+ "exp_within_state": 0.006143915522023051,
+ "exp_state_age": 0.006470090739470064,
+ "exp_state_age_educ": 0.009227148400398207,
+ "ca_n": 37483,
+ "ca_same_occ": 0.06604631871349444,
+ "ca_exp_random": 0.006594283506274223,
+ "samesex_n": 8489,
+ "samesex_same_occ": 0.07198732515024923,
+ "top_share_women": [
+  {
+   "label": "Farmers, Ranchers, and Other Agricultural Managers",
+   "n": 756,
+   "share_same": 0.45513464171611134,
+   "expected_share": 0.006301563233137131,
+   "lift": 72.22567240502481
+  },
+  {
+   "label": "Software Developers",
+   "n": 2438,
+   "share_same": 0.33371752389185033,
+   "expected_share": 0.022924747318029404,
+   "lift": 14.557086246677832
+  },
+  {
+   "label": "Physicians",
+   "n": 2794,
+   "share_same": 0.3198066830908069,
+   "expected_share": 0.007671481464058161,
+   "lift": 41.68773457762243
+  },
+  {
+   "label": "Other Agricultural Workers",
+   "n": 778,
+   "share_same": 0.30393825355353676,
+   "expected_share": 0.003927891608327627,
+   "lift": 77.37949105040201
+  },
+  {
+   "label": "Clergy",
+   "n": 635,
+   "share_same": 0.26134419695606936,
+   "expected_share": 0.00524653447791934,
+   "lift": 49.8127283935648
+  },
+  {
+   "label": "Police Officers",
+   "n": 449,
+   "share_same": 0.26108624898291294,
+   "expected_share": 0.011603538878262043,
+   "lift": 22.500570879460696
+  },
+  {
+   "label": "Dentists",
+   "n": 561,
+   "share_same": 0.22668126424610083,
+   "expected_share": 0.001905202167108655,
+   "lift": 118.98016292418643
+  },
+  {
+   "label": "Driver/Sales Workers and Truck Drivers",
+   "n": 1050,
+   "share_same": 0.21091637047023737,
+   "expected_share": 0.039525676518678665,
+   "lift": 5.336186222405694
+  },
+  {
+   "label": "Lawyers, and Judges, Magistrates, and Other Judicial Workers",
+   "n": 3251,
+   "share_same": 0.18397706442964404,
+   "expected_share": 0.01070855837315321,
+   "lift": 17.180376481943824
+  },
+  {
+   "label": "Manicurists and Pedicurists",
+   "n": 1098,
+   "share_same": 0.16530620649890862,
+   "expected_share": 0.000785934622399509,
+   "lift": 210.33073462805103
+  },
+  {
+   "label": "Security Guards and Gambling Surveillance Officers",
+   "n": 529,
+   "share_same": 0.1584842489727591,
+   "expected_share": 0.006395235192030668,
+   "lift": 24.781613844359
+  },
+  {
+   "label": "Laborers and Freight, Stock, and Material Movers, Hand",
+   "n": 1659,
+   "share_same": 0.1498413652785905,
+   "expected_share": 0.014305336400866508,
+   "lift": 10.474508328899853
+  },
+  {
+   "label": "Construction Managers",
+   "n": 598,
+   "share_same": 0.14979237328430595,
+   "expected_share": 0.015413258224725723,
+   "lift": 9.71841067607699
+  },
+  {
+   "label": "Postsecondary Teachers",
+   "n": 3865,
+   "share_same": 0.14819521535463134,
+   "expected_share": 0.008968089707195759,
+   "lift": 16.524724907214456
+  },
+  {
+   "label": "Chief Executives and Legislators",
+   "n": 3393,
+   "share_same": 0.13895747034270303,
+   "expected_share": 0.01680060662329197,
+   "lift": 8.270979343689628
+  }
+ ],
+ "top_share_men": [
+  {
+   "label": "Maids and Housekeeping Cleaners",
+   "n": 403,
+   "share_same": 0.35316644343413384,
+   "expected_share": 0.012176505289971828,
+   "lift": 29.00392477347258
+  },
+  {
+   "label": "Physicians",
+   "n": 2981,
+   "share_same": 0.30282039832097885,
+   "expected_share": 0.0072640166617929935,
+   "lift": 41.68773454413209
+  },
+  {
+   "label": "Registered Nurses",
+   "n": 2256,
+   "share_same": 0.28965642799552654,
+   "expected_share": 0.04905248433351517,
+   "lift": 5.905030742706307
+  },
+  {
+   "label": "Pharmacists",
+   "n": 829,
+   "share_same": 0.22331414419517592,
+   "expected_share": 0.004073963034898043,
+   "lift": 54.81496574275243
+  },
+  {
+   "label": "Elementary and Middle School Teachers",
+   "n": 3680,
+   "share_same": 0.21261359050362516,
+   "expected_share": 0.04422289505600929,
+   "lift": 4.807771861935888
+  },
+  {
+   "label": "Personal Care Aides",
+   "n": 754,
+   "share_same": 0.19340684454093585,
+   "expected_share": 0.011380705051124096,
+   "lift": 16.994276160582217
+  },
+  {
+   "label": "Physical Therapists",
+   "n": 683,
+   "share_same": 0.18222912621359225,
+   "expected_share": 0.004041953478008509,
+   "lift": 45.08441950286313
+  },
+  {
+   "label": "Dentists",
+   "n": 744,
+   "share_same": 0.18167695162473568,
+   "expected_share": 0.0015269516734406352,
+   "lift": 118.9801581705388
+  },
+  {
+   "label": "Other Agricultural Workers",
+   "n": 1560,
+   "share_same": 0.17694051979766265,
+   "expected_share": 0.0022866593208163977,
+   "lift": 77.37948464246533
+  },
+  {
+   "label": "Nursing Assistants",
+   "n": 426,
+   "share_same": 0.16798975672215108,
+   "expected_share": 0.010921608656644821,
+   "lift": 15.381411475492152
+  },
+  {
+   "label": "Postsecondary Teachers",
+   "n": 3506,
+   "share_same": 0.15893679504457014,
+   "expected_share": 0.009618121199309826,
+   "lift": 16.524723670146212
+  },
+  {
+   "label": "Lawyers, and Judges, Magistrates, and Other Judicial Workers",
+   "n": 4236,
+   "share_same": 0.14435757335346583,
+   "expected_share": 0.008402468636631966,
+   "lift": 17.18037633893864
+  },
+  {
+   "label": "Waiters and Waitresses",
+   "n": 766,
+   "share_same": 0.1425880834946203,
+   "expected_share": 0.008453222922980785,
+   "lift": 16.867895806578435
+  },
+  {
+   "label": "Food Service Managers",
+   "n": 1752,
+   "share_same": 0.13590064765455834,
+   "expected_share": 0.005743889138102531,
+   "lift": 23.66004015520615
+  },
+  {
+   "label": "Real Estate Brokers and Sales Agents",
+   "n": 2017,
+   "share_same": 0.12276239614369111,
+   "expected_share": 0.007944275625050068,
+   "lift": 15.452937679628583
+  }
+ ],
+ "top_lift": [
+  {
+   "label": "Manicurists and Pedicurists",
+   "sex_label": "women",
+   "n": 1098,
+   "n_same": 168.0,
+   "share_same": 0.16530620649890862,
+   "expected_share": 0.000785934622399509,
+   "lift": 210.33073462805103
+  },
+  {
+   "label": "Veterinarians",
+   "sex_label": "women",
+   "n": 522,
+   "n_same": 53.0,
+   "share_same": 0.10993571136769227,
+   "expected_share": 0.0005477261147461832,
+   "lift": 200.71292642060092
+  },
+  {
+   "label": "Dentists",
+   "sex_label": "women",
+   "n": 561,
+   "n_same": 139.0,
+   "share_same": 0.22668126424610083,
+   "expected_share": 0.001905202167108655,
+   "lift": 118.98016292418643
+  },
+  {
+   "label": "Dentists",
+   "sex_label": "men",
+   "n": 744,
+   "n_same": 139.0,
+   "share_same": 0.18167695162473568,
+   "expected_share": 0.0015269516734406352,
+   "lift": 118.9801581705388
+  },
+  {
+   "label": "Lodging Managers",
+   "sex_label": "women",
+   "n": 320,
+   "n_same": 31.0,
+   "share_same": 0.08257422664386756,
+   "expected_share": 0.0007499786443077028,
+   "lift": 110.10210393402727
+  },
+  {
+   "label": "Musicians and Singers",
+   "sex_label": "men",
+   "n": 451,
+   "n_same": 30.0,
+   "share_same": 0.06385203429607082,
+   "expected_share": 0.0005930822226218879,
+   "lift": 107.6613526094153
+  },
+  {
+   "label": "Military, Rank Not Specified",
+   "sex_label": "men",
+   "n": 833,
+   "n_same": 35.0,
+   "share_same": 0.04081676796954425,
+   "expected_share": 0.0005031921900808811,
+   "lift": 81.1156627112665
+  },
+  {
+   "label": "Other Agricultural Workers",
+   "sex_label": "women",
+   "n": 778,
+   "n_same": 213.0,
+   "share_same": 0.30393825355353676,
+   "expected_share": 0.003927891608327627,
+   "lift": 77.37949105040201
+  },
+  {
+   "label": "Other Agricultural Workers",
+   "sex_label": "men",
+   "n": 1560,
+   "n_same": 213.0,
+   "share_same": 0.17694051979766265,
+   "expected_share": 0.0022866593208163977,
+   "lift": 77.37948464246533
+  },
+  {
+   "label": "Farmers, Ranchers, and Other Agricultural Managers",
+   "sex_label": "women",
+   "n": 756,
+   "n_same": 378.0,
+   "share_same": 0.45513464171611134,
+   "expected_share": 0.006301563233137131,
+   "lift": 72.22567240502481
+  },
+  {
+   "label": "Farmers, Ranchers, and Other Agricultural Managers",
+   "sex_label": "men",
+   "n": 3434,
+   "n_same": 378.0,
+   "share_same": 0.10842053075176787,
+   "expected_share": 0.0015011356445029378,
+   "lift": 72.22567204289425
+  },
+  {
+   "label": "Other Psychologists",
+   "sex_label": "women",
+   "n": 741,
+   "n_same": 34.0,
+   "share_same": 0.040705638961111575,
+   "expected_share": 0.000595630903262645,
+   "lift": 68.34037444689521
+  },
+  {
+   "label": "Other Life Scientists",
+   "sex_label": "men",
+   "n": 322,
+   "n_same": 30.0,
+   "share_same": 0.09945227398609145,
+   "expected_share": 0.0014835413312539458,
+   "lift": 67.03707668328363
+  },
+  {
+   "label": "Other Life Scientists",
+   "sex_label": "women",
+   "n": 556,
+   "n_same": 30.0,
+   "share_same": 0.059704801137938045,
+   "expected_share": 0.0008906236034817994,
+   "lift": 67.03707481424073
+  },
+  {
+   "label": "Animal Caretakers",
+   "sex_label": "women",
+   "n": 940,
+   "n_same": 37.0,
+   "share_same": 0.04525600952972439,
+   "expected_share": 0.0006983740604482591,
+   "lift": 64.8019622903467
+  }
+ ],
+ "bottom_share": [
+  {
+   "label": "Surveying and Mapping Technicians",
+   "sex_label": "men",
+   "n": 325,
+   "share_same": 0.0,
+   "lift": 0.0
+  },
+  {
+   "label": "Medical Secretaries and Administrative Assistants",
+   "sex_label": "women",
+   "n": 421,
+   "share_same": 0.0,
+   "lift": 0.0
+  },
+  {
+   "label": "Highway Maintenance Workers",
+   "sex_label": "men",
+   "n": 429,
+   "share_same": 0.0,
+   "lift": 0.0
+  },
+  {
+   "label": "Heavy Vehicle and Mobile Equipment Service Technicians and Mechanics",
+   "sex_label": "men",
+   "n": 712,
+   "share_same": 0.0,
+   "lift": 0.0
+  },
+  {
+   "label": "Miscellaneous Vehicle and Mobile Equipment Mechanics, Installers, and Repairers",
+   "sex_label": "men",
+   "n": 338,
+   "share_same": 0.0,
+   "lift": 0.0
+  },
+  {
+   "label": "Electrical Power-Line Installers and Repairers",
+   "sex_label": "men",
+   "n": 742,
+   "share_same": 0.0,
+   "lift": 0.0
+  },
+  {
+   "label": "Stationary Engineers and Boiler Operators",
+   "sex_label": "men",
+   "n": 443,
+   "share_same": 0.0,
+   "lift": 0.0
+  },
+  {
+   "label": "Telecommunications Line Installers and Repairers",
+   "sex_label": "men",
+   "n": 460,
+   "share_same": 0.00030075834067326904,
+   "lift": 9.245478787727023
+  },
+  {
+   "label": "First-Line Supervisors of Mechanics, Installers, and Repairers",
+   "sex_label": "men",
+   "n": 1373,
+   "share_same": 0.0003231872135386062,
+   "lift": 1.3559608013550362
+  },
+  {
+   "label": "Sheet Metal Workers",
+   "sex_label": "men",
+   "n": 576,
+   "share_same": 0.0004602089689614618,
+   "lift": 6.171475025438557
+  }
+ ],
+ "anchors": {
+  "1021": {
+   "label": "Software Developers",
+   "men_share": 0.0996865518552257,
+   "women_share": 0.33371752389185033,
+   "lift": 14.557086975265543
+  },
+  "3090": {
+   "label": "Physicians",
+   "men_share": 0.30282039832097885,
+   "women_share": 0.3198066830908069,
+   "lift": 41.68773454413209
+  },
+  "3255": {
+   "label": "Registered Nurses",
+   "men_share": 0.28965642799552654,
+   "women_share": 0.037333270759236106,
+   "lift": 5.905030742706307
+  },
+  "2310": {
+   "label": "Elementary and Middle School Teachers",
+   "men_share": 0.21261359050362516,
+   "women_share": 0.047340472010366556,
+   "lift": 4.807771861935888
+  },
+  "2100": {
+   "label": "Lawyers, and Judges, Magistrates, and Other Judicial Workers",
+   "men_share": 0.14435757335346583,
+   "women_share": 0.18397706442964404,
+   "lift": 17.18037633893864
+  },
+  "2205": {
+   "label": "Postsecondary Teachers",
+   "men_share": 0.15893679504457014,
+   "women_share": 0.14819521535463134,
+   "lift": 16.524723670146212
+  },
+  "440": {
+   "label": "Other Managers",
+   "men_share": 0.0739273395073331,
+   "women_share": 0.10637428866951504,
+   "lift": 2.464792262581257
+  },
+  "6050": {
+   "label": "Other Agricultural Workers",
+   "men_share": 0.17694051979766265,
+   "women_share": 0.30393825355353676,
+   "lift": 77.37948464246533
+  },
+  "800": {
+   "label": "Accountants and Auditors",
+   "men_share": 0.09044148126631991,
+   "women_share": 0.05273018185923682,
+   "lift": 5.82168786911137
+  },
+  "3870": {
+   "label": "Police Officers",
+   "men_share": 0.030313980566931662,
+   "women_share": 0.26108624898291294,
+   "lift": 22.500569678902206
+  }
+ },
+ "ca_top_share": [
+  {
+   "label": "Other Agricultural Workers",
+   "sex_label": "women",
+   "n": 253,
+   "share_same": 0.4449954026008144
+  },
+  {
+   "label": "Software Developers",
+   "sex_label": "women",
+   "n": 619,
+   "share_same": 0.4417402466737211
+  },
+  {
+   "label": "Registered Nurses",
+   "sex_label": "men",
+   "n": 309,
+   "share_same": 0.39310001658649857
+  },
+  {
+   "label": "Other Agricultural Workers",
+   "sex_label": "men",
+   "n": 349,
+   "share_same": 0.32265053929855475
+  },
+  {
+   "label": "Physicians",
+   "sex_label": "women",
+   "n": 366,
+   "share_same": 0.2845096713977664
+  },
+  {
+   "label": "Physicians",
+   "sex_label": "men",
+   "n": 375,
+   "share_same": 0.2653459402671469
+  },
+  {
+   "label": "Personal Care Aides",
+   "sex_label": "men",
+   "n": 185,
+   "share_same": 0.2283572236891739
+  },
+  {
+   "label": "Elementary and Middle School Teachers",
+   "sex_label": "men",
+   "n": 402,
+   "share_same": 0.20372687341940637
+  },
+  {
+   "label": "Lawyers, and Judges, Magistrates, and Other Judicial Workers",
+   "sex_label": "women",
+   "n": 436,
+   "share_same": 0.20040368361296834
+  },
+  {
+   "label": "Software Developers",
+   "sex_label": "men",
+   "n": 1654,
+   "share_same": 0.17276236609474963
+  },
+  {
+   "label": "Postsecondary Teachers",
+   "sex_label": "men",
+   "n": 383,
+   "share_same": 0.16227390180878554
+  },
+  {
+   "label": "Lawyers, and Judges, Magistrates, and Other Judicial Workers",
+   "sex_label": "men",
+   "n": 518,
+   "share_same": 0.16119081924630152
+  }
+ ],
+ "top_pairs_by_count": [
+  {
+   "m_label": "Other Managers",
+   "f_label": "Other Managers",
+   "n": 1152,
+   "w": 116419.0,
+   "lift": 2.464792251586914
+  },
+  {
+   "m_label": "Physicians",
+   "f_label": "Physicians",
+   "n": 880,
+   "w": 84767.0,
+   "lift": 41.6877326965332
+  },
+  {
+   "m_label": "Software Developers",
+   "f_label": "Software Developers",
+   "n": 783,
+   "w": 83388.0,
+   "lift": 14.557085990905762
+  },
+  {
+   "m_label": "Elementary and Middle School Teachers",
+   "f_label": "Elementary and Middle School Teachers",
+   "n": 799,
+   "w": 76391.0,
+   "lift": 4.807771682739258
+  },
+  {
+   "m_label": "Other Managers",
+   "f_label": "Elementary and Middle School Teachers",
+   "n": 776,
+   "w": 72864.0,
+   "lift": 1.0462779998779297
+  },
+  {
+   "m_label": "Other Managers",
+   "f_label": "Registered Nurses",
+   "n": 691,
+   "w": 66985.0,
+   "lift": 0.8671571016311646
+  },
+  {
+   "m_label": "Registered Nurses",
+   "f_label": "Registered Nurses",
+   "n": 684,
+   "w": 66822.0,
+   "lift": 5.905031204223633
+  },
+  {
+   "m_label": "Driver/Sales Workers and Truck Drivers",
+   "f_label": "Registered Nurses",
+   "n": 618,
+   "w": 63627.0,
+   "lift": 0.8993707299232483
+  },
+  {
+   "m_label": "First-Line Supervisors of Retail Sales Workers",
+   "f_label": "First-Line Supervisors of Retail Sales Workers",
+   "n": 548,
+   "w": 58944.0,
+   "lift": 5.132978439331055
+  },
+  {
+   "m_label": "Lawyers, and Judges, Magistrates, and Other Judicial Workers",
+   "f_label": "Lawyers, and Judges, Magistrates, and Other Judicial Workers",
+   "n": 633,
+   "w": 56407.0,
+   "lift": 17.180377960205078
+  },
+  {
+   "m_label": "Postsecondary Teachers",
+   "f_label": "Postsecondary Teachers",
+   "n": 609,
+   "w": 52010.0,
+   "lift": 16.52472496032715
+  },
+  {
+   "m_label": "Secondary School Teachers",
+   "f_label": "Elementary and Middle School Teachers",
+   "n": 555,
+   "w": 47390.0,
+   "lift": 3.237757682800293
+  },
+  {
+   "m_label": "Driver/Sales Workers and Truck Drivers",
+   "f_label": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+   "n": 530,
+   "w": 47073.0,
+   "lift": 1.2035971879959106
+  },
+  {
+   "m_label": "Chief Executives and Legislators",
+   "f_label": "Chief Executives and Legislators",
+   "n": 493,
+   "w": 43844.0,
+   "lift": 8.270979881286621
+  },
+  {
+   "m_label": "Other Managers",
+   "f_label": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+   "n": 497,
+   "w": 43677.0,
+   "lift": 1.0227866172790527
+  }
+ ],
+ "top_unlike_pairs_lift": [
+  {
+   "m_label": "Landscaping and Groundskeeping Workers",
+   "f_label": "Maids and Housekeeping Cleaners",
+   "n": 170,
+   "w": 27051.0,
+   "lift": 6.979670524597168
+  },
+  {
+   "m_label": "Construction Laborers",
+   "f_label": "Maids and Housekeeping Cleaners",
+   "n": 234,
+   "w": 38485.0,
+   "lift": 5.286478042602539
+  },
+  {
+   "m_label": "Elementary and Middle School Teachers",
+   "f_label": "Secondary School Teachers",
+   "n": 164,
+   "w": 15408.0,
+   "lift": 3.5004806518554688
+  },
+  {
+   "m_label": "Secondary School Teachers",
+   "f_label": "Elementary and Middle School Teachers",
+   "n": 555,
+   "w": 47390.0,
+   "lift": 3.237757682800293
+  },
+  {
+   "m_label": "Janitors and Building Cleaners",
+   "f_label": "Maids and Housekeeping Cleaners",
+   "n": 151,
+   "w": 19329.0,
+   "lift": 2.9781997203826904
+  },
+  {
+   "m_label": "Education and Childcare Administrators",
+   "f_label": "Elementary and Middle School Teachers",
+   "n": 286,
+   "w": 26844.0,
+   "lift": 2.9340171813964844
+  },
+  {
+   "m_label": "Firefighters",
+   "f_label": "Registered Nurses",
+   "n": 212,
+   "w": 23014.0,
+   "lift": 2.2751872539520264
+  },
+  {
+   "m_label": "Driver/Sales Workers and Truck Drivers",
+   "f_label": "Personal Care Aides",
+   "n": 299,
+   "w": 36941.0,
+   "lift": 2.2505970001220703
+  },
+  {
+   "m_label": "Farmers, Ranchers, and Other Agricultural Managers",
+   "f_label": "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",
+   "n": 177,
+   "w": 12361.0,
+   "lift": 1.9824118614196777
+  },
+  {
+   "m_label": "Clergy",
+   "f_label": "Elementary and Middle School Teachers",
+   "n": 187,
+   "w": 14891.0,
+   "lift": 1.7589021921157837
+  },
+  {
+   "m_label": "Police Officers",
+   "f_label": "Registered Nurses",
+   "n": 364,
+   "w": 36278.0,
+   "lift": 1.7467446327209473
+  },
+  {
+   "m_label": "Driver/Sales Workers and Truck Drivers",
+   "f_label": "Cashiers",
+   "n": 248,
+   "w": 27276.0,
+   "lift": 1.722804307937622
+  },
+  {
+   "m_label": "Other Managers",
+   "f_label": "Chief Executives and Legislators",
+   "n": 226,
+   "w": 23170.0,
+   "lift": 1.701537013053894
+  },
+  {
+   "m_label": "Driver/Sales Workers and Truck Drivers",
+   "f_label": "Maids and Housekeeping Cleaners",
+   "n": 227,
+   "w": 29806.0,
+   "lift": 1.697224497795105
+  },
+  {
+   "m_label": "Software Developers",
+   "f_label": "Postsecondary Teachers",
+   "n": 161,
+   "w": 13626.0,
+   "lift": 1.6936012506484985
+  }
+ ],
+ "ca_top_pairs": [
+  {
+   "m_label": "Software Developers",
+   "f_label": "Software Developers",
+   "n": 269,
+   "w": 25465.0
+  },
+  {
+   "m_label": "Other Managers",
+   "f_label": "Other Managers",
+   "n": 147,
+   "w": 14286.0
+  },
+  {
+   "m_label": "Other Agricultural Workers",
+   "f_label": "Other Agricultural Workers",
+   "n": 108,
+   "w": 13551.0
+  },
+  {
+   "m_label": "Registered Nurses",
+   "f_label": "Registered Nurses",
+   "n": 110,
+   "w": 11850.0
+  },
+  {
+   "m_label": "Physicians",
+   "f_label": "Physicians",
+   "n": 105,
+   "w": 8840.0
+  },
+  {
+   "m_label": "Lawyers, and Judges, Magistrates, and Other Judicial Workers",
+   "f_label": "Lawyers, and Judges, Magistrates, and Other Judicial Workers",
+   "n": 93,
+   "w": 7943.0
+  },
+  {
+   "m_label": "Elementary and Middle School Teachers",
+   "f_label": "Elementary and Middle School Teachers",
+   "n": 97,
+   "w": 7653.0
+  },
+  {
+   "m_label": "Landscaping and Groundskeeping Workers",
+   "f_label": "Maids and Housekeeping Cleaners",
+   "n": 49,
+   "w": 7378.0
+  },
+  {
+   "m_label": "Driver/Sales Workers and Truck Drivers",
+   "f_label": "Personal Care Aides",
+   "n": 59,
+   "w": 7279.0
+  },
+  {
+   "m_label": "First-Line Supervisors of Retail Sales Workers",
+   "f_label": "First-Line Supervisors of Retail Sales Workers",
+   "n": 52,
+   "w": 6315.0
+  },
+  {
+   "m_label": "Construction Laborers",
+   "f_label": "Maids and Housekeeping Cleaners",
+   "n": 43,
+   "w": 6284.0
+  },
+  {
+   "m_label": "Chief Executives and Legislators",
+   "f_label": "Chief Executives and Legislators",
+   "n": 72,
+   "w": 6153.0
+  }
+ ],
+ "wfh_both_share": 0.0581137053668499,
+ "wfh_either_share": 0.2507822513580322,
+ "cuts": {
+  "rel_21": {
+   "n": 310418,
+   "same": 0.05135097500753532
+  },
+  "rel_22": {
+   "n": 50497,
+   "same": 0.049601891898389934
+  },
+  "rel_23": {
+   "n": 5046,
+   "same": 0.0698554827665668
+  },
+  "rel_24": {
+   "n": 3443,
+   "same": 0.07480593163058395
+  },
+  "age_18-29": {
+   "n": 35373,
+   "same": 0.05089923112612243
+  },
+  "age_30-39": {
+   "n": 92014,
+   "same": 0.05220768006631726
+  },
+  "age_40-49": {
+   "n": 98361,
+   "same": 0.0490339666184462
+  },
+  "age_50-59": {
+   "n": 91617,
+   "same": 0.04957137689094829
+  },
+  "age_60-69": {
+   "n": 46166,
+   "same": 0.05438348933590463
+  },
+  "age_70+": {
+   "n": 5872,
+   "same": 0.11799496251572787
+  },
+  "married_<=1989": {
+   "n": 31847,
+   "same": 0.059073128661948186,
+   "mean_age": 63.124847412109375
+  },
+  "married_1990s": {
+   "n": 55490,
+   "same": 0.051799648940720436,
+   "mean_age": 55.21186828613281
+  },
+  "married_2000s": {
+   "n": 75830,
+   "same": 0.051216359344711464,
+   "mean_age": 47.859344482421875
+  },
+  "married_2010-14": {
+   "n": 46647,
+   "same": 0.050737399646513734,
+   "mean_age": 42.757503509521484
+  },
+  "married_2015-19": {
+   "n": 54222,
+   "same": 0.05120390559347538,
+   "mean_age": 39.178401947021484
+  },
+  "married_2020-24": {
+   "n": 51428,
+   "same": 0.04997814136021958,
+   "mean_age": 35.08573913574219
+  },
+  "married_u45_1990s": {
+   "n": 369,
+   "same": 0.03959259790560895
+  },
+  "married_u45_2000s": {
+   "n": 25672,
+   "same": 0.04395086175117649
+  },
+  "married_u45_2010-14": {
+   "n": 31398,
+   "same": 0.04983441545358076
+  },
+  "married_u45_2015-19": {
+   "n": 41691,
+   "same": 0.0527288551508881
+  },
+  "married_u45_2020-24": {
+   "n": 43015,
+   "same": 0.05079557192624862
+  },
+  "wfh_0": {
+   "n": 275050,
+   "same": 0.05323892088068527,
+   "share_of_couples": 0.7492177486419678
+  },
+  "wfh_1": {
+   "n": 72194,
+   "same": 0.031492542927248554,
+   "share_of_couples": 0.19266854226589203
+  },
+  "wfh_2": {
+   "n": 22160,
+   "same": 0.09664130033655098,
+   "share_of_couples": 0.0581137053668499
+  }
+ },
+ "states_high": [
+  {
+   "label": "California",
+   "n": 38633.0,
+   "same": 0.06659597522024589
+  },
+  {
+   "label": "Nevada",
+   "n": 3109.0,
+   "same": 0.06483607652558673
+  },
+  {
+   "label": "Washington",
+   "n": 9391.0,
+   "same": 0.05970871483466958
+  },
+  {
+   "label": "Florida",
+   "n": 21198.0,
+   "same": 0.058273490215057774
+  },
+  {
+   "label": "New York",
+   "n": 21364.0,
+   "same": 0.05616911207331061
+  },
+  {
+   "label": "Connecticut",
+   "n": 4512.0,
+   "same": 0.054754790553869934
+  },
+  {
+   "label": "Virginia",
+   "n": 10462.0,
+   "same": 0.05463235057303556
+  },
+  {
+   "label": "Oregon",
+   "n": 5047.0,
+   "same": 0.05358928175080974
+  }
+ ],
+ "states_low": [
+  {
+   "label": "Louisiana",
+   "n": 4236.0,
+   "same": 0.03693356802258922
+  },
+  {
+   "label": "Utah",
+   "n": 4145.0,
+   "same": 0.04119354133237664
+  },
+  {
+   "label": "Indiana",
+   "n": 8146.0,
+   "same": 0.04134486190594675
+  },
+  {
+   "label": "Minnesota",
+   "n": 7884.0,
+   "same": 0.04135048182367011
+  },
+  {
+   "label": "Wisconsin",
+   "n": 8053.0,
+   "same": 0.041870561081804605
+  },
+  {
+   "label": "Iowa",
+   "n": 4342.0,
+   "same": 0.04194778527427398
+  },
+  {
+   "label": "Tennessee",
+   "n": 8089.0,
+   "same": 0.042478116898759216
+  },
+  {
+   "label": "Alabama",
+   "n": 5009.0,
+   "same": 0.043073687829704214
+  }
+ ],
+ "both_degree_n": 224695,
+ "same_fod_share": 0.08624095951945379,
+ "top_fod": [
+  {
+   "label": "Nursing",
+   "sex_label": "men",
+   "n": 2208,
+   "share_same": 0.3775141517879688
+  },
+  {
+   "label": "Electrical Engineering",
+   "sex_label": "women",
+   "n": 1550,
+   "share_same": 0.32240875062499574
+  },
+  {
+   "label": "Theology And Religious Vocations",
+   "sex_label": "women",
+   "n": 722,
+   "share_same": 0.3194621666454
+  },
+  {
+   "label": "Elementary Education",
+   "sex_label": "men",
+   "n": 1437,
+   "share_same": 0.3039327280267535
+  },
+  {
+   "label": "Mechanical Engineering",
+   "sex_label": "women",
+   "n": 966,
+   "share_same": 0.281777908702598
+  },
+  {
+   "label": "Computer Science",
+   "sex_label": "women",
+   "n": 2926,
+   "share_same": 0.2572341374529336
+  },
+  {
+   "label": "General Engineering",
+   "sex_label": "women",
+   "n": 766,
+   "share_same": 0.2503344818195811
+  },
+  {
+   "label": "General Education",
+   "sex_label": "men",
+   "n": 3651,
+   "share_same": 0.23988139226667807
+  },
+  {
+   "label": "Computer Engineering",
+   "sex_label": "women",
+   "n": 726,
+   "share_same": 0.23767615213014853
+  },
+  {
+   "label": "Civil Engineering",
+   "sex_label": "women",
+   "n": 914,
+   "share_same": 0.21049777305979278
+  },
+  {
+   "label": "Drama And Theater Arts",
+   "sex_label": "men",
+   "n": 791,
+   "share_same": 0.1882408071007222
+  },
+  {
+   "label": "Art And Music Education",
+   "sex_label": "men",
+   "n": 1022,
+   "share_same": 0.18131730528424744
+  }
+ ],
+ "income_by_same_occ": {
+  "0": {
+   "n": 350729,
+   "median_hh_wag": 122000.0,
+   "mean_age": 43.97513198852539
+  },
+  "1": {
+   "n": 18675,
+   "median_hh_wag": 130000.0,
+   "mean_age": 44.5104866027832
+  }
+ },
+ "ols_logwag_same_occ": {
+  "coef": 0.06449457007936885,
+  "se": 0.005783041386318393,
+  "n": 365378
+ },
+ "lpm_same_occ": {
+  "const": {
+   "coef": 0.02657597885849586,
+   "se": 0.001694727563901185
+  },
+  "married": {
+   "coef": -0.002670425966275009,
+   "se": 0.0010151481805116516
+  },
+  "same_educ": {
+   "coef": 0.03347854763622667,
+   "se": 0.0007129729784344456
+  },
+  "same_race": {
+   "coef": -0.0026057664497347714,
+   "se": 0.000983494366761273
+  },
+  "wfh_both": {
+   "coef": 0.04051205227908249,
+   "se": 0.002112946667087083
+  },
+  "wfh_one": {
+   "coef": -0.02478130695878008,
+   "se": 0.0007899558027662605
+  },
+  "age": {
+   "coef": 0.00028356107831591483,
+   "se": 3.3954088500455025e-05
+  }
+ }
+}

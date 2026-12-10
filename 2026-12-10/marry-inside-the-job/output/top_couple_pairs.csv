@@ -1,0 +1,501 @@
+m_occ,f_occ,n,w,expected_w,lift,m_label,f_label
+440,440,1152,116419.0,47232.785,2.4647923,Other Managers,Other Managers
+3090,3090,880,84767.0,2033.38,41.687733,Physicians,Physicians
+1021,1021,783,83388.0,5728.344,14.557086,Software Developers,Software Developers
+2310,2310,799,76391.0,15889.065,4.8077717,Elementary and Middle School Teachers,Elementary and Middle School Teachers
+440,2310,776,72864.0,69641.15,1.046278,Other Managers,Elementary and Middle School Teachers
+440,3255,691,66985.0,77246.67,0.8671571,Other Managers,Registered Nurses
+3255,3255,684,66822.0,11316.113,5.905031,Registered Nurses,Registered Nurses
+9130,3255,618,63627.0,70746.13,0.89937073,Driver/Sales Workers and Truck Drivers,Registered Nurses
+4700,4700,548,58944.0,11483.392,5.1329784,First-Line Supervisors of Retail Sales Workers,First-Line Supervisors of Retail Sales Workers
+2100,2100,633,56407.0,3283.2224,17.180378,"Lawyers, and Judges, Magistrates, and Other Judicial Workers","Lawyers, and Judges, Magistrates, and Other Judicial Workers"
+2205,2205,609,52010.0,3147.405,16.524725,Postsecondary Teachers,Postsecondary Teachers
+2320,2310,555,47390.0,14636.673,3.2377577,Secondary School Teachers,Elementary and Middle School Teachers
+9130,5740,530,47073.0,39110.26,1.2035972,Driver/Sales Workers and Truck Drivers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+10,10,493,43844.0,5300.944,8.27098,Chief Executives and Legislators,Chief Executives and Legislators
+440,5740,497,43677.0,42703.92,1.0227866,Other Managers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+9130,5240,385,42765.0,28550.66,1.4978638,Driver/Sales Workers and Truck Drivers,Customer Service Representatives
+9130,2310,392,42235.0,63780.645,0.6621915,Driver/Sales Workers and Truck Drivers,Elementary and Middle School Teachers
+4220,4220,339,40840.0,5201.9434,7.850912,Janitors and Building Cleaners,Janitors and Building Cleaners
+6260,4230,234,38485.0,7279.894,5.286478,Construction Laborers,Maids and Housekeeping Cleaners
+9130,3602,299,36941.0,16413.867,2.250597,Driver/Sales Workers and Truck Drivers,Personal Care Aides
+3870,3255,364,36278.0,20768.92,1.7467446,Police Officers,Registered Nurses
+1021,2310,365,34894.0,36992.543,0.94327116,Software Developers,Elementary and Middle School Teachers
+1021,440,363,33994.0,25089.484,1.3549103,Software Developers,Other Managers
+2320,2320,373,33565.0,4054.7363,8.277973,Secondary School Teachers,Secondary School Teachers
+440,5120,324,32745.0,23759.719,1.3781729,Other Managers,"Bookkeeping, Accounting, and Auditing Clerks"
+4700,3255,307,32515.0,34730.875,0.9361987,First-Line Supervisors of Retail Sales Workers,Registered Nurses
+4760,4760,272,31317.0,6568.2847,4.7679114,Retail Salespersons,Retail Salespersons
+10,440,337,31052.0,18387.055,1.6887969,Chief Executives and Legislators,Other Managers
+440,800,325,30508.0,24464.566,1.247028,Other Managers,Accountants and Auditors
+9130,440,296,30363.0,43258.008,0.7019047,Driver/Sales Workers and Truck Drivers,Other Managers
+9130,2545,321,30165.0,24919.912,1.2104778,Driver/Sales Workers and Truck Drivers,Teaching Assistants
+800,800,317,29891.0,5134.4214,5.821688,Accountants and Auditors,Accountants and Auditors
+9130,4230,227,29806.0,17561.613,1.6972245,Driver/Sales Workers and Truck Drivers,Maids and Housekeeping Cleaners
+1021,3255,293,29544.0,41032.5,0.72001463,Software Developers,Registered Nurses
+220,3255,298,29170.0,27587.854,1.0573494,Construction Managers,Registered Nurses
+9130,4700,277,28665.0,23391.453,1.2254477,Driver/Sales Workers and Truck Drivers,First-Line Supervisors of Retail Sales Workers
+9130,5120,313,28197.0,21760.268,1.2958021,Driver/Sales Workers and Truck Drivers,"Bookkeeping, Accounting, and Auditing Clerks"
+310,310,225,27992.0,1183.0919,23.660038,Food Service Managers,Food Service Managers
+9620,9620,215,27912.0,2664.7554,10.474507,"Laborers and Freight, Stock, and Material Movers, Hand","Laborers and Freight, Stock, and Material Movers, Hand"
+9130,4720,248,27276.0,15832.326,1.7228043,Driver/Sales Workers and Truck Drivers,Cashiers
+9130,5860,280,27227.0,17748.213,1.5340699,Driver/Sales Workers and Truck Drivers,"Office Clerks, General"
+4251,4230,170,27051.0,3875.6843,6.9796705,Landscaping and Groundskeeping Workers,Maids and Housekeeping Cleaners
+3870,2310,274,27047.0,18724.062,1.4445049,Police Officers,Elementary and Middle School Teachers
+230,2310,286,26844.0,9149.23,2.9340172,Education and Childcare Administrators,Elementary and Middle School Teachers
+4700,2310,265,26786.0,31311.355,0.8554724,First-Line Supervisors of Retail Sales Workers,Elementary and Middle School Teachers
+10,2310,301,26650.0,27110.314,0.98302066,Chief Executives and Legislators,Elementary and Middle School Teachers
+9130,3603,234,26501.0,15751.732,1.6824181,Driver/Sales Workers and Truck Drivers,Nursing Assistants
+440,120,283,26177.0,21068.848,1.2424505,Other Managers,Financial Managers
+440,5240,251,26012.0,31174.049,0.834412,Other Managers,Customer Service Representatives
+9130,9130,244,25813.0,4837.35,5.336186,Driver/Sales Workers and Truck Drivers,Driver/Sales Workers and Truck Drivers
+4760,3255,240,25588.0,26158.414,0.9781939,Retail Salespersons,Registered Nurses
+6050,6050,213,25360.0,327.73544,77.379486,Other Agricultural Workers,Other Agricultural Workers
+4920,4920,255,25340.0,1639.8177,15.452937,Real Estate Brokers and Sales Agents,Real Estate Brokers and Sales Agents
+4850,2310,275,25062.0,19257.922,1.3013865,"Sales Representatives, Wholesale and Manufacturing",Elementary and Middle School Teachers
+10,5740,301,24935.0,16624.033,1.4999368,Chief Executives and Legislators,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+205,205,378,24930.0,345.16812,72.22567,"Farmers, Ranchers, and Other Agricultural Managers","Farmers, Ranchers, and Other Agricultural Managers"
+20,2310,243,24903.0,22027.158,1.130559,General and Operations Managers,Elementary and Middle School Teachers
+440,4700,237,24806.0,25540.785,0.9712309,Other Managers,First-Line Supervisors of Retail Sales Workers
+220,2310,288,24379.0,24871.621,0.98019344,Construction Managers,Elementary and Middle School Teachers
+6260,3255,223,24234.0,29326.713,0.8263456,Construction Laborers,Registered Nurses
+440,2545,246,24222.0,27209.686,0.8901977,Other Managers,Teaching Assistants
+440,630,228,24013.0,18432.572,1.3027482,Other Managers,Human Resources Workers
+440,5000,248,24011.0,19587.768,1.225816,Other Managers,First-Line Supervisors of Office and Administrative Support Workers
+220,440,229,23914.0,16868.701,1.4176551,Construction Managers,Other Managers
+4850,3255,238,23513.0,21361.08,1.1007402,"Sales Representatives, Wholesale and Manufacturing",Registered Nurses
+440,10,226,23170.0,13617.101,1.701537,Other Managers,Chief Executives and Legislators
+3740,3255,212,23014.0,10115.211,2.2751873,Firefighters,Registered Nurses
+9130,5000,196,22874.0,17939.4,1.2750704,Driver/Sales Workers and Truck Drivers,First-Line Supervisors of Office and Administrative Support Workers
+9130,5400,217,22579.0,17301.852,1.3050048,Driver/Sales Workers and Truck Drivers,Receptionists and Information Clerks
+5240,5240,197,22481.0,6271.171,3.584817,Customer Service Representatives,Customer Service Representatives
+120,2310,226,22470.0,16516.809,1.3604323,Financial Managers,Elementary and Middle School Teachers
+6260,4220,146,22348.0,5834.923,3.8300421,Construction Laborers,Janitors and Building Cleaners
+6355,3255,242,22266.0,20727.715,1.074214,Electricians,Registered Nurses
+220,5740,250,21758.0,15251.265,1.4266357,Construction Managers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+800,3255,190,21687.0,16211.894,1.3377216,Accountants and Auditors,Registered Nurses
+4020,4020,152,21659.0,2399.4297,9.026729,Cooks,Cooks
+9130,4020,210,21113.0,12659.402,1.6677723,Driver/Sales Workers and Truck Drivers,Cooks
+20,3255,220,21098.0,24432.748,0.8635132,General and Operations Managers,Registered Nurses
+9130,4760,171,20981.0,17764.104,1.1810898,Driver/Sales Workers and Truck Drivers,Retail Salespersons
+6230,4230,140,20883.0,5379.3735,3.8820505,Carpenters,Maids and Housekeeping Cleaners
+440,2320,227,20854.0,19292.398,1.0809438,Other Managers,Secondary School Teachers
+20,440,199,20788.0,14939.5,1.391479,General and Operations Managers,Other Managers
+10,3255,210,20690.0,30071.035,0.6880375,Chief Executives and Legislators,Registered Nurses
+9130,4220,190,20597.0,14075.845,1.463287,Driver/Sales Workers and Truck Drivers,Janitors and Building Cleaners
+4700,5740,230,20322.0,19200.11,1.0584315,First-Line Supervisors of Retail Sales Workers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+2100,2310,222,20207.0,17279.875,1.1693951,"Lawyers, and Judges, Magistrates, and Other Judicial Workers",Elementary and Middle School Teachers
+4521,4521,168,20069.0,95.41639,210.33075,Manicurists and Pedicurists,Manicurists and Pedicurists
+1108,3255,191,19850.0,15758.699,1.2596217,"Computer Occupations, All Other",Registered Nurses
+9620,3255,211,19782.0,25604.807,0.7725893,"Laborers and Freight, Stock, and Material Movers, Hand",Registered Nurses
+4020,4110,124,19668.0,2310.7815,8.511406,Cooks,Waiters and Waitresses
+440,230,207,19645.0,17859.74,1.09996,Other Managers,Education and Childcare Administrators
+2205,2310,192,19366.0,14471.368,1.3382287,Postsecondary Teachers,Elementary and Middle School Teachers
+4220,4230,151,19329.0,6490.1626,2.9781997,Janitors and Building Cleaners,Maids and Housekeeping Cleaners
+4760,2310,218,19232.0,23582.922,0.8155054,Retail Salespersons,Elementary and Middle School Teachers
+7340,3255,186,19214.0,16705.854,1.1501358,"Maintenance and Repair Workers, General",Registered Nurses
+9130,120,195,18999.0,19295.842,0.9846163,Driver/Sales Workers and Truck Drivers,Financial Managers
+440,5860,207,18994.0,19379.016,0.98013234,Other Managers,"Office Clerks, General"
+4220,3255,191,18878.0,26145.316,0.72204137,Janitors and Building Cleaners,Registered Nurses
+4230,4230,122,18721.0,645.46436,29.003925,Maids and Housekeeping Cleaners,Maids and Housekeeping Cleaners
+705,2310,175,18704.0,13897.311,1.3458719,Project Management Specialists,Elementary and Middle School Teachers
+800,2310,200,18688.0,14615.711,1.278624,Accountants and Auditors,Elementary and Middle School Teachers
+120,3255,171,18658.0,18320.611,1.0184158,Financial Managers,Registered Nurses
+20,5740,172,18544.0,13507.043,1.3729134,General and Operations Managers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+3090,3255,217,18533.0,13731.017,1.349718,Physicians,Registered Nurses
+4710,2310,178,18507.0,15509.412,1.1932755,First-Line Supervisors of Non-Retail Sales Workers,Elementary and Middle School Teachers
+440,5940,153,18324.0,16645.895,1.100812,Other Managers,Other Office and Administrative Support Workers
+4700,440,195,18184.0,21236.332,0.8562684,First-Line Supervisors of Retail Sales Workers,Other Managers
+6230,3255,197,18102.0,21670.553,0.8353271,Carpenters,Registered Nurses
+9130,2300,156,17983.0,16862.762,1.0664327,Driver/Sales Workers and Truck Drivers,Preschool and Kindergarten Teachers
+9130,800,150,17818.0,22405.8,0.79524046,Driver/Sales Workers and Truck Drivers,Accountants and Auditors
+6260,5740,165,17724.0,16212.551,1.0932271,Construction Laborers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+9130,4510,149,17655.0,15212.879,1.1605299,Driver/Sales Workers and Truck Drivers,"Hairdressers, Hairstylists, and Cosmetologists"
+710,710,167,17480.0,2355.084,7.4222407,Management Analysts,Management Analysts
+1530,2310,163,17307.0,13084.228,1.3227376,Other Engineers,Elementary and Middle School Teachers
+6355,2310,166,17252.0,18686.916,0.9232128,Electricians,Elementary and Middle School Teachers
+8990,8990,152,17223.0,1703.9082,10.107939,"Miscellaneous Production Workers, Including Equipment Operators and Tenders","Miscellaneous Production Workers, Including Equipment Operators and Tenders"
+4220,5740,200,17172.0,14453.795,1.1880617,Janitors and Building Cleaners,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+440,710,178,17092.0,12113.579,1.4109786,Other Managers,Management Analysts
+6355,5740,189,16970.0,11458.807,1.480957,Electricians,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+440,51,174,16959.0,11243.782,1.5083003,Other Managers,Marketing Managers
+3050,3050,178,16952.0,309.2586,54.814964,Pharmacists,Pharmacists
+3602,3602,160,16926.0,995.98236,16.994276,Personal Care Aides,Personal Care Aides
+4700,5240,154,16833.0,14016.163,1.2009706,First-Line Supervisors of Retail Sales Workers,Customer Service Representatives
+230,230,170,16735.0,2346.3555,7.132338,Education and Childcare Administrators,Education and Childcare Administrators
+1021,800,189,16512.0,12995.282,1.270615,Software Developers,Accountants and Auditors
+120,440,157,16503.0,11202.211,1.4731914,Financial Managers,Other Managers
+440,2100,173,16273.0,13232.006,1.2298211,Other Managers,"Lawyers, and Judges, Magistrates, and Other Judicial Workers"
+440,705,172,16245.0,11793.091,1.3775015,Other Managers,Project Management Specialists
+440,350,176,16220.0,14857.403,1.0917116,Other Managers,Medical and Health Services Managers
+1530,3255,163,16183.0,14513.158,1.1150571,Other Engineers,Registered Nurses
+440,4920,155,16178.0,12510.455,1.2931584,Other Managers,Real Estate Brokers and Sales Agents
+5240,2310,153,16174.0,14009.459,1.1545057,Customer Service Representatives,Elementary and Middle School Teachers
+9130,4110,122,15934.0,12191.695,1.3069552,Driver/Sales Workers and Truck Drivers,Waiters and Waitresses
+8990,3255,132,15871.0,17948.059,0.8842739,"Miscellaneous Production Workers, Including Equipment Operators and Tenders",Registered Nurses
+2320,3255,178,15863.0,16235.1455,0.9770778,Secondary School Teachers,Registered Nurses
+2100,440,158,15731.0,11719.745,1.3422647,"Lawyers, and Judges, Magistrates, and Other Judicial Workers",Other Managers
+120,120,148,15678.0,4996.9033,3.1375432,Financial Managers,Financial Managers
+7200,3255,154,15674.0,17220.266,0.9102066,Automotive Service Technicians and Mechanics,Registered Nurses
+4850,5740,155,15672.0,11808.948,1.3271292,"Sales Representatives, Wholesale and Manufacturing","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+2100,3255,152,15597.0,19167.014,0.8137418,"Lawyers, and Judges, Magistrates, and Other Judicial Workers",Registered Nurses
+710,2310,145,15559.0,13539.414,1.1491635,Management Analysts,Elementary and Middle School Teachers
+4700,5120,169,15409.0,10682.605,1.4424384,First-Line Supervisors of Retail Sales Workers,"Bookkeeping, Accounting, and Auditing Clerks"
+2310,2320,164,15408.0,4401.681,3.5004807,Elementary and Middle School Teachers,Secondary School Teachers
+9620,5240,138,15402.0,10333.202,1.490535,"Laborers and Freight, Stock, and Material Movers, Hand",Customer Service Representatives
+6260,4020,99,15345.0,5247.759,2.9241054,Construction Laborers,Cooks
+440,4510,152,15234.0,16610.72,0.91711855,Other Managers,"Hairdressers, Hairstylists, and Cosmetologists"
+1360,3255,158,15196.0,10901.865,1.3938899,Civil Engineers,Registered Nurses
+440,2300,165,15181.0,18412.201,0.8245076,Other Managers,Preschool and Kindergarten Teachers
+9130,5110,126,15142.0,7726.5977,1.9597242,Driver/Sales Workers and Truck Drivers,Billing and Posting Clerks
+2310,3255,158,14920.0,17624.312,0.84655786,Elementary and Middle School Teachers,Registered Nurses
+2040,2310,187,14891.0,8466.076,1.7589022,Clergy,Elementary and Middle School Teachers
+4220,2310,163,14850.0,23571.111,0.63000846,Janitors and Building Cleaners,Elementary and Middle School Teachers
+2040,2040,144,14819.0,297.49423,49.81273,Clergy,Clergy
+5240,3255,131,14809.0,15539.435,0.95299476,Customer Service Representatives,Registered Nurses
+9130,3645,138,14658.0,10091.617,1.4524927,Driver/Sales Workers and Truck Drivers,Medical Assistants
+4710,3255,158,14638.0,17203.197,0.8508884,First-Line Supervisors of Non-Retail Sales Workers,Registered Nurses
+110,440,149,14538.0,8699.236,1.6711812,Computer and Information Systems Managers,Other Managers
+4760,5740,140,14533.0,14461.035,1.0049765,Retail Salespersons,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+4700,4760,160,14512.0,8720.799,1.6640677,First-Line Supervisors of Retail Sales Workers,Retail Salespersons
+6442,3255,141,14412.0,12915.861,1.1158373,"Plumbers, Pipefitters, and Steamfitters",Registered Nurses
+1108,2310,148,14342.0,14207.136,1.0094928,"Computer Occupations, All Other",Elementary and Middle School Teachers
+6260,2310,128,14327.0,26439.277,0.5418832,Construction Laborers,Elementary and Middle School Teachers
+1021,705,141,14314.0,6264.3477,2.2849946,Software Developers,Project Management Specialists
+9130,630,115,14286.0,16881.416,0.846256,Driver/Sales Workers and Truck Drivers,Human Resources Workers
+6200,3255,157,14180.0,14952.668,0.94832575,First-Line Supervisors of Construction Trades and Extraction Workers,Registered Nurses
+20,20,108,14178.0,3946.1028,3.592912,General and Operations Managers,General and Operations Managers
+10,5120,173,14175.0,9249.321,1.5325449,Chief Executives and Legislators,"Bookkeeping, Accounting, and Auditing Clerks"
+4760,4700,135,14130.0,8648.999,1.633715,Retail Salespersons,First-Line Supervisors of Retail Sales Workers
+4850,4850,137,14041.0,2163.846,6.4889092,"Sales Representatives, Wholesale and Manufacturing","Sales Representatives, Wholesale and Manufacturing"
+440,4760,146,14031.0,19396.365,0.72338295,Other Managers,Retail Salespersons
+440,2205,152,14015.0,15146.386,0.9253033,Other Managers,Postsecondary Teachers
+9130,4600,121,13961.0,11908.81,1.1723254,Driver/Sales Workers and Truck Drivers,Childcare Workers
+52,440,122,13935.0,6803.778,2.048127,Sales Managers,Other Managers
+9130,9620,122,13892.0,7362.7246,1.8868015,Driver/Sales Workers and Truck Drivers,"Laborers and Freight, Stock, and Material Movers, Hand"
+7700,3255,134,13738.0,14790.55,0.92883635,First-Line Supervisors of Production and Operating Workers,Registered Nurses
+4110,4110,96,13703.0,812.37164,16.867895,Waiters and Waitresses,Waiters and Waitresses
+1021,2205,161,13626.0,8045.577,1.6936013,Software Developers,Postsecondary Teachers
+1021,2545,147,13592.0,14453.457,0.94039786,Software Developers,Teaching Assistants
+710,440,148,13559.0,9182.849,1.476557,Management Analysts,Other Managers
+9130,5940,134,13547.0,15245.093,0.8886138,Driver/Sales Workers and Truck Drivers,Other Office and Administrative Support Workers
+2205,3255,141,13512.0,16051.787,0.8417754,Postsecondary Teachers,Registered Nurses
+4700,4720,122,13497.0,7772.4453,1.7365191,First-Line Supervisors of Retail Sales Workers,Cashiers
+6230,5740,143,13470.0,11980.032,1.1243709,Carpenters,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+6200,5740,160,13409.0,8266.215,1.622145,First-Line Supervisors of Construction Trades and Extraction Workers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+4700,2545,111,13328.0,12233.746,1.0894455,First-Line Supervisors of Retail Sales Workers,Teaching Assistants
+1021,710,133,13327.0,6434.587,2.0711508,Software Developers,Management Analysts
+4840,2310,141,13319.0,11355.29,1.1729335,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Elementary and Middle School Teachers
+1530,440,134,13311.0,8874.129,1.4999782,Other Engineers,Other Managers
+7700,2310,124,13246.0,13334.309,0.9933773,First-Line Supervisors of Production and Operating Workers,Elementary and Middle School Teachers
+110,2310,151,13176.0,12826.364,1.0272591,Computer and Information Systems Managers,Elementary and Middle School Teachers
+7315,3255,117,13129.0,10572.527,1.2418034,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",Registered Nurses
+440,20,137,12992.0,12476.016,1.0413581,Other Managers,General and Operations Managers
+3740,2310,146,12987.0,9119.291,1.4241239,Firefighters,Elementary and Middle School Teachers
+4251,3255,129,12904.0,15613.013,0.82649004,Landscaping and Groundskeeping Workers,Registered Nurses
+9645,9645,127,12880.0,1471.7684,8.751377,Stockers and Order Fillers,Stockers and Order Fillers
+6410,4230,88,12839.0,2012.6669,6.3790984,Painters and Paperhangers,Maids and Housekeeping Cleaners
+3870,3870,114,12835.0,570.43,22.50057,Police Officers,Police Officers
+4850,440,135,12834.0,13061.317,0.98259616,"Sales Representatives, Wholesale and Manufacturing",Other Managers
+9130,9645,125,12721.0,8457.704,1.5040724,Driver/Sales Workers and Truck Drivers,Stockers and Order Fillers
+9620,5740,142,12693.0,14154.987,0.89671576,"Laborers and Freight, Stock, and Material Movers, Hand","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+4710,440,127,12678.0,10518.963,1.2052519,First-Line Supervisors of Non-Retail Sales Workers,Other Managers
+3010,3010,139,12630.0,106.15215,118.980156,Dentists,Dentists
+205,2310,192,12582.0,10168.524,1.2373477,"Farmers, Ranchers, and Other Agricultural Managers",Elementary and Middle School Teachers
+9130,350,104,12550.0,13607.109,0.92231196,Driver/Sales Workers and Truck Drivers,Medical and Health Services Managers
+4710,5740,141,12532.0,9510.363,1.3177204,First-Line Supervisors of Non-Retail Sales Workers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+4220,2545,131,12503.0,9209.534,1.3576148,Janitors and Building Cleaners,Teaching Assistants
+440,5400,140,12491.0,18891.639,0.661192,Other Managers,Receptionists and Information Clerks
+7750,7750,113,12475.0,698.7037,17.854494,Other Assemblers and Fabricators,Other Assemblers and Fabricators
+4220,3602,105,12438.0,6065.9956,2.0504465,Janitors and Building Cleaners,Personal Care Aides
+1360,2310,130,12436.0,9828.494,1.2653006,Civil Engineers,Elementary and Middle School Teachers
+7200,5740,152,12411.0,9519.801,1.3037038,Automotive Service Technicians and Mechanics,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+4760,5240,111,12400.0,10556.619,1.1746185,Retail Salespersons,Customer Service Representatives
+220,5120,132,12389.0,8485.539,1.4600133,Construction Managers,"Bookkeeping, Accounting, and Auditing Clerks"
+6230,4220,90,12379.0,4311.6323,2.8710704,Carpenters,Janitors and Building Cleaners
+4220,3603,116,12376.0,5821.2935,2.125988,Janitors and Building Cleaners,Nursing Assistants
+5240,440,102,12370.0,9501.649,1.3018793,Customer Service Representatives,Other Managers
+205,5740,177,12361.0,6235.334,1.9824119,"Farmers, Ranchers, and Other Agricultural Managers","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+1021,120,111,12356.0,11191.518,1.1040504,Software Developers,Financial Managers
+705,440,133,12309.0,9425.586,1.3059136,Project Management Specialists,Other Managers
+705,3255,132,12293.0,15415.037,0.79746807,Project Management Specialists,Registered Nurses
+1108,440,121,12269.0,9635.719,1.2732834,"Computer Occupations, All Other",Other Managers
+9620,4230,83,12238.0,6355.99,1.9254278,"Laborers and Freight, Stock, and Material Movers, Hand",Maids and Housekeeping Cleaners
+9620,4720,112,12231.0,5730.1167,2.1345115,"Laborers and Freight, Stock, and Material Movers, Hand",Cashiers
+10,120,133,12163.0,8201.804,1.4829664,Chief Executives and Legislators,Financial Managers
+4760,440,107,12133.0,15994.666,0.75856537,Retail Salespersons,Other Managers
+9620,4760,79,12087.0,6429.276,1.879994,"Laborers and Freight, Stock, and Material Movers, Hand",Retail Salespersons
+6200,2310,121,12053.0,13480.465,0.89410865,First-Line Supervisors of Construction Trades and Extraction Workers,Elementary and Middle School Teachers
+710,3255,115,12040.0,15018.055,0.8017017,Management Analysts,Registered Nurses
+7340,5740,133,11978.0,9235.419,1.2969633,"Maintenance and Repair Workers, General","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+9620,4700,105,11897.0,8465.955,1.4052756,"Laborers and Freight, Stock, and Material Movers, Hand",First-Line Supervisors of Retail Sales Workers
+6260,2545,122,11882.0,10330.162,1.150224,Construction Laborers,Teaching Assistants
+1108,1108,109,11807.0,1078.9722,10.9428215,"Computer Occupations, All Other","Computer Occupations, All Other"
+4840,3255,117,11800.0,12595.402,0.9368498,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Registered Nurses
+7340,2310,135,11778.0,15061.036,0.7820179,"Maintenance and Repair Workers, General",Elementary and Middle School Teachers
+440,1021,109,11756.0,10784.025,1.0901309,Other Managers,Software Developers
+9620,3603,97,11749.0,5700.9487,2.060885,"Laborers and Freight, Stock, and Material Movers, Hand",Nursing Assistants
+6260,5240,109,11732.0,11835.233,0.99127746,Construction Laborers,Customer Service Representatives
+3160,3160,116,11731.0,260.20074,45.084423,Physical Therapists,Physical Therapists
+1555,3255,108,11723.0,8564.465,1.3687954,"Other Engineering Technologists and Technicians, Except Drafters",Registered Nurses
+6260,3602,101,11694.0,6804.114,1.7186662,Construction Laborers,Personal Care Aides
+4220,5240,106,11618.0,10551.333,1.101093,Janitors and Building Cleaners,Customer Service Representatives
+110,3255,112,11519.0,14227.133,0.8096501,Computer and Information Systems Managers,Registered Nurses
+2310,230,108,11476.0,4074.812,2.8163261,Elementary and Middle School Teachers,Education and Childcare Administrators
+4710,4710,119,11403.0,1985.0767,5.7443624,First-Line Supervisors of Non-Retail Sales Workers,First-Line Supervisors of Non-Retail Sales Workers
+52,2310,116,11350.0,10031.654,1.1314186,Sales Managers,Elementary and Middle School Teachers
+4810,4810,113,11342.0,681.20337,16.649946,Insurance Sales Agents,Insurance Sales Agents
+440,4710,114,11235.0,8913.492,1.2604487,Other Managers,First-Line Supervisors of Non-Retail Sales Workers
+205,3255,186,11191.0,11279.029,0.9921953,"Farmers, Ranchers, and Other Agricultural Managers",Registered Nurses
+440,750,105,11187.0,9171.272,1.2197871,Other Managers,"Business Operations Specialists, All Other"
+4720,4720,110,11181.0,1212.0024,9.225229,Cashiers,Cashiers
+9130,3421,98,11177.0,5536.4014,2.0188203,Driver/Sales Workers and Truck Drivers,Pharmacy Technicians
+440,3090,119,11171.0,11439.199,0.9765544,Other Managers,Physicians
+9130,2014,95,11144.0,10418.217,1.0696648,Driver/Sales Workers and Truck Drivers,"Social Workers, All Other"
+4220,4720,104,11112.0,5851.078,1.8991371,Janitors and Building Cleaners,Cashiers
+10,5000,119,11048.0,7625.2407,1.4488723,Chief Executives and Legislators,First-Line Supervisors of Office and Administrative Support Workers
+1050,3255,102,11046.0,11022.927,1.0020932,Computer Support Specialists,Registered Nurses
+9130,230,99,10991.0,16356.792,0.67195326,Driver/Sales Workers and Truck Drivers,Education and Childcare Administrators
+6260,4720,87,10949.0,6563.045,1.6682805,Construction Laborers,Cashiers
+1760,1760,129,10912.0,321.31375,33.960575,"Physical Scientists, All Other","Physical Scientists, All Other"
+9130,3500,116,10858.0,8481.736,1.2801625,Driver/Sales Workers and Truck Drivers,Licensed Practical and Licensed Vocational Nurses
+2320,230,115,10823.0,3753.6309,2.8833416,Secondary School Teachers,Education and Childcare Administrators
+9620,2545,95,10760.0,9019.143,1.1930181,"Laborers and Freight, Stock, and Material Movers, Hand",Teaching Assistants
+20,4700,85,10716.0,8078.4263,1.326496,General and Operations Managers,First-Line Supervisors of Retail Sales Workers
+220,5240,107,10690.0,11133.49,0.9601661,Construction Managers,Customer Service Representatives
+3870,440,106,10656.0,12699.238,0.8391054,Police Officers,Other Managers
+440,2360,101,10655.0,10075.336,1.057533,Other Managers,Other Teachers and Instructors
+9620,2310,100,10637.0,23083.822,0.4607989,"Laborers and Freight, Stock, and Material Movers, Hand",Elementary and Middle School Teachers
+1021,2300,112,10611.0,9780.339,1.0849317,Software Developers,Preschool and Kindergarten Teachers
+6230,4020,78,10559.0,3877.7556,2.722967,Carpenters,Cooks
+6260,4600,86,10558.0,4936.612,2.1387138,Construction Laborers,Childcare Workers
+10,800,120,10545.0,9523.709,1.1072367,Chief Executives and Legislators,Accountants and Auditors
+6260,4110,69,10503.0,5053.8774,2.0782063,Construction Laborers,Waiters and Waitresses
+6442,5740,111,10493.0,7140.2163,1.4695634,"Plumbers, Pipefitters, and Steamfitters","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+4020,4720,86,10457.0,3000.8171,3.4847176,Cooks,Cashiers
+10,710,113,10455.0,4715.6445,2.2170882,Chief Executives and Legislators,Management Analysts
+220,800,106,10445.0,8737.268,1.1954539,Construction Managers,Accountants and Auditors
+220,120,96,10434.0,7524.5215,1.3866663,Construction Managers,Financial Managers
+6260,5400,82,10430.0,7172.2134,1.4542233,Construction Laborers,Receptionists and Information Clerks
+3930,3930,67,10414.0,420.2309,24.781614,Security Guards and Gambling Surveillance Officers,Security Guards and Gambling Surveillance Officers
+4920,2310,102,10411.0,9128.269,1.140523,Real Estate Brokers and Sales Agents,Elementary and Middle School Teachers
+4251,4220,78,10377.0,3106.4075,3.3405147,Landscaping and Groundskeeping Workers,Janitors and Building Cleaners
+4700,800,90,10369.0,10999.513,0.94267815,First-Line Supervisors of Retail Sales Workers,Accountants and Auditors
+4850,5120,110,10356.0,6570.293,1.5761855,"Sales Representatives, Wholesale and Manufacturing","Bookkeeping, Accounting, and Auditing Clerks"
+4700,5000,91,10350.0,8806.855,1.1752208,First-Line Supervisors of Retail Sales Workers,First-Line Supervisors of Office and Administrative Support Workers
+1021,5240,95,10347.0,16559.277,0.6248461,Software Developers,Customer Service Representatives
+220,4920,103,10293.0,4467.98,2.3037257,Construction Managers,Real Estate Brokers and Sales Agents
+6260,3603,89,10289.0,6529.636,1.5757387,Construction Laborers,Nursing Assistants
+7200,440,93,10258.0,10529.4,0.9742245,Automotive Service Technicians and Mechanics,Other Managers
+6442,2310,108,10234.0,11644.198,0.8788926,"Plumbers, Pipefitters, and Steamfitters",Elementary and Middle School Teachers
+2040,3255,105,10223.0,9390.656,1.0886353,Clergy,Registered Nurses
+1021,1240,97,10145.0,2264.7356,4.479552,Software Developers,Other Mathematical Science Occupations
+6230,2310,110,10142.0,19536.924,0.5191196,Carpenters,Elementary and Middle School Teachers
+9620,5860,87,10131.0,6423.5254,1.5771713,"Laborers and Freight, Stock, and Material Movers, Hand","Office Clerks, General"
+9620,5400,81,10123.0,6261.975,1.6165826,"Laborers and Freight, Stock, and Material Movers, Hand",Receptionists and Information Clerks
+9130,3601,98,10119.0,5778.575,1.7511237,Driver/Sales Workers and Truck Drivers,Home Health Aides
+440,1006,82,10041.0,6681.0845,1.5028998,Other Managers,Computer Systems Analysts
+3870,5740,116,10022.0,11481.586,0.8728759,Police Officers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+7200,2310,105,9998.0,15524.802,0.6440018,Automotive Service Technicians and Mechanics,Elementary and Middle School Teachers
+440,3258,99,9983.0,9069.938,1.100669,Other Managers,"Nurse Practitioners, and Nurse Midwives"
+9130,4030,82,9983.0,6221.1436,1.6046889,Driver/Sales Workers and Truck Drivers,Food Preparation Workers
+1021,630,114,9952.0,9791.159,1.0164272,Software Developers,Human Resources Workers
+1021,2320,104,9946.0,10247.889,0.97054136,Software Developers,Secondary School Teachers
+1460,3255,103,9922.0,8429.129,1.1771085,Mechanical Engineers,Registered Nurses
+440,735,95,9921.0,7475.5273,1.3271304,Other Managers,Market Research Analysts and Marketing Specialists
+2205,440,114,9916.0,9814.929,1.0102977,Postsecondary Teachers,Other Managers
+52,3255,106,9905.0,11127.213,0.89016,Sales Managers,Registered Nurses
+6260,440,104,9875.0,17931.936,0.55069345,Construction Laborers,Other Managers
+20,120,91,9817.0,6663.974,1.473145,General and Operations Managers,Financial Managers
+4840,440,93,9807.0,7701.509,1.2733868,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",Other Managers
+7340,2545,82,9791.0,5884.5386,1.6638517,"Maintenance and Repair Workers, General",Teaching Assistants
+705,705,102,9763.0,2353.3818,4.148498,Project Management Specialists,Project Management Specialists
+10,4700,99,9704.0,9942.666,0.9759958,Chief Executives and Legislators,First-Line Supervisors of Retail Sales Workers
+10,630,111,9699.0,7175.539,1.3516755,Chief Executives and Legislators,Human Resources Workers
+220,5000,98,9687.0,6995.5693,1.3847336,Construction Managers,First-Line Supervisors of Office and Administrative Support Workers
+2040,5740,120,9681.0,5191.393,1.8648174,Clergy,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+6230,440,102,9674.0,13250.545,0.73008317,Carpenters,Other Managers
+5000,3255,96,9665.0,7980.152,1.2111298,First-Line Supervisors of Office and Administrative Support Workers,Registered Nurses
+1006,3255,97,9655.0,8995.098,1.0733625,Computer Systems Analysts,Registered Nurses
+1021,51,87,9637.0,5972.5615,1.6135455,Software Developers,Marketing Managers
+4220,440,113,9635.0,15986.657,0.6026901,Janitors and Building Cleaners,Other Managers
+6200,5240,67,9595.0,6034.3726,1.5900576,First-Line Supervisors of Construction Trades and Extraction Workers,Customer Service Representatives
+120,800,101,9591.0,5802.267,1.6529746,Financial Managers,Accountants and Auditors
+440,4720,89,9591.0,17287.084,0.5548073,Other Managers,Cashiers
+6260,6260,76,9573.0,553.4443,17.297134,Construction Laborers,Construction Laborers
+1021,1006,88,9526.0,3548.9114,2.6842034,Software Developers,Computer Systems Analysts
+440,2145,80,9517.0,8173.341,1.1643953,Other Managers,Paralegals and Legal Assistants
+800,440,98,9513.0,9912.827,0.95966566,Accountants and Auditors,Other Managers
+4251,2310,101,9511.0,14075.794,0.675699,Landscaping and Groundskeeping Workers,Elementary and Middle School Teachers
+220,220,80,9451.0,972.48413,9.7184105,Construction Managers,Construction Managers
+6305,3255,113,9434.0,8508.791,1.1087357,Construction Equipment Operators,Registered Nurses
+6230,2545,88,9412.0,7633.3247,1.2330145,Carpenters,Teaching Assistants
+4700,120,90,9407.0,9472.764,0.9930576,First-Line Supervisors of Retail Sales Workers,Financial Managers
+4700,5860,102,9406.0,8712.999,1.0795364,First-Line Supervisors of Retail Sales Workers,"Office Clerks, General"
+4850,5240,95,9366.0,8620.583,1.0864694,"Sales Representatives, Wholesale and Manufacturing",Customer Service Representatives
+1050,2310,91,9349.0,9937.637,0.94076693,Computer Support Specialists,Elementary and Middle School Teachers
+6355,5240,91,9317.0,8364.979,1.1138104,Electricians,Customer Service Representatives
+4760,5120,100,9316.0,8045.868,1.1578614,Retail Salespersons,"Bookkeeping, Accounting, and Auditing Clerks"
+9620,4220,70,9310.0,5094.4023,1.827496,"Laborers and Freight, Stock, and Material Movers, Hand",Janitors and Building Cleaners
+10,230,118,9293.0,6952.5444,1.336633,Chief Executives and Legislators,Education and Childcare Administrators
+2205,230,101,9289.0,3711.2378,2.5029385,Postsecondary Teachers,Education and Childcare Administrators
+350,3255,91,9244.0,5954.383,1.5524698,Medical and Health Services Managers,Registered Nurses
+6200,440,93,9231.0,9142.868,1.0096394,First-Line Supervisors of Construction Trades and Extraction Workers,Other Managers
+4020,4230,64,9200.0,3328.5818,2.7639399,Cooks,Maids and Housekeeping Cleaners
+4810,2310,96,9196.0,6502.402,1.4142467,Insurance Sales Agents,Elementary and Middle School Teachers
+440,5110,87,9191.0,8436.559,1.0894252,Other Managers,Billing and Posting Clerks
+230,3255,97,9184.0,10148.419,0.90496856,Education and Childcare Administrators,Registered Nurses
+220,5860,100,9163.0,6921.015,1.3239387,Construction Managers,"Office Clerks, General"
+440,420,111,9130.0,8251.672,1.1064425,Other Managers,Social and Community Service Managers
+4220,5860,100,9119.0,6559.1235,1.3902773,Janitors and Building Cleaners,"Office Clerks, General"
+8990,3602,73,9118.0,4164.143,2.1896462,"Miscellaneous Production Workers, Including Equipment Operators and Tenders",Personal Care Aides
+9130,2320,102,9116.0,17668.887,0.5159352,Driver/Sales Workers and Truck Drivers,Secondary School Teachers
+4920,3255,90,9062.0,10125.168,0.8949975,Real Estate Brokers and Sales Agents,Registered Nurses
+9645,4700,74,9011.0,4070.4666,2.213751,Stockers and Order Fillers,First-Line Supervisors of Retail Sales Workers
+440,4850,79,8981.0,7824.9736,1.1477355,Other Managers,"Sales Representatives, Wholesale and Manufacturing"
+2100,3090,102,8966.0,2838.3782,3.1588461,"Lawyers, and Judges, Magistrates, and Other Judicial Workers",Physicians
+3930,3255,102,8962.0,11446.691,0.78293365,Security Guards and Gambling Surveillance Officers,Registered Nurses
+1021,2100,102,8961.0,7028.6816,1.274919,Software Developers,"Lawyers, and Judges, Magistrates, and Other Judicial Workers"
+9130,8740,74,8920.0,5428.6543,1.6431328,Driver/Sales Workers and Truck Drivers,"Inspectors, Testers, Sorters, Samplers, and Weighers"
+6355,5860,86,8899.0,5200.0005,1.711346,Electricians,"Office Clerks, General"
+20,2545,99,8899.0,8606.291,1.034011,General and Operations Managers,Teaching Assistants
+440,2014,89,8886.0,11375.499,0.78115255,Other Managers,"Social Workers, All Other"
+8140,3255,103,8870.0,10378.23,0.8546736,"Welding, Soldering, and Brazing Workers",Registered Nurses
+8740,5240,61,8868.0,4246.4497,2.0883327,"Inspectors, Testers, Sorters, Samplers, and Weighers",Customer Service Representatives
+4760,800,91,8865.0,8284.554,1.0700637,Retail Salespersons,Accountants and Auditors
+4251,5740,98,8761.0,8631.27,1.0150303,Landscaping and Groundskeeping Workers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+410,410,94,8726.0,572.03326,15.254357,"Property, Real Estate, and Community Association Managers","Property, Real Estate, and Community Association Managers"
+220,4510,83,8706.0,5932.347,1.4675473,Construction Managers,"Hairdressers, Hairstylists, and Cosmetologists"
+10,51,99,8689.0,4377.0454,1.985129,Chief Executives and Legislators,Marketing Managers
+4220,4020,94,8687.0,4678.4756,1.8568014,Janitors and Building Cleaners,Cooks
+1460,2310,87,8677.0,7599.2188,1.141828,Mechanical Engineers,Elementary and Middle School Teachers
+7700,5740,98,8654.0,8176.592,1.0583872,First-Line Supervisors of Production and Operating Workers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+220,2545,94,8632.0,9717.658,0.88827986,Construction Managers,Teaching Assistants
+9130,4710,70,8615.0,8163.396,1.0553206,Driver/Sales Workers and Truck Drivers,First-Line Supervisors of Non-Retail Sales Workers
+3255,2310,95,8606.0,10201.957,0.8435636,Registered Nurses,Elementary and Middle School Teachers
+8990,4020,52,8576.0,3211.648,2.6702802,"Miscellaneous Production Workers, Including Equipment Operators and Tenders",Cooks
+800,5740,96,8575.0,8962.347,0.9567807,Accountants and Auditors,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+3930,2310,78,8570.0,10319.678,0.83045226,Security Guards and Gambling Surveillance Officers,Elementary and Middle School Teachers
+5000,2310,89,8564.0,7194.446,1.1903627,First-Line Supervisors of Office and Administrative Support Workers,Elementary and Middle School Teachers
+2310,440,87,8556.0,10776.456,0.79395306,Elementary and Middle School Teachers,Other Managers
+9600,5240,65,8542.0,3992.3303,2.1396024,Industrial Truck and Tractor Operators,Customer Service Representatives
+4000,4110,71,8536.0,1406.2782,6.069923,Chefs and Head Cooks,Waiters and Waitresses
+2360,2310,91,8532.0,5690.6465,1.4993024,Other Teachers and Instructors,Elementary and Middle School Teachers
+3603,3603,75,8528.0,554.4355,15.381411,Nursing Assistants,Nursing Assistants
+4710,120,73,8523.0,4692.131,1.8164455,First-Line Supervisors of Non-Retail Sales Workers,Financial Managers
+6355,440,96,8513.0,12674.044,0.6716877,Electricians,Other Managers
+140,2310,83,8510.0,6447.0347,1.3199867,Industrial Production Managers,Elementary and Middle School Teachers
+3802,3255,83,8499.0,5942.365,1.4302386,Correctional Officers and Jailers,Registered Nurses
+1006,2310,92,8495.0,8109.462,1.0475417,Computer Systems Analysts,Elementary and Middle School Teachers
+4220,5120,92,8480.0,8041.84,1.0544851,Janitors and Building Cleaners,"Bookkeeping, Accounting, and Auditing Clerks"
+1021,3090,95,8472.0,6076.3643,1.3942548,Software Developers,Physicians
+9645,3255,79,8468.0,12310.897,0.6878459,Stockers and Order Fillers,Registered Nurses
+20,5240,76,8463.0,9860.2,0.858299,General and Operations Managers,Customer Service Representatives
+10,5240,84,8461.0,12135.615,0.69720405,Chief Executives and Legislators,Customer Service Representatives
+7750,3255,78,8460.0,9987.575,0.84705245,Other Assemblers and Fabricators,Registered Nurses
+4220,4700,89,8453.0,8644.669,0.9778281,Janitors and Building Cleaners,First-Line Supervisors of Retail Sales Workers
+20,5000,92,8437.0,6195.516,1.3617913,General and Operations Managers,First-Line Supervisors of Office and Administrative Support Workers
+4840,5740,87,8430.0,6963.058,1.210675,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+6230,5240,81,8404.0,8745.475,0.9609541,Carpenters,Customer Service Representatives
+1021,5740,94,8377.0,22683.809,0.36929426,Software Developers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+6355,2545,97,8367.0,7301.216,1.1459736,Electricians,Teaching Assistants
+4700,5940,80,8351.0,7484.1597,1.1158234,First-Line Supervisors of Retail Sales Workers,Other Office and Administrative Support Workers
+9130,20,71,8351.0,11426.122,0.7308691,Driver/Sales Workers and Truck Drivers,General and Operations Managers
+1050,440,85,8348.0,6740.012,1.2385734,Computer Support Specialists,Other Managers
+4810,3255,77,8339.0,7212.53,1.1561824,Insurance Sales Agents,Registered Nurses
+20,800,81,8335.0,7738.0234,1.0771484,General and Operations Managers,Accountants and Auditors
+4760,3602,64,8331.0,6069.0337,1.3727062,Retail Salespersons,Personal Care Aides
+6230,3602,85,8328.0,5027.8022,1.6563897,Carpenters,Personal Care Aides
+4700,2300,88,8325.0,8278.309,1.0056403,First-Line Supervisors of Retail Sales Workers,Preschool and Kindergarten Teachers
+9620,440,92,8299.0,15656.161,0.5300788,"Laborers and Freight, Stock, and Material Movers, Hand",Other Managers
+9130,9640,56,8294.0,4107.666,2.0191514,Driver/Sales Workers and Truck Drivers,"Packers and Packagers, Hand"
+4850,800,92,8292.0,6765.205,1.2256835,"Sales Representatives, Wholesale and Manufacturing",Accountants and Auditors
+1021,2360,83,8241.0,5351.897,1.5398278,Software Developers,Other Teachers and Instructors
+4220,4760,70,8224.0,6564.996,1.2527045,Janitors and Building Cleaners,Retail Salespersons
+1360,440,93,8218.0,6665.9883,1.2328254,Civil Engineers,Other Managers
+9645,4720,82,8202.0,2755.064,2.9770634,Stockers and Order Fillers,Cashiers
+4850,2545,84,8202.0,7524.315,1.090066,"Sales Representatives, Wholesale and Manufacturing",Teaching Assistants
+4710,5120,91,8188.0,5291.401,1.5474163,First-Line Supervisors of Non-Retail Sales Workers,"Bookkeeping, Accounting, and Auditing Clerks"
+6230,5120,86,8175.0,6665.481,1.2264681,Carpenters,"Bookkeeping, Accounting, and Auditing Clerks"
+220,4700,76,8173.0,9121.628,0.89600235,Construction Managers,First-Line Supervisors of Retail Sales Workers
+7340,440,95,8173.0,10214.859,0.8001089,"Maintenance and Repair Workers, General",Other Managers
+10,20,76,8171.0,4856.736,1.6824057,Chief Executives and Legislators,General and Operations Managers
+7200,4700,92,8143.0,5693.697,1.430178,Automotive Service Technicians and Mechanics,First-Line Supervisors of Retail Sales Workers
+1021,1760,79,8135.0,2479.0364,3.281517,Software Developers,"Physical Scientists, All Other"
+2100,2205,94,8129.0,3758.2327,2.1629848,"Lawyers, and Judges, Magistrates, and Other Judicial Workers",Postsecondary Teachers
+1108,800,80,8097.0,4990.891,1.6223556,"Computer Occupations, All Other",Accountants and Auditors
+8990,5740,108,8055.0,9922.142,0.8118207,"Miscellaneous Production Workers, Including Equipment Operators and Tenders","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+850,2310,93,8030.0,7723.661,1.0396624,Personal Financial Advisors,Elementary and Middle School Teachers
+120,5740,91,8029.0,10128.1,0.792745,Financial Managers,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+3603,3255,57,8027.0,2490.1494,3.2235014,Nursing Assistants,Registered Nurses
+2310,2330,79,8023.0,2196.2769,3.6530004,Elementary and Middle School Teachers,Special Education Teachers
+6260,4510,72,8020.0,6306.2627,1.2717516,Construction Laborers,"Hairdressers, Hairstylists, and Cosmetologists"
+9620,5120,85,8015.0,7875.589,1.0177016,"Laborers and Freight, Stock, and Material Movers, Hand","Bookkeeping, Accounting, and Auditing Clerks"
+440,3602,74,8011.0,17922.06,0.44699103,Other Managers,Personal Care Aides
+2205,2320,75,7988.0,4008.9424,1.9925455,Postsecondary Teachers,Secondary School Teachers
+10,2320,93,7988.0,7510.258,1.063612,Chief Executives and Legislators,Secondary School Teachers
+7315,5740,85,7980.0,5844.761,1.3653252,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+230,2320,98,7978.0,2534.5732,3.14767,Education and Childcare Administrators,Secondary School Teachers
+4700,5400,74,7961.0,8493.869,0.93726426,First-Line Supervisors of Retail Sales Workers,Receptionists and Information Clerks
+9620,4510,70,7961.0,5505.924,1.4458972,"Laborers and Freight, Stock, and Material Movers, Hand","Hairdressers, Hairstylists, and Cosmetologists"
+440,2330,89,7948.0,9626.196,0.8256636,Other Managers,Special Education Teachers
+8740,3255,84,7934.0,10522.347,0.7540143,"Inspectors, Testers, Sorters, Samplers, and Weighers",Registered Nurses
+9645,5240,79,7915.0,4968.2466,1.5931174,Stockers and Order Fillers,Customer Service Representatives
+220,5400,66,7911.0,6746.953,1.1725292,Construction Managers,Receptionists and Information Clerks
+9620,3602,84,7889.0,5940.5913,1.3279823,"Laborers and Freight, Stock, and Material Movers, Hand",Personal Care Aides
+9130,4810,72,7874.0,6681.7764,1.1784291,Driver/Sales Workers and Truck Drivers,Insurance Sales Agents
+10,2100,101,7866.0,5151.0327,1.5270724,Chief Executives and Legislators,"Lawyers, and Judges, Magistrates, and Other Judicial Workers"
+7700,2545,71,7839.0,5209.884,1.5046401,First-Line Supervisors of Production and Operating Workers,Teaching Assistants
+9130,310,70,7824.0,8284.147,0.94445443,Driver/Sales Workers and Truck Drivers,Food Service Managers
+6200,5120,87,7809.0,4599.178,1.697912,First-Line Supervisors of Construction Trades and Extraction Workers,"Bookkeeping, Accounting, and Auditing Clerks"
+8990,2310,91,7807.0,16180.936,0.48248136,"Miscellaneous Production Workers, Including Equipment Operators and Tenders",Elementary and Middle School Teachers
+1530,800,83,7804.0,4596.42,1.6978431,Other Engineers,Accountants and Auditors
+7200,4230,48,7792.0,4274.6597,1.8228352,Automotive Service Technicians and Mechanics,Maids and Housekeeping Cleaners
+4220,5400,77,7789.0,6394.1636,1.2181422,Janitors and Building Cleaners,Receptionists and Information Clerks
+6355,5120,83,7788.0,6375.481,1.2215549,Electricians,"Bookkeeping, Accounting, and Auditing Clerks"
+6355,5400,73,7781.0,5069.221,1.5349498,Electricians,Receptionists and Information Clerks
+7340,5240,81,7779.0,6741.8965,1.1538297,"Maintenance and Repair Workers, General",Customer Service Representatives
+9030,3255,70,7770.0,5027.732,1.5454285,Aircraft Pilots and Flight Engineers,Registered Nurses
+8140,5740,87,7766.0,5737.349,1.3535868,"Welding, Soldering, and Brazing Workers","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+2100,5740,87,7735.0,10596.012,0.7299916,"Lawyers, and Judges, Magistrates, and Other Judicial Workers","Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+1021,5940,77,7731.0,8842.098,0.87434006,Software Developers,Other Office and Administrative Support Workers
+1430,3255,67,7718.0,5839.992,1.3215771,"Industrial Engineers, Including Health and Safety",Registered Nurses
+4700,20,72,7718.0,5609.341,1.3759192,First-Line Supervisors of Retail Sales Workers,General and Operations Managers
+4020,310,54,7717.0,1570.1553,4.9148006,Cooks,Food Service Managers
+6260,5860,82,7699.0,7357.2466,1.0464512,Construction Laborers,"Office Clerks, General"
+4850,120,70,7698.0,5826.184,1.3212764,"Sales Representatives, Wholesale and Manufacturing",Financial Managers
+4251,4020,64,7683.0,2793.812,2.750006,Landscaping and Groundskeeping Workers,Cooks
+8140,2310,66,7683.0,9356.414,0.8211479,"Welding, Soldering, and Brazing Workers",Elementary and Middle School Teachers
+4220,5000,74,7675.0,6629.7793,1.1576555,Janitors and Building Cleaners,First-Line Supervisors of Office and Administrative Support Workers
+4700,630,74,7661.0,8287.468,0.92440784,First-Line Supervisors of Retail Sales Workers,Human Resources Workers
+705,5740,83,7657.0,8521.824,0.89851654,Project Management Specialists,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+4760,5400,67,7655.0,6397.366,1.1965861,Retail Salespersons,Receptionists and Information Clerks
+1021,735,69,7644.0,3970.91,1.9249996,Software Developers,Market Research Analysts and Marketing Specialists
+850,3255,77,7628.0,8567.163,0.89037645,Personal Financial Advisors,Registered Nurses
+2310,2002,64,7628.0,1750.1051,4.3585954,Elementary and Middle School Teachers,"Educational, Guidance, and Career Counselors and Advisors"
+1530,1530,87,7626.0,499.94348,15.253724,Other Engineers,Other Engineers
+4700,2320,72,7612.0,8674.055,0.8775596,First-Line Supervisors of Retail Sales Workers,Secondary School Teachers
+310,3255,67,7606.0,10103.536,0.75280577,Food Service Managers,Registered Nurses
+10,4920,87,7605.0,4870.143,1.5615557,Chief Executives and Legislators,Real Estate Brokers and Sales Agents
+4020,3603,46,7602.0,2985.5417,2.5462716,Cooks,Nursing Assistants
+440,4220,63,7582.0,15369.209,0.493324,Other Managers,Janitors and Building Cleaners
+440,410,78,7575.0,7051.462,1.0742453,Other Managers,"Property, Real Estate, and Community Association Managers"
+440,3603,79,7565.0,17199.088,0.4398489,Other Managers,Nursing Assistants
+4220,2300,76,7524.0,6231.8906,1.2073382,Janitors and Building Cleaners,Preschool and Kindergarten Teachers
+4710,800,69,7522.0,5448.374,1.3805953,First-Line Supervisors of Non-Retail Sales Workers,Accountants and Auditors
+6260,8990,48,7519.0,2784.1467,2.7006478,Construction Laborers,"Miscellaneous Production Workers, Including Equipment Operators and Tenders"
+7200,5400,64,7507.0,4211.431,1.7825295,Automotive Service Technicians and Mechanics,Receptionists and Information Clerks
+7200,3603,56,7505.0,3834.1182,1.9574254,Automotive Service Technicians and Mechanics,Nursing Assistants
+440,4600,78,7491.0,13003.055,0.5760954,Other Managers,Childcare Workers
+6355,4510,63,7486.0,4457.1797,1.6795374,Electricians,"Hairdressers, Hairstylists, and Cosmetologists"
+2310,2300,67,7480.0,4200.859,1.7805883,Elementary and Middle School Teachers,Preschool and Kindergarten Teachers
+440,136,84,7480.0,6020.1704,1.2424897,Other Managers,Human Resources Managers
+9130,9121,73,7470.0,2499.2085,2.9889462,Driver/Sales Workers and Truck Drivers,"Bus Drivers, School"
+6260,4760,68,7470.0,7363.833,1.0144174,Construction Laborers,Retail Salespersons
+2100,2145,89,7467.0,2028.0295,3.681899,"Lawyers, and Judges, Magistrates, and Other Judicial Workers",Paralegals and Legal Assistants
+9130,4920,68,7454.0,11457.664,0.6505689,Driver/Sales Workers and Truck Drivers,Real Estate Brokers and Sales Agents
+2320,2330,74,7449.0,2023.1641,3.6818566,Secondary School Teachers,Special Education Teachers
+10,2205,85,7446.0,5896.2734,1.2628316,Chief Executives and Legislators,Postsecondary Teachers
+160,2310,74,7442.0,6087.945,1.2224158,"Transportation, Storage, and Distribution Managers",Elementary and Middle School Teachers
+4710,4700,64,7435.0,5688.0527,1.3071257,First-Line Supervisors of Non-Retail Sales Workers,First-Line Supervisors of Retail Sales Workers
+220,630,70,7431.0,6583.0024,1.1288162,Construction Managers,Human Resources Workers
