@@ -1,0 +1,1234 @@
+{
+  "snapshot": "2026-12-11",
+  "coverage": {
+    "applemusic_all": {
+      "storefronts": 49,
+      "slots": 4900,
+      "distinct_tracks": 2855
+    },
+    "itunes_all": {
+      "storefronts": 48,
+      "slots": 4371,
+      "distinct_tracks": 3395
+    },
+    "itunes_country": {
+      "storefronts": 37,
+      "slots": 3486,
+      "distinct_tracks": 2254
+    },
+    "itunes_dance": {
+      "storefronts": 48,
+      "slots": 4428,
+      "distinct_tracks": 3364
+    },
+    "itunes_hiphop": {
+      "storefronts": 12,
+      "slots": 2060,
+      "distinct_tracks": 1665
+    },
+    "itunes_pop": {
+      "storefronts": 48,
+      "slots": 4479,
+      "distinct_tracks": 3365
+    }
+  },
+  "genres": {
+    "applemusic_all": {
+      "mean_overlap": 0.0997,
+      "median_overlap": 0.04,
+      "mean_jaccard": 0.0586,
+      "mean_overlap_same_region": 0.2244,
+      "mean_overlap_diff_region": 0.0851,
+      "mean_overlap_same_language": 0.2576,
+      "mean_overlap_diff_language": 0.0884,
+      "pairs_zero_shared": 187,
+      "pairs_total": 1176
+    },
+    "itunes_all": {
+      "mean_overlap": 0.0412,
+      "median_overlap": 0.0233,
+      "mean_jaccard": 0.0212,
+      "mean_overlap_same_region": 0.081,
+      "mean_overlap_diff_region": 0.0365,
+      "mean_overlap_same_language": 0.0831,
+      "mean_overlap_diff_language": 0.0381,
+      "pairs_zero_shared": 146,
+      "pairs_total": 1128
+    },
+    "itunes_country": {
+      "mean_overlap": 0.0787,
+      "median_overlap": 0.0667,
+      "mean_jaccard": 0.0373,
+      "mean_overlap_same_region": 0.1072,
+      "mean_overlap_diff_region": 0.0744,
+      "mean_overlap_same_language": 0.1027,
+      "mean_overlap_diff_language": 0.0763,
+      "pairs_zero_shared": 23,
+      "pairs_total": 666
+    },
+    "itunes_dance": {
+      "mean_overlap": 0.0368,
+      "median_overlap": 0.0316,
+      "mean_jaccard": 0.0182,
+      "mean_overlap_same_region": 0.0547,
+      "mean_overlap_diff_region": 0.0347,
+      "mean_overlap_same_language": 0.0696,
+      "mean_overlap_diff_language": 0.0344,
+      "pairs_zero_shared": 103,
+      "pairs_total": 1128
+    },
+    "itunes_hiphop": {
+      "mean_overlap": 0.0263,
+      "median_overlap": 0.0196,
+      "mean_jaccard": 0.0125,
+      "mean_overlap_same_region": 0.0354,
+      "mean_overlap_diff_region": 0.0241,
+      "mean_overlap_same_language": NaN,
+      "mean_overlap_diff_language": 0.0263,
+      "pairs_zero_shared": 20,
+      "pairs_total": 66
+    },
+    "itunes_pop": {
+      "mean_overlap": 0.0438,
+      "median_overlap": 0.0326,
+      "mean_jaccard": 0.0222,
+      "mean_overlap_same_region": 0.0702,
+      "mean_overlap_diff_region": 0.0407,
+      "mean_overlap_same_language": 0.0944,
+      "mean_overlap_diff_language": 0.0401,
+      "pairs_zero_shared": 51,
+      "pairs_total": 1128
+    }
+  },
+  "dance_reach": {
+    "tracks_in_1_country_share": 0.8674,
+    "tracks_in_10plus": 19,
+    "tracks_in_20plus": 2,
+    "max_countries": 31,
+    "top10": [
+      {
+        "title": "BAD TIMES",
+        "artist": "Imael Angel & Cali Bee",
+        "n_countries": 31
+      },
+      {
+        "title": "BAD TIMES (Long Version)",
+        "artist": "Imael Angel & Cali Bee",
+        "n_countries": 24
+      },
+      {
+        "title": "The Nights",
+        "artist": "Avicii",
+        "n_countries": 19
+      },
+      {
+        "title": "My life, My rules",
+        "artist": "DjElynzoo",
+        "n_countries": 18
+      },
+      {
+        "title": "Why Don't You Spend the Night",
+        "artist": "Voltage X",
+        "n_countries": 14
+      },
+      {
+        "title": "Something Just Like This",
+        "artist": "The Chainsmokers & Coldplay",
+        "n_countries": 13
+      },
+      {
+        "title": "One More Time",
+        "artist": "Daft Punk",
+        "n_countries": 13
+      },
+      {
+        "title": "Talk To You (feat. 54 Ultra)",
+        "artist": "ANOTR",
+        "n_countries": 13
+      },
+      {
+        "title": "Titanium (feat. Sia)",
+        "artist": "David Guetta",
+        "n_countries": 13
+      },
+      {
+        "title": "Headlights (feat. KIDDO)",
+        "artist": "Alok & Alan Walker",
+        "n_countries": 12
+      }
+    ]
+  },
+  "dance_countries": {
+    "most_local": [
+      {
+        "name": "Israel",
+        "local_only_share": 0.878,
+        "mean_overlap_others": 0.014
+      },
+      {
+        "name": "South Africa",
+        "local_only_share": 0.838,
+        "mean_overlap_others": 0.021
+      },
+      {
+        "name": "Colombia",
+        "local_only_share": 0.814,
+        "mean_overlap_others": 0.016
+      },
+      {
+        "name": "Finland",
+        "local_only_share": 0.808,
+        "mean_overlap_others": 0.011
+      },
+      {
+        "name": "Hong Kong",
+        "local_only_share": 0.781,
+        "mean_overlap_others": 0.03
+      },
+      {
+        "name": "Greece",
+        "local_only_share": 0.755,
+        "mean_overlap_others": 0.034
+      },
+      {
+        "name": "Singapore",
+        "local_only_share": 0.755,
+        "mean_overlap_others": 0.035
+      },
+      {
+        "name": "UAE",
+        "local_only_share": 0.75,
+        "mean_overlap_others": 0.03
+      }
+    ],
+    "most_global": [
+      {
+        "name": "Saudi Arabia",
+        "local_only_share": 0.536,
+        "mean_overlap_others": 0.046
+      },
+      {
+        "name": "Netherlands",
+        "local_only_share": 0.522,
+        "mean_overlap_others": 0.047
+      },
+      {
+        "name": "Germany",
+        "local_only_share": 0.43,
+        "mean_overlap_others": 0.06
+      },
+      {
+        "name": "Australia",
+        "local_only_share": 0.424,
+        "mean_overlap_others": 0.065
+      },
+      {
+        "name": "Kenya",
+        "local_only_share": 0.417,
+        "mean_overlap_others": 0.061
+      },
+      {
+        "name": "United Kingdom",
+        "local_only_share": 0.379,
+        "mean_overlap_others": 0.064
+      },
+      {
+        "name": "Canada",
+        "local_only_share": 0.376,
+        "mean_overlap_others": 0.073
+      },
+      {
+        "name": "United States",
+        "local_only_share": 0.308,
+        "mean_overlap_others": 0.085
+      }
+    ]
+  },
+  "canada_us": {
+    "itunes_dance": {
+      "shared": 29,
+      "overlap": 0.319,
+      "ca_closest": [
+        {
+          "other": "us",
+          "shared": 29,
+          "overlap": 0.319
+        },
+        {
+          "other": "gb",
+          "shared": 19,
+          "overlap": 0.204
+        },
+        {
+          "other": "au",
+          "shared": 13,
+          "overlap": 0.141
+        },
+        {
+          "other": "de",
+          "shared": 12,
+          "overlap": 0.129
+        },
+        {
+          "other": "be",
+          "shared": 10,
+          "overlap": 0.108
+        },
+        {
+          "other": "nl",
+          "shared": 9,
+          "overlap": 0.098
+        }
+      ],
+      "us_closest": [
+        {
+          "other": "ca",
+          "shared": 29,
+          "overlap": 0.319
+        },
+        {
+          "other": "au",
+          "shared": 22,
+          "overlap": 0.242
+        },
+        {
+          "other": "gb",
+          "shared": 20,
+          "overlap": 0.22
+        },
+        {
+          "other": "de",
+          "shared": 18,
+          "overlap": 0.198
+        },
+        {
+          "other": "ch",
+          "shared": 11,
+          "overlap": 0.121
+        },
+        {
+          "other": "nz",
+          "shared": 11,
+          "overlap": 0.121
+        }
+      ]
+    },
+    "itunes_pop": {
+      "shared": 36,
+      "overlap": 0.409,
+      "ca_closest": [
+        {
+          "other": "us",
+          "shared": 36,
+          "overlap": 0.409
+        },
+        {
+          "other": "gb",
+          "shared": 31,
+          "overlap": 0.348
+        },
+        {
+          "other": "au",
+          "shared": 27,
+          "overlap": 0.31
+        },
+        {
+          "other": "de",
+          "shared": 24,
+          "overlap": 0.273
+        },
+        {
+          "other": "at",
+          "shared": 15,
+          "overlap": 0.169
+        },
+        {
+          "other": "ie",
+          "shared": 14,
+          "overlap": 0.157
+        }
+      ],
+      "us_closest": [
+        {
+          "other": "ca",
+          "shared": 36,
+          "overlap": 0.409
+        },
+        {
+          "other": "gb",
+          "shared": 30,
+          "overlap": 0.341
+        },
+        {
+          "other": "au",
+          "shared": 27,
+          "overlap": 0.31
+        },
+        {
+          "other": "de",
+          "shared": 21,
+          "overlap": 0.239
+        },
+        {
+          "other": "mx",
+          "shared": 16,
+          "overlap": 0.182
+        },
+        {
+          "other": "at",
+          "shared": 13,
+          "overlap": 0.148
+        }
+      ]
+    },
+    "itunes_all": {
+      "shared": 42,
+      "overlap": 0.472,
+      "ca_closest": [
+        {
+          "other": "us",
+          "shared": 42,
+          "overlap": 0.472
+        },
+        {
+          "other": "au",
+          "shared": 33,
+          "overlap": 0.393
+        },
+        {
+          "other": "gb",
+          "shared": 33,
+          "overlap": 0.371
+        },
+        {
+          "other": "de",
+          "shared": 29,
+          "overlap": 0.326
+        },
+        {
+          "other": "ch",
+          "shared": 20,
+          "overlap": 0.225
+        },
+        {
+          "other": "nz",
+          "shared": 19,
+          "overlap": 0.216
+        }
+      ],
+      "us_closest": [
+        {
+          "other": "ca",
+          "shared": 42,
+          "overlap": 0.472
+        },
+        {
+          "other": "au",
+          "shared": 27,
+          "overlap": 0.321
+        },
+        {
+          "other": "gb",
+          "shared": 27,
+          "overlap": 0.303
+        },
+        {
+          "other": "de",
+          "shared": 22,
+          "overlap": 0.247
+        },
+        {
+          "other": "ch",
+          "shared": 17,
+          "overlap": 0.191
+        },
+        {
+          "other": "nl",
+          "shared": 17,
+          "overlap": 0.191
+        }
+      ]
+    },
+    "applemusic_all": {
+      "shared": 51,
+      "overlap": 0.51,
+      "ca_closest": [
+        {
+          "other": "us",
+          "shared": 51,
+          "overlap": 0.51
+        },
+        {
+          "other": "nl",
+          "shared": 42,
+          "overlap": 0.42
+        },
+        {
+          "other": "ie",
+          "shared": 40,
+          "overlap": 0.4
+        },
+        {
+          "other": "gb",
+          "shared": 39,
+          "overlap": 0.39
+        },
+        {
+          "other": "nz",
+          "shared": 38,
+          "overlap": 0.38
+        },
+        {
+          "other": "au",
+          "shared": 37,
+          "overlap": 0.37
+        }
+      ],
+      "us_closest": [
+        {
+          "other": "ca",
+          "shared": 51,
+          "overlap": 0.51
+        },
+        {
+          "other": "ch",
+          "shared": 36,
+          "overlap": 0.36
+        },
+        {
+          "other": "pl",
+          "shared": 36,
+          "overlap": 0.36
+        },
+        {
+          "other": "se",
+          "shared": 34,
+          "overlap": 0.34
+        },
+        {
+          "other": "ae",
+          "shared": 33,
+          "overlap": 0.33
+        },
+        {
+          "other": "nz",
+          "shared": 33,
+          "overlap": 0.33
+        }
+      ]
+    }
+  },
+  "dance_blocs_k6": [
+    [
+      "UAE",
+      "Argentina",
+      "Austria",
+      "Australia",
+      "Belgium",
+      "Brazil",
+      "Canada",
+      "Switzerland",
+      "Czechia",
+      "Germany",
+      "Denmark",
+      "Egypt",
+      "Spain",
+      "France",
+      "United Kingdom",
+      "Greece",
+      "Hong Kong",
+      "Hungary",
+      "Indonesia",
+      "Ireland",
+      "India",
+      "Italy",
+      "Japan",
+      "Kenya",
+      "Mexico",
+      "Malaysia",
+      "Nigeria",
+      "Netherlands",
+      "Norway",
+      "New Zealand",
+      "Peru",
+      "Philippines",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Saudi Arabia",
+      "Sweden",
+      "Singapore",
+      "Turkey",
+      "Taiwan",
+      "United States",
+      "Vietnam"
+    ],
+    [
+      "Chile",
+      "South Africa"
+    ],
+    [
+      "Colombia"
+    ],
+    [
+      "Finland"
+    ],
+    [
+      "Israel"
+    ],
+    [
+      "Thailand"
+    ]
+  ],
+  "age_and_markers": {
+    "applemusic_all": {
+      "median_age_days": 514.5,
+      "share_over_1yr": 0.552,
+      "share_over_5yr": 0.326,
+      "remix_share": 0.003,
+      "collab_share": 0.228
+    },
+    "itunes_all": {
+      "median_age_days": 2331.0,
+      "share_over_1yr": 0.613,
+      "share_over_5yr": 0.498,
+      "remix_share": 0.016,
+      "collab_share": 0.177
+    },
+    "itunes_country": {
+      "median_age_days": 2576.0,
+      "share_over_1yr": 0.655,
+      "share_over_5yr": 0.52,
+      "remix_share": 0.01,
+      "collab_share": 0.087
+    },
+    "itunes_dance": {
+      "median_age_days": 1379.0,
+      "share_over_1yr": 0.641,
+      "share_over_5yr": 0.435,
+      "remix_share": 0.117,
+      "collab_share": 0.311
+    },
+    "itunes_hiphop": {
+      "median_age_days": 2198.5,
+      "share_over_1yr": 0.733,
+      "share_over_5yr": 0.513,
+      "remix_share": 0.018,
+      "collab_share": 0.2
+    },
+    "itunes_pop": {
+      "median_age_days": 3970.0,
+      "share_over_1yr": 0.706,
+      "share_over_5yr": 0.574,
+      "remix_share": 0.013,
+      "collab_share": 0.111
+    }
+  },
+  "dance_median_age_by_country": {
+    "Germany": 206,
+    "Romania": 335,
+    "South Africa": 371,
+    "Hong Kong": 693,
+    "United States": 750,
+    "Thailand": 757,
+    "United Kingdom": 805,
+    "Hungary": 850,
+    "Italy": 875,
+    "Belgium": 911,
+    "Taiwan": 969,
+    "Greece": 989,
+    "Malaysia": 1022,
+    "Portugal": 1050,
+    "Austria": 1080,
+    "Turkey": 1092,
+    "Czechia": 1139,
+    "India": 1141,
+    "Poland": 1148,
+    "Israel": 1155,
+    "Colombia": 1165,
+    "Chile": 1211,
+    "Canada": 1233,
+    "UAE": 1260,
+    "Indonesia": 1267,
+    "Brazil": 1499,
+    "Norway": 1585,
+    "Switzerland": 1617,
+    "Singapore": 1770,
+    "New Zealand": 1772,
+    "Egypt": 2030,
+    "Vietnam": 2184,
+    "Sweden": 2247,
+    "Finland": 2265,
+    "Netherlands": 2338,
+    "Philippines": 2401,
+    "Saudi Arabia": 2436,
+    "Nigeria": 2583,
+    "France": 2587,
+    "Mexico": 2751,
+    "Japan": 2992,
+    "Ireland": 3181,
+    "Australia": 3468,
+    "Spain": 3938,
+    "Kenya": 4165,
+    "Denmark": 4357,
+    "Peru": 4370,
+    "Argentina": 4653
+  },
+  "dance_top_artists": [
+    {
+      "artist": "David Guetta",
+      "slots": 69,
+      "countries": 30,
+      "tracks": 31
+    },
+    {
+      "artist": "Avicii",
+      "slots": 60,
+      "countries": 32,
+      "tracks": 15
+    },
+    {
+      "artist": "Imael Angel & Cali Bee",
+      "slots": 55,
+      "countries": 36,
+      "tracks": 2
+    },
+    {
+      "artist": "Calvin Harris",
+      "slots": 47,
+      "countries": 19,
+      "tracks": 24
+    },
+    {
+      "artist": "Daft Punk",
+      "slots": 40,
+      "countries": 26,
+      "tracks": 13
+    },
+    {
+      "artist": "DjElynzoo",
+      "slots": 33,
+      "countries": 19,
+      "tracks": 10
+    },
+    {
+      "artist": "Clean Bandit",
+      "slots": 30,
+      "countries": 17,
+      "tracks": 8
+    },
+    {
+      "artist": "Alan Walker",
+      "slots": 30,
+      "countries": 19,
+      "tracks": 10
+    },
+    {
+      "artist": "The Chainsmokers",
+      "slots": 28,
+      "countries": 17,
+      "tracks": 10
+    },
+    {
+      "artist": "Snap!",
+      "slots": 20,
+      "countries": 16,
+      "tracks": 8
+    },
+    {
+      "artist": "Kimo Sounds",
+      "slots": 19,
+      "countries": 11,
+      "tracks": 11
+    },
+    {
+      "artist": "Martin Garrix",
+      "slots": 18,
+      "countries": 13,
+      "tracks": 6
+    }
+  ],
+  "pair_model_dance": {
+    "n_pairs": 1128,
+    "r2": 0.097,
+    "coefs": {
+      "same_region": {
+        "beta": 0.0181,
+        "ci95": [
+          0.01,
+          0.0276
+        ]
+      },
+      "same_language": {
+        "beta": 0.0105,
+        "ci95": [
+          -0.0099,
+          0.0341
+        ]
+      },
+      "both_english": {
+        "beta": 0.0295,
+        "ci95": [
+          0.0004,
+          0.0595
+        ]
+      }
+    },
+    "intercept": 0.0327
+  },
+  "common_storefronts": {
+    "n": 37,
+    "codes": [
+      "ae",
+      "at",
+      "au",
+      "be",
+      "br",
+      "ca",
+      "ch",
+      "cz",
+      "de",
+      "dk",
+      "es",
+      "fr",
+      "gb",
+      "hu",
+      "id",
+      "ie",
+      "in",
+      "it",
+      "jp",
+      "ke",
+      "mx",
+      "my",
+      "ng",
+      "nl",
+      "no",
+      "nz",
+      "ph",
+      "pl",
+      "pt",
+      "se",
+      "sg",
+      "th",
+      "tr",
+      "tw",
+      "us",
+      "vn",
+      "za"
+    ]
+  },
+  "genre_overlap_common_set": {
+    "itunes_dance": {
+      "mean": 0.0418,
+      "median": 0.0333
+    },
+    "itunes_pop": {
+      "mean": 0.0546,
+      "median": 0.043
+    },
+    "itunes_country": {
+      "mean": 0.0787,
+      "median": 0.0667
+    },
+    "itunes_all": {
+      "mean": 0.0544,
+      "median": 0.0349
+    },
+    "applemusic_all": {
+      "mean": 0.1312,
+      "median": 0.06
+    },
+    "itunes_hiphop_own_set": {
+      "mean": 0.0258,
+      "median": 0.0222,
+      "storefronts": 43
+    }
+  },
+  "dance_components_5pct": {
+    "core": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Brazil",
+      "Canada",
+      "Chile",
+      "Colombia",
+      "Czechia",
+      "Denmark",
+      "Egypt",
+      "France",
+      "Germany",
+      "Greece",
+      "Hong Kong",
+      "Hungary",
+      "India",
+      "Indonesia",
+      "Ireland",
+      "Italy",
+      "Japan",
+      "Kenya",
+      "Malaysia",
+      "Mexico",
+      "Netherlands",
+      "New Zealand",
+      "Nigeria",
+      "Norway",
+      "Peru",
+      "Philippines",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Saudi Arabia",
+      "Singapore",
+      "South Africa",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "Taiwan",
+      "Thailand",
+      "Turkey",
+      "UAE",
+      "United Kingdom",
+      "United States",
+      "Vietnam"
+    ],
+    "core_size": 46,
+    "isolates": [
+      "Israel",
+      "Finland"
+    ],
+    "other_components": []
+  },
+  "dance_components_10pct": {
+    "core": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Canada",
+      "Denmark",
+      "Egypt",
+      "Germany",
+      "India",
+      "Italy",
+      "Kenya",
+      "Malaysia",
+      "Netherlands",
+      "New Zealand",
+      "Nigeria",
+      "Peru",
+      "Poland",
+      "Saudi Arabia",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "United States",
+      "Vietnam"
+    ],
+    "core_size": 23,
+    "isolates": [
+      "Israel",
+      "South Africa",
+      "Colombia",
+      "Finland",
+      "Hong Kong",
+      "Greece",
+      "Singapore",
+      "UAE",
+      "Brazil",
+      "Turkey",
+      "Romania",
+      "Czechia",
+      "Chile",
+      "Indonesia",
+      "Mexico",
+      "Hungary",
+      "Japan",
+      "Ireland",
+      "Philippines",
+      "Thailand",
+      "Norway",
+      "Portugal",
+      "France",
+      "Taiwan",
+      "Sweden"
+    ],
+    "other_components": []
+  },
+  "closest_partners": {
+    "Israel": {
+      "closest": "United States",
+      "overlap": 0.044
+    },
+    "South Africa": {
+      "closest": "United Kingdom",
+      "overlap": 0.063
+    },
+    "Colombia": {
+      "closest": "Australia",
+      "overlap": 0.076
+    },
+    "Finland": {
+      "closest": "Canada",
+      "overlap": 0.043
+    },
+    "Hong Kong": {
+      "closest": "Australia",
+      "overlap": 0.065
+    },
+    "Greece": {
+      "closest": "United States",
+      "overlap": 0.099
+    },
+    "Singapore": {
+      "closest": "United States",
+      "overlap": 0.099
+    },
+    "UAE": {
+      "closest": "United Kingdom",
+      "overlap": 0.074
+    },
+    "Brazil": {
+      "closest": "Spain",
+      "overlap": 0.074
+    },
+    "Turkey": {
+      "closest": "United States",
+      "overlap": 0.099
+    },
+    "Vietnam": {
+      "closest": "Kenya",
+      "overlap": 0.117
+    },
+    "Romania": {
+      "closest": "United Kingdom",
+      "overlap": 0.089
+    },
+    "Czechia": {
+      "closest": "Poland",
+      "overlap": 0.078
+    },
+    "India": {
+      "closest": "Kenya",
+      "overlap": 0.133
+    },
+    "Chile": {
+      "closest": "Denmark",
+      "overlap": 0.056
+    },
+    "Indonesia": {
+      "closest": "Kenya",
+      "overlap": 0.067
+    },
+    "Mexico": {
+      "closest": "United States",
+      "overlap": 0.099
+    },
+    "Switzerland": {
+      "closest": "Germany",
+      "overlap": 0.129
+    },
+    "Hungary": {
+      "closest": "Romania",
+      "overlap": 0.067
+    },
+    "Japan": {
+      "closest": "United States",
+      "overlap": 0.088
+    },
+    "Ireland": {
+      "closest": "United States",
+      "overlap": 0.088
+    },
+    "Philippines": {
+      "closest": "United States",
+      "overlap": 0.088
+    },
+    "Thailand": {
+      "closest": "Kenya",
+      "overlap": 0.067
+    },
+    "Italy": {
+      "closest": "United Kingdom",
+      "overlap": 0.116
+    },
+    "Norway": {
+      "closest": "United States",
+      "overlap": 0.077
+    },
+    "New Zealand": {
+      "closest": "United States",
+      "overlap": 0.121
+    },
+    "Denmark": {
+      "closest": "United Kingdom",
+      "overlap": 0.112
+    },
+    "Portugal": {
+      "closest": "Netherlands",
+      "overlap": 0.087
+    },
+    "Belgium": {
+      "closest": "Canada",
+      "overlap": 0.108
+    },
+    "France": {
+      "closest": "Canada",
+      "overlap": 0.086
+    },
+    "Egypt": {
+      "closest": "Saudi Arabia",
+      "overlap": 0.229
+    },
+    "Taiwan": {
+      "closest": "United States",
+      "overlap": 0.077
+    },
+    "Spain": {
+      "closest": "Kenya",
+      "overlap": 0.1
+    },
+    "Peru": {
+      "closest": "Kenya",
+      "overlap": 0.183
+    },
+    "Sweden": {
+      "closest": "Netherlands",
+      "overlap": 0.098
+    },
+    "Poland": {
+      "closest": "United States",
+      "overlap": 0.11
+    },
+    "Nigeria": {
+      "closest": "Kenya",
+      "overlap": 0.367
+    },
+    "Malaysia": {
+      "closest": "Australia",
+      "overlap": 0.12
+    },
+    "Argentina": {
+      "closest": "Peru",
+      "overlap": 0.147
+    },
+    "Austria": {
+      "closest": "Germany",
+      "overlap": 0.151
+    },
+    "Saudi Arabia": {
+      "closest": "Kenya",
+      "overlap": 0.267
+    },
+    "Netherlands": {
+      "closest": "United Kingdom",
+      "overlap": 0.12
+    },
+    "Germany": {
+      "closest": "United States",
+      "overlap": 0.198
+    },
+    "Australia": {
+      "closest": "United States",
+      "overlap": 0.242
+    },
+    "Kenya": {
+      "closest": "Nigeria",
+      "overlap": 0.367
+    },
+    "United Kingdom": {
+      "closest": "United States",
+      "overlap": 0.22
+    },
+    "Canada": {
+      "closest": "United States",
+      "overlap": 0.319
+    },
+    "United States": {
+      "closest": "Canada",
+      "overlap": 0.319
+    }
+  },
+  "asia_dance": {
+    "Japan": {
+      "local_only_share": 0.711,
+      "mean_overlap_others": 0.027,
+      "overlap_with_us": 0.088,
+      "closest": "United States"
+    },
+    "Taiwan": {
+      "local_only_share": 0.649,
+      "mean_overlap_others": 0.029,
+      "overlap_with_us": 0.077,
+      "closest": "United States"
+    },
+    "Hong Kong": {
+      "local_only_share": 0.781,
+      "mean_overlap_others": 0.03,
+      "overlap_with_us": 0.055,
+      "closest": "Australia"
+    },
+    "Singapore": {
+      "local_only_share": 0.755,
+      "mean_overlap_others": 0.035,
+      "overlap_with_us": 0.099,
+      "closest": "United States"
+    },
+    "Malaysia": {
+      "local_only_share": 0.591,
+      "mean_overlap_others": 0.04,
+      "overlap_with_us": 0.077,
+      "closest": "Australia"
+    },
+    "Indonesia": {
+      "local_only_share": 0.724,
+      "mean_overlap_others": 0.024,
+      "overlap_with_us": 0.044,
+      "closest": "Kenya"
+    },
+    "Philippines": {
+      "local_only_share": 0.707,
+      "mean_overlap_others": 0.034,
+      "overlap_with_us": 0.088,
+      "closest": "United States"
+    },
+    "Thailand": {
+      "local_only_share": 0.688,
+      "mean_overlap_others": 0.019,
+      "overlap_with_us": 0.044,
+      "closest": "Kenya"
+    },
+    "Vietnam": {
+      "local_only_share": 0.737,
+      "mean_overlap_others": 0.029,
+      "overlap_with_us": 0.033,
+      "closest": "Kenya"
+    },
+    "India": {
+      "local_only_share": 0.732,
+      "mean_overlap_others": 0.038,
+      "overlap_with_us": 0.044,
+      "closest": "Kenya"
+    }
+  },
+  "dance_catalog": {
+    "share_slots_over_5yr": 0.435,
+    "share_slots_over_10yr": 0.334,
+    "share_slots_under_90d": 0.139,
+    "median_age_years": 3.78,
+    "itunes_pop": {
+      "median_age_years": 10.87,
+      "share_slots_over_5yr": 0.574
+    },
+    "itunes_country": {
+      "median_age_years": 7.05,
+      "share_slots_over_5yr": 0.52
+    },
+    "itunes_all": {
+      "median_age_years": 6.38,
+      "share_slots_over_5yr": 0.498
+    }
+  }
+}
