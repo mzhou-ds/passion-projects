@@ -1,0 +1,264 @@
+{
+  "xg_shots": 222680,
+  "xg_goal_rate": 0.0657131309502425,
+  "xg_mean_pred": 0.06604585250346985,
+  "n_icing_5v5": 20680,
+  "n_freeze_5v5": 37415,
+  "n_other_5v5": 17734,
+  "n_icings_total": 22383,
+  "games": 2624,
+  "icings_per_game": 8.530106707317072,
+  "raw_goalie_freeze_n": 37415.0,
+  "raw_goalie_freeze_xg_against": 0.047446186807489514,
+  "raw_goalie_freeze_xg_for": 0.03552886031088606,
+  "raw_goalie_freeze_xg_net": 0.011917326496603452,
+  "raw_goalie_freeze_xg_net_30": 0.011211405561265316,
+  "raw_goalie_freeze_pre_xg_net": 0.06465209653252155,
+  "raw_goalie_freeze_att_against": 0.8001603634905786,
+  "raw_goalie_freeze_att_for": 1.1995723640251237,
+  "raw_goalie_freeze_goals_against": 0.03477215020713618,
+  "raw_goalie_freeze_goals_for": 0.043859414673259385,
+  "raw_goalie_freeze_fo_win": 0.5259655218495256,
+  "raw_goalie_freeze_exit_med": 23.0,
+  "raw_goalie_freeze_repeat_icing": 0.13978350928771882,
+  "raw_icing_n": 20680.0,
+  "raw_icing_xg_against": 0.053206583184814714,
+  "raw_icing_xg_for": 0.033027320439580884,
+  "raw_icing_xg_net": 0.02017926274523383,
+  "raw_icing_xg_net_30": 0.01939314211630892,
+  "raw_icing_pre_xg_net": 0.01599809473160544,
+  "raw_icing_att_against": 0.731963249516441,
+  "raw_icing_att_for": 1.3194874274661508,
+  "raw_icing_goals_against": 0.03331721470019342,
+  "raw_icing_goals_for": 0.04782398452611219,
+  "raw_icing_fo_win": 0.4678916827852998,
+  "raw_icing_exit_med": 26.0,
+  "raw_icing_repeat_icing": 0.14956479690522242,
+  "raw_other_stoppage_n": 17734.0,
+  "raw_other_stoppage_xg_against": 0.046441336201607196,
+  "raw_other_stoppage_xg_for": 0.03538704710136901,
+  "raw_other_stoppage_xg_net": 0.011054289100238179,
+  "raw_other_stoppage_xg_net_30": 0.010849808201453268,
+  "raw_other_stoppage_pre_xg_net": 0.02991261607210776,
+  "raw_other_stoppage_att_against": 0.7962670576294124,
+  "raw_other_stoppage_att_for": 1.1819104544941919,
+  "raw_other_stoppage_goals_against": 0.032367204240442086,
+  "raw_other_stoppage_goals_for": 0.04505469719183489,
+  "raw_other_stoppage_fo_win": 0.520638321867599,
+  "raw_other_stoppage_exit_med": 22.0,
+  "raw_other_stoppage_repeat_icing": 0.1376452013082215,
+  "adj_xg_against_60_icing": {
+    "coef": 0.005742422171323286,
+    "ci_lo": 0.0043258221408881406,
+    "ci_hi": 0.00722480150059509
+  },
+  "adj_xg_against_60_other": {
+    "coef": -0.0009151609276231105,
+    "ci_lo": -0.0022829733876540055,
+    "ci_hi": 0.00046231818526688866
+  },
+  "adj_xg_for_60_icing": {
+    "coef": -0.0026414856628937723,
+    "ci_lo": -0.0038940443826832884,
+    "ci_hi": -0.0014779526196998338
+  },
+  "adj_xg_for_60_other": {
+    "coef": -0.00015453779429562277,
+    "ci_lo": -0.0015530388935322754,
+    "ci_hi": 0.001071134767281787
+  },
+  "adj_xg_net_against_60_icing": {
+    "coef": 0.008383907834217223,
+    "ci_lo": 0.006354630630392953,
+    "ci_hi": 0.01043429313955584
+  },
+  "adj_xg_net_against_60_other": {
+    "coef": -0.0007606231333275995,
+    "ci_lo": -0.0030263095688635214,
+    "ci_hi": 0.001353006025283786
+  },
+  "adj_xg_net_against_30_icing": {
+    "coef": 0.008222030165852677,
+    "ci_lo": 0.006895705108931337,
+    "ci_hi": 0.00946145756233698
+  },
+  "adj_xg_net_against_30_other": {
+    "coef": -0.00031791400449371826,
+    "ci_lo": -0.0018349657043631124,
+    "ci_hi": 0.0010504239012478237
+  },
+  "adj_goals_against_icing": {
+    "coef": -0.0014949251010340843,
+    "ci_lo": -0.0045958854370823105,
+    "ci_hi": 0.0016203900624411237
+  },
+  "adj_goals_against_other": {
+    "coef": -0.0024887769307351437,
+    "ci_lo": -0.005658467010855987,
+    "ci_hi": 0.0008354993462675616
+  },
+  "adj_goals_for_icing": {
+    "coef": 0.0040687217666597495,
+    "ci_lo": 0.0006400132023788478,
+    "ci_hi": 0.007824043954479748
+  },
+  "adj_goals_for_other": {
+    "coef": 0.0013420681621432724,
+    "ci_lo": -0.0026061001263013466,
+    "ci_hi": 0.005063017248366075
+  },
+  "adj_att_against_icing": {
+    "coef": -0.06949772773941795,
+    "ci_lo": -0.08714002065570643,
+    "ci_hi": -0.05308239540099431
+  },
+  "adj_att_against_other": {
+    "coef": -0.002463531387309861,
+    "ci_lo": -0.021865312659443453,
+    "ci_hi": 0.016452366644706184
+  },
+  "adj_att_for_icing": {
+    "coef": 0.12113924308606523,
+    "ci_lo": 0.09994030253986819,
+    "ci_hi": 0.14353071959666944
+  },
+  "adj_att_for_other": {
+    "coef": -0.015109193872187685,
+    "ci_lo": -0.03380759553515526,
+    "ci_hi": 0.008652996171433707
+  },
+  "adj_def_won_faceoff_icing": {
+    "coef": -0.059553334054321165,
+    "ci_lo": -0.06754334764913633,
+    "ci_hi": -0.050929463811005195
+  },
+  "adj_def_won_faceoff_other": {
+    "coef": -0.006351276942463145,
+    "ci_lo": -0.014428298247615401,
+    "ci_hi": 0.002612764722305016
+  },
+  "adj_pre_xg_net_against_icing": {
+    "coef": -0.048545277187412174,
+    "ci_lo": -0.05063242578729977,
+    "ci_hi": -0.046152324739865296
+  },
+  "adj_pre_xg_net_against_other": {
+    "coef": -0.034624252835194096,
+    "ci_lo": -0.03705825539184948,
+    "ci_hi": -0.03244534422135632
+  },
+  "robust_tax_control_pre": 0.008342624418185124,
+  "robust_tax_20232024": 0.005742721875931169,
+  "robust_tax_20242025": 0.011118476566340017,
+  "robust_tax_excl_last5": 0.008899096464948882,
+  "robust_tax_30s_raw_diff": 0.008181736555043609,
+  "tax_net_xg": 0.008383907834217223,
+  "tax_gross_xg": 0.005742422171323286,
+  "icings_per_team_season": 349.734375,
+  "tax_xg_per_team_season": 2.932140766457564,
+  "tax_wins_per_team_season": 0.48869012774292736,
+  "tax_raw_won_fo": 0.006921931301602722,
+  "n_icing_won_fo": 9676,
+  "tax_raw_lost_fo": 0.0071832494800250606,
+  "n_icing_lost_fo": 11004,
+  "tax_raw_period2": 0.010412525573675575,
+  "n_icing_period2": 7060,
+  "tax_raw_period13": 0.007152885011596968,
+  "n_icing_period13": 13620,
+  "tax_raw_def_home": 0.00846730804023362,
+  "n_icing_def_home": 10106,
+  "tax_raw_def_away": 0.008071143414738292,
+  "n_icing_def_away": 10574,
+  "tax_raw_leading": 0.007278608674493148,
+  "n_icing_leading": 7390,
+  "tax_raw_tied": 0.00887039066356224,
+  "n_icing_tied": 7185,
+  "tax_raw_trailing": 0.008474119809213893,
+  "n_icing_trailing": 6105,
+  "shot_against_goalie_freeze_mean_xg": 0.058073772553069225,
+  "shot_against_goalie_freeze_goal_rate": 0.0531274535461921,
+  "shot_against_icing_mean_xg": 0.05918202131357403,
+  "shot_against_icing_goal_rate": 0.05217297762478485,
+  "shot_against_other_stoppage_mean_xg": 0.057828300533583905,
+  "shot_against_other_stoppage_goal_rate": 0.054767588821794694,
+  "shot_for_goalie_freeze_mean_xg": 0.06157644564257004,
+  "shot_for_goalie_freeze_goal_rate": 0.05975541967759867,
+  "shot_for_icing_mean_xg": 0.06190003504536277,
+  "shot_for_icing_goal_rate": 0.061718325176726485,
+  "shot_for_other_stoppage_mean_xg": 0.06185234509123577,
+  "shot_for_other_stoppage_goal_rate": 0.0556869702345752,
+  "icing_rate_per60": {
+    "lead": 5.056094062105683,
+    "tied": 4.108958481420131,
+    "trail": 3.601214798277277,
+    "lead1_last5": 12.204382311521652
+  },
+  "lead1_last5_goalie_freeze_n": 303,
+  "lead1_last5_goalie_freeze_xg_net": 0.020821535080749194,
+  "lead1_last5_goalie_freeze_goals_against": 0.0429042904290429,
+  "lead1_last5_goalie_freeze_exit_med": 26.0,
+  "lead1_last5_icing_n": 206,
+  "lead1_last5_icing_xg_net": 0.03171635074875114,
+  "lead1_last5_icing_goals_against": 0.03398058252427184,
+  "lead1_last5_icing_exit_med": 29.0,
+  "lead1_last5_other_stoppage_n": 152,
+  "lead1_last5_other_stoppage_xg_net": 0.02817619668264286,
+  "lead1_last5_other_stoppage_goals_against": 0.02631578947368421,
+  "lead1_last5_other_stoppage_exit_med": 25.0,
+  "lead1_last10_goalie_freeze_n": 880,
+  "lead1_last10_goalie_freeze_xg_net": 0.022591710096442126,
+  "lead1_last10_goalie_freeze_goals_against": 0.03068181818181818,
+  "lead1_last10_goalie_freeze_exit_med": 25.0,
+  "lead1_last10_icing_n": 589,
+  "lead1_last10_icing_xg_net": 0.02503853090219645,
+  "lead1_last10_icing_goals_against": 0.04074702886247878,
+  "lead1_last10_icing_exit_med": 28.0,
+  "lead1_last10_other_stoppage_n": 439,
+  "lead1_last10_other_stoppage_xg_net": 0.01390603537911332,
+  "lead1_last10_other_stoppage_goals_against": 0.022779043280182234,
+  "lead1_last10_other_stoppage_exit_med": 26.0,
+  "lead_any_last5_goalie_freeze_n": 874,
+  "lead_any_last5_goalie_freeze_xg_net": 0.019225431089592418,
+  "lead_any_last5_goalie_freeze_goals_against": 0.03546910755148741,
+  "lead_any_last5_goalie_freeze_exit_med": 23.0,
+  "lead_any_last5_icing_n": 527,
+  "lead_any_last5_icing_xg_net": 0.029989132526783452,
+  "lead_any_last5_icing_goals_against": 0.028462998102466792,
+  "lead_any_last5_icing_exit_med": 27.0,
+  "lead_any_last5_other_stoppage_n": 464,
+  "lead_any_last5_other_stoppage_xg_net": 0.024566334344142935,
+  "lead_any_last5_other_stoppage_goals_against": 0.03879310344827586,
+  "lead_any_last5_other_stoppage_exit_med": 23.0,
+  "benchmark_minor_penalty_xg": 0.21766118034349374,
+  "benchmark_minor_penalty_net_xg": 0.1969963280506205,
+  "benchmark_dz_giveaway_xg60": 0.05821507532307294,
+  "benchmark_dz_giveaway_n": 29013,
+  "corr_icing_ratio_points": -0.30553512659204957,
+  "corr_icing_ratio_xgshare": -0.2481810748827822,
+  "edm_20232024": {
+    "icings": 296.0,
+    "icing_ratio": 0.837551359997609,
+    "tax_xg_season": 2.4816367189282977,
+    "points_pct": 0.6341463414634146,
+    "xg_share": 0.565647661787241
+  },
+  "edm_20242025": {
+    "icings": 295.0,
+    "icing_ratio": 0.8385734065773222,
+    "tax_xg_season": 2.473252811094081,
+    "points_pct": 0.6158536585365854,
+    "xg_share": 0.5481586377054328
+  },
+  "team_ratio_min": {
+    "season": 20242025.0,
+    "team_ab": "WPG",
+    "icing_ratio": 0.743884257078233
+  },
+  "team_ratio_max": {
+    "season": 20232024.0,
+    "team_ab": "PIT",
+    "icing_ratio": 1.2910126289487704
+  },
+  "repeat_icing_after_icing": 0.14956479690522242,
+  "repeat_icing_after_freeze": 0.13978350928771882
+}
