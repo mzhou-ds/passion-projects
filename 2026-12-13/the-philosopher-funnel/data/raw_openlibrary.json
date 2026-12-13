@@ -1,0 +1,329 @@
+{
+ "Marcus Aurelius": {
+  "author_name": [
+   "Marcus Aurelius"
+  ],
+  "edition_count": 646,
+  "title": "Meditations",
+  "ratings_average": 4.1192055,
+  "ratings_count": 151,
+  "want_to_read_count": 2731,
+  "currently_reading_count": 273,
+  "already_read_count": 228
+ },
+ "Epictetus": {
+  "author_name": [
+   "Epictetus"
+  ],
+  "edition_count": 6,
+  "title": "The Enchiridion",
+  "ratings_average": 3.5,
+  "ratings_count": 2,
+  "want_to_read_count": 14,
+  "currently_reading_count": 0,
+  "already_read_count": 4
+ },
+ "Seneca": {
+  "author_name": [
+   "Seneca the Younger"
+  ],
+  "edition_count": 3,
+  "title": "Letters from a Stoic",
+  "ratings_average": 4.1,
+  "ratings_count": 10,
+  "want_to_read_count": 237,
+  "currently_reading_count": 11,
+  "already_read_count": 17
+ },
+ "Laozi": {
+  "author_name": [
+   "老子",
+   "Yang Peng",
+   "Jordi Fibla",
+   "James Legge"
+  ],
+  "edition_count": 715,
+  "title": "Tao te Ching",
+  "ratings_average": 4.2539682,
+  "ratings_count": 63,
+  "want_to_read_count": 927,
+  "currently_reading_count": 64,
+  "already_read_count": 91
+ },
+ "Zhuangzi": {
+  "author_name": [
+   "Zhuangzi"
+  ],
+  "edition_count": 11,
+  "title": "Zhuangzi",
+  "ratings_average": 5.0,
+  "ratings_count": 1,
+  "want_to_read_count": 10,
+  "currently_reading_count": 2,
+  "already_read_count": 1
+ },
+ "Confucius": {
+  "author_name": [
+   "Confucius"
+  ],
+  "edition_count": 11,
+  "title": "Confucian analects",
+  "ratings_average": 4.0,
+  "ratings_count": 1,
+  "want_to_read_count": 16,
+  "currently_reading_count": 1,
+  "already_read_count": 1
+ },
+ "Mencius": {
+  "author_name": [
+   "Mencius"
+  ],
+  "edition_count": 3,
+  "title": "Mencius",
+  "ratings_average": 4.0,
+  "ratings_count": 1,
+  "want_to_read_count": 2,
+  "currently_reading_count": 0,
+  "already_read_count": 1
+ },
+ "Buddha (Dhammapada)": {
+  "author_name": [
+   "Buddha"
+  ],
+  "edition_count": 7,
+  "title": "The Dhammapada",
+  "want_to_read_count": 1,
+  "currently_reading_count": 0,
+  "already_read_count": 0
+ },
+ "Ralph Waldo Emerson": {
+  "author_name": [
+   "Ralph Waldo Emerson"
+  ],
+  "edition_count": 133,
+  "title": "Essays",
+  "ratings_average": 3.5384614,
+  "ratings_count": 13,
+  "want_to_read_count": 59,
+  "currently_reading_count": 3,
+  "already_read_count": 9
+ },
+ "Henry David Thoreau": {
+  "author_name": [
+   "Henry David Thoreau"
+  ],
+  "edition_count": 1140,
+  "title": "Walden",
+  "ratings_average": 3.9736843,
+  "ratings_count": 38,
+  "want_to_read_count": 498,
+  "currently_reading_count": 50,
+  "already_read_count": 74
+ },
+ "Plato": {
+  "author_name": [
+   "Πλάτων"
+  ],
+  "edition_count": 5,
+  "title": "The republic and other works",
+  "ratings_average": 5.0,
+  "ratings_count": 1,
+  "want_to_read_count": 1,
+  "currently_reading_count": 0,
+  "already_read_count": 1
+ },
+ "Aristotle": {
+  "author_name": [
+   "Aristotle"
+  ],
+  "edition_count": 417,
+  "title": "Nicomachean Ethics",
+  "ratings_average": 3.88,
+  "ratings_count": 25,
+  "want_to_read_count": 468,
+  "currently_reading_count": 32,
+  "already_read_count": 37
+ },
+ "René Descartes": {
+  "author_name": [
+   "René Descartes"
+  ],
+  "edition_count": 1,
+  "title": "Discourse on Method and Meditations on First Philosophy, 4th Ed",
+  "ratings_average": 3.6,
+  "ratings_count": 10,
+  "want_to_read_count": 17,
+  "currently_reading_count": 0,
+  "already_read_count": 11
+ },
+ "Baruch Spinoza": {
+  "author_name": [
+   "Benedictus de Spinoza"
+  ],
+  "edition_count": 1,
+  "title": "Ethics (Penguin Classics)",
+  "ratings_average": 4.2,
+  "ratings_count": 5,
+  "want_to_read_count": 42,
+  "currently_reading_count": 4,
+  "already_read_count": 5
+ },
+ "David Hume": {
+  "author_name": [
+   "David Hume"
+  ],
+  "edition_count": 113,
+  "title": "A treatise of human nature",
+  "ratings_average": 5.0,
+  "ratings_count": 1,
+  "want_to_read_count": 40,
+  "currently_reading_count": 3,
+  "already_read_count": 6
+ },
+ "John Locke": {
+  "author_name": [
+   "John Locke"
+  ],
+  "edition_count": 1,
+  "title": "An essay concerning human understanding, 1690",
+  "ratings_average": 4.0,
+  "ratings_count": 1,
+  "want_to_read_count": 5,
+  "currently_reading_count": 0,
+  "already_read_count": 1
+ },
+ "Jean-Jacques Rousseau": {
+  "author_name": [
+   "Jean-Jacques Rousseau"
+  ],
+  "edition_count": 1,
+  "title": "The Social Contract",
+  "ratings_average": 4.0,
+  "ratings_count": 6,
+  "want_to_read_count": 33,
+  "currently_reading_count": 1,
+  "already_read_count": 7
+ },
+ "Voltaire": {
+  "author_name": [
+   "Voltaire"
+  ],
+  "edition_count": 1080,
+  "title": "Candide",
+  "ratings_average": 3.9780219,
+  "ratings_count": 91,
+  "want_to_read_count": 489,
+  "currently_reading_count": 26,
+  "already_read_count": 153
+ },
+ "Immanuel Kant": {
+  "author_name": [
+   "Immanuel Kant"
+  ],
+  "edition_count": 1,
+  "title": "Critique of Pure Reason (The Cambridge Edition of the Works of Immanuel Kant)",
+  "ratings_average": 4.0,
+  "ratings_count": 6,
+  "want_to_read_count": 53,
+  "currently_reading_count": 1,
+  "already_read_count": 10
+ },
+ "John Stuart Mill": {
+  "author_name": [
+   "John Stuart Mill"
+  ],
+  "edition_count": 465,
+  "title": "On Liberty",
+  "ratings_average": 3.9,
+  "ratings_count": 10,
+  "want_to_read_count": 166,
+  "currently_reading_count": 7,
+  "already_read_count": 16
+ },
+ "Arthur Schopenhauer": {
+  "author_name": [
+   "Arthur Schopenhauer"
+  ],
+  "edition_count": 1,
+  "title": "The world as will and representation"
+ },
+ "Søren Kierkegaard": {
+  "author_name": [
+   "Søren Kierkegaard",
+   "Walter Lowrie",
+   "Gordon Marino"
+  ],
+  "edition_count": 12,
+  "title": "Fear and trembling, and, The sickness into death",
+  "ratings_average": 3.0,
+  "ratings_count": 1,
+  "want_to_read_count": 4,
+  "currently_reading_count": 0,
+  "already_read_count": 1
+ },
+ "Friedrich Nietzsche": {
+  "author_name": [
+   "Friedrich Nietzsche"
+  ],
+  "edition_count": 2,
+  "title": "Thus Spoke Zarathustra",
+  "want_to_read_count": 19,
+  "currently_reading_count": 2,
+  "already_read_count": 1
+ },
+ "William James": {
+  "author_name": [
+   "William James",
+   "Dr. William James",
+   "WILLIAM JAMES",
+   "James, William",
+   "William James",
+   "CrossReach Publications"
+  ],
+  "edition_count": 271,
+  "title": "The Varieties of Religious Experience",
+  "ratings_average": 3.5714285,
+  "ratings_count": 7,
+  "want_to_read_count": 132,
+  "currently_reading_count": 5,
+  "already_read_count": 8
+ },
+ "Karl Marx": {
+  "author_name": [
+   "Karl Marx",
+   "Frederick Engels",
+   "Phil Gasper"
+  ],
+  "edition_count": 25,
+  "title": "The Communist Manifesto",
+  "ratings_average": 4.0,
+  "ratings_count": 1,
+  "want_to_read_count": 1,
+  "currently_reading_count": 0,
+  "already_read_count": 1
+ },
+ "Sun Tzu": {
+  "author_name": [
+   "孙武 (Sun Tzu)"
+  ],
+  "edition_count": 1543,
+  "title": "The Art of War",
+  "ratings_average": 4.056818,
+  "ratings_count": 176,
+  "want_to_read_count": 5783,
+  "currently_reading_count": 432,
+  "already_read_count": 274
+ },
+ "Niccolò Machiavelli": {
+  "author_name": [
+   "Niccolò Machiavelli"
+  ],
+  "edition_count": 1408,
+  "title": "The Prince",
+  "ratings_average": 3.878049,
+  "ratings_count": 123,
+  "want_to_read_count": 2027,
+  "currently_reading_count": 179,
+  "already_read_count": 201
+ }
+}
