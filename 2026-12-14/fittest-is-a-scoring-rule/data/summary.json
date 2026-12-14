@@ -1,0 +1,81 @@
+{
+ "n_titles": 32,
+ "flip_counts": {
+  "rank_sum": 1,
+  "median_rank": 9,
+  "geometric_mean_rank": 3,
+  "event_wins": 11,
+  "top5_finishes": 6,
+  "drop_worst_event": 4,
+  "drop_best_and_worst": 4,
+  "flat_curve_k02": 2,
+  "steep_curve_k12": 3,
+  "winner_take_most_k25": 6
+ },
+ "podium_overlap_mean": {
+  "rank_sum": 2.84375,
+  "median_rank": 2.34375,
+  "geometric_mean_rank": 2.59375,
+  "event_wins": 2.0,
+  "top5_finishes": 2.40625,
+  "drop_worst_event": 2.75,
+  "drop_best_and_worst": 2.78125,
+  "flat_curve_k02": 2.9375,
+  "steep_curve_k12": 2.625,
+  "winner_take_most_k25": 2.375
+ },
+ "champ_most_wins_share": 0.65625,
+ "champ_zero_or_one_win": 7,
+ "champ_median_wins": 3.0,
+ "champ_median_worst_rank": 21.0,
+ "loeo_titles_with_flip": 10,
+ "loeo_total_flips": 34,
+ "loeo_total_events": 420,
+ "bootstrap_median": 0.66725,
+ "bootstrap_min": {
+  "year": 2025,
+  "division": "Men",
+  "champion": "Jayson Hopper",
+  "bootstrap_win_share": 0.3195
+ },
+ "curve_sweep_median": 1.0,
+ "margin_median": 83.5,
+ "body": {
+  "Men_champions": {
+   "n": 16,
+   "age": 25.5,
+   "height_in": 69.0,
+   "weight_lb": 195.0
+  },
+  "Men_top10": {
+   "n": 165,
+   "age": 26.0,
+   "height_in": 70.0,
+   "weight_lb": 195.0
+  },
+  "Men_field": {
+   "n": 737,
+   "age": 27.0,
+   "height_in": 70.0,
+   "weight_lb": 195.0
+  },
+  "Women_champions": {
+   "n": 16,
+   "age": 25.5,
+   "height_in": 64.1732283464567,
+   "weight_lb": 128.93398
+  },
+  "Women_top10": {
+   "n": 167,
+   "age": 27.0,
+   "height_in": 65.0,
+   "weight_lb": 150.0
+  },
+  "Women_field": {
+   "n": 720,
+   "age": 28.0,
+   "height_in": 65.0,
+   "weight_lb": 145.0
+  }
+ }
+}
