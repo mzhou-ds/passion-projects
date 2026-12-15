@@ -1,0 +1,8 @@
+Build #97 (nutrition): Assimilation Is Generational, Not Residential
+NHANES 2011-2018, n=17,200 adults. Median nutrient: 30 years of US
+residence closes 35% (Asian) / 22% (Hispanic) of the arrival diet gap
+vs US-born White adults; the US-born generation closes 74% / 88%.
+Median linear years-to-close: 85y Asian, 139y Hispanic. Caffeine is
+the holdout (gen2 closes 41% in both groups). Asian BMI flat across
+duration bins (25.0 to 25.5), US-born 26.4, White 29.3. Cured-meat
+sodium 23 -> 63 -> 212 mg/day across Asian FB<10y, FB20y+, US-born.

@@ -1,0 +1,160 @@
+{
+ "shared_age": {
+  "Asian": {
+   "nutrients_kept": [
+    "protein",
+    "sugar",
+    "fiber",
+    "satfat",
+    "sodium",
+    "potassium",
+    "alcohol",
+    "caffeine",
+    "calcium",
+    "folate"
+   ],
+   "median_pct_closed_30y": 20.484635148427678,
+   "median_pct_closed_gen2": 50.484492440828745,
+   "median_years_to_close": 146.45623737691864
+  },
+  "Hisp": {
+   "nutrients_kept": [
+    "protein",
+    "fiber",
+    "satfat",
+    "alcohol",
+    "caffeine",
+    "folate"
+   ],
+   "median_pct_closed_30y": 6.548297214403831,
+   "median_pct_closed_gen2": 76.37208202954389,
+   "median_years_to_close": 261.8674944095378
+  }
+ },
+ "log_years": {
+  "Asian": {
+   "nutrients_kept": [
+    "sugar",
+    "fiber",
+    "satfat",
+    "sodium",
+    "potassium",
+    "alcohol",
+    "caffeine",
+    "calcium",
+    "folate"
+   ],
+   "median_pct_closed_30y": 37.613091570407306,
+   "median_pct_closed_gen2": 74.56352077579982,
+   "median_years_to_close": NaN
+  },
+  "Hisp": {
+   "nutrients_kept": [
+    "protein",
+    "fiber",
+    "satfat",
+    "alcohol",
+    "caffeine",
+    "folate"
+   ],
+   "median_pct_closed_30y": 12.926106035489022,
+   "median_pct_closed_gen2": 86.82006373614894,
+   "median_years_to_close": NaN
+  }
+ },
+ "age35_64": {
+  "Asian": {
+   "nutrients_kept": [
+    "protein",
+    "sugar",
+    "fiber",
+    "satfat",
+    "sodium",
+    "potassium",
+    "alcohol",
+    "caffeine",
+    "calcium",
+    "folate"
+   ],
+   "median_pct_closed_30y": 35.215071197913915,
+   "median_pct_closed_gen2": 93.21494555078841,
+   "median_years_to_close": 85.2191338267664
+  },
+  "Hisp": {
+   "nutrients_kept": [
+    "protein",
+    "fiber",
+    "satfat",
+    "alcohol",
+    "caffeine",
+    "folate"
+   ],
+   "median_pct_closed_30y": 21.089173385251847,
+   "median_pct_closed_gen2": 64.72927981326092,
+   "median_years_to_close": 112.36486547234529
+  }
+ },
+ "plus_education_income": {
+  "Asian": {
+   "nutrients_kept": [
+    "protein",
+    "sugar",
+    "fiber",
+    "satfat",
+    "sodium",
+    "potassium",
+    "alcohol",
+    "caffeine",
+    "calcium",
+    "folate"
+   ],
+   "median_pct_closed_30y": 35.354048474229316,
+   "median_pct_closed_gen2": 82.73614414669078,
+   "median_years_to_close": 84.89966845010125
+  },
+  "Hisp": {
+   "nutrients_kept": [
+    "protein",
+    "fiber",
+    "satfat",
+    "potassium",
+    "alcohol",
+    "caffeine",
+    "folate"
+   ],
+   "median_pct_closed_30y": 24.157578806321567,
+   "median_pct_closed_gen2": 84.90837625229743,
+   "median_years_to_close": 124.1846305895092
+  }
+ },
+ "day2_recall": {
+  "Asian": {
+   "nutrients_kept": [
+    "sugar",
+    "fiber",
+    "satfat",
+    "sodium",
+    "potassium",
+    "alcohol",
+    "caffeine",
+    "folate"
+   ],
+   "median_pct_closed_30y": 31.96274759242204,
+   "median_pct_closed_gen2": 67.46556250409137,
+   "median_years_to_close": 93.94239737101002
+  },
+  "Hisp": {
+   "nutrients_kept": [
+    "fiber",
+    "satfat",
+    "alcohol",
+    "caffeine",
+    "folate"
+   ],
+   "median_pct_closed_30y": 22.71387450453728,
+   "median_pct_closed_gen2": 102.48056403339416,
+   "median_years_to_close": 132.0778627794534
+  }
+ },
+ "day2_n": 14930
+}

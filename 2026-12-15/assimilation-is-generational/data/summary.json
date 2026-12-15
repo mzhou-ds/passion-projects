@@ -1,0 +1,61 @@
+{
+ "n": 17200,
+ "group_n": {
+  "White_US": 6257,
+  "Asian_US": 305,
+  "Asian_FB": 1919,
+  "Hisp_US": 1623,
+  "Hisp_FB": 2871,
+  "Black_US": 3796,
+  "Black_FB": 429
+ },
+ "main": {
+  "Asian": {
+   "nutrients_kept": [
+    "sugar",
+    "fiber",
+    "satfat",
+    "sodium",
+    "potassium",
+    "alcohol",
+    "caffeine",
+    "calcium",
+    "folate"
+   ],
+   "median_pct_closed_30y": 35.101542851007835,
+   "median_pct_closed_gen2": 73.84377082293526,
+   "median_years_to_close": 85.46632872332172
+  },
+  "Hisp": {
+   "nutrients_kept": [
+    "protein",
+    "fiber",
+    "satfat",
+    "alcohol",
+    "caffeine",
+    "folate"
+   ],
+   "median_pct_closed_30y": 22.241903172071616,
+   "median_pct_closed_gen2": 88.41893506005002,
+   "median_years_to_close": 139.07928454255915
+  }
+ },
+ "bootstrap_ci": {
+  "Asian_pct_closed_30y_ci": [
+   27.69066793104149,
+   42.353290941004595
+  ],
+  "Asian_pct_closed_gen2_ci": [
+   52.845196128068515,
+   90.4570903766561
+  ],
+  "Hisp_pct_closed_30y_ci": [
+   12.411708674105485,
+   32.806804249029646
+  ],
+  "Hisp_pct_closed_gen2_ci": [
+   74.09300552562121,
+   98.10032092854264
+  ]
+ }
+}
