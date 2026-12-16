@@ -1,0 +1,89 @@
+labels sampled 695, with dose 559, dropped as transcription absurdities 2: vitamin_b12 Vitamin B12 2,000 mcg 2000000.0mcg; nmn Pure NMN Powder 25000.0mg
+
+HERO RATIO (median daily dose, hero vs incidental)
+  Vitamin B12     6.80x  [3.33, 33.33]  hero 500 vs inc 73.5 mcg (n hero 11)
+  Magnesium       4.00x  [2.00, 4.35]  hero 400 vs inc 100 mg (n hero 12)
+  Vitamin D       4.00x  [1.25, 12.50]  hero 50 vs inc 12.5 mcg (n hero 21)
+  Lion's mane     3.89x  [1.67, 11.67]  hero 1000 vs inc 257 mg (n hero 21)
+  NMN             3.53x  [1.20, 31.25]  hero 300 vs inc 85 mg (n hero 27)
+  Creatine        3.00x  [1.78, 10.00]  hero 6 vs inc 2 g (n hero 24)
+  Ashwagandha     2.67x  [1.20, 7.40]  hero 800 vs inc 300 mg (n hero 14)
+  L-theanine      2.67x  [1.03, 5.00]  hero 300 vs inc 112.5 mg (n hero 12)
+  Zinc            2.17x  [1.00, 4.70]  hero 25 vs inc 11.5 mg (n hero 18)
+  Tongkat ali     2.00x  [0.64, 6.00]  hero 200 vs inc 100 mg (n hero 15)
+  Berberine       1.00x  [0.83, 2.33]  hero 1000 vs inc 1000 mg (n hero 28)
+  Melatonin       1.00x  [0.60, 2.50]  hero 3 vs inc 3 mg (n hero 36)
+
+pooled hero coefficient log10: 0.468 (se 0.046, p 2.1e-22) -> 2.94x, ingredient FE + form/blend/year/off-market
+  gummy: -0.225 log10 (p 0.021)
+  powder: +0.108 log10 (p 0.079)
+  blend: -0.214 log10 (p 0.027)
+  year_c: +0.009 log10 (p 0.150)
+  off_market: +0.042 log10 (p 0.383)
+
+REFERENCE MULTIPLES (median daily / reference; hero; p90)
+  Vitamin B12       40.0x  hero   208.3x  p90   208.3x   ref: RDA, mcg
+  Melatonin         10.0x  hero    10.0x  p90    33.3x   ref: physiologic dose (Zhdanova 2001)
+  Vitamin D          1.5x  hero     3.3x  p90     8.3x   ref: RDA, mcg (600 IU)
+  Zinc               1.4x  hero     2.3x  p90     4.5x   ref: RDA men, mg
+  L-theanine         1.0x  hero     1.5x  p90     2.6x   ref: common trial dose, mg
+  Lion's mane        1.0x  hero     1.0x  p90    10.5x   ref: low-mid trial range 500-3000 mg
+  Ashwagandha        1.0x  hero     1.3x  p90     4.0x   ref: top of common trial range 300-600 mg
+  Creatine           0.9x  hero     1.2x  p90     4.0x   ref: standard 5 g
+  Berberine          0.7x  hero     0.7x  p90     1.0x   ref: common trial total 500 mg x3, mg
+  NMN                0.5x  hero     0.6x  p90     2.0x   ref: mid trial range 250-600 mg
+  Magnesium          0.5x  hero     1.0x  p90     1.0x   ref: RDA men, mg (DV also 420)
+  Tongkat ali        0.4x  hero     0.5x  p90     2.0x   ref: top of common trial range 200-400 mg
+
+UL EXCEEDANCE (daily max dose alone)
+  Magnesium: 31% of products, 92% of hero products, over UL 350
+  Vitamin D: 18% of products, 43% of hero products, over UL 100
+  Zinc: 13% of products, 33% of hero products, over UL 40
+
+melatonin: median 3.0 mg, <=0.5mg 7%, >=5mg 39%, >=10mg 12% (n=59)
+
+NO DOSE DISCLOSED
+  Lion's mane      48%  blend 15%
+  L-theanine       33%  blend 17%
+  Ashwagandha      33%  blend 22%
+  Tongkat ali      30%  blend 23%
+  Berberine        28%  blend 12%
+  Creatine         18%  blend 10%
+  Magnesium        18%  blend 8%
+  NMN               9%  blend 6%
+  Vitamin D         7%  blend 5%
+  Vitamin B12       3%  blend 5%
+  Melatonin         2%  blend 10%
+  Zinc              0%  blend 5%
+  botanical-ish 30% vs nutrient/hormone 6%; LPM botanical coef +0.208 (p 1.9e-14), hero -0.141 (p 0.000), blend +0.428 (p 0.000)
+
+DISPERSION p90/p10 daily dose
+  Vitamin B12     83.3x
+  Lion's mane     52.5x
+  Vitamin D       22.2x
+  Magnesium       18.5x
+  Creatine        16.1x
+  Tongkat ali     15.2x
+  Zinc            14.2x
+  Ashwagandha     12.5x
+  L-theanine      10.2x
+  Melatonin       10.0x
+  NMN              8.0x
+  Berberine        5.2x
+
+TREND entry year vs log dose (Spearman)
+  Vitamin B12    rho -0.07 p 0.582
+  Magnesium      rho +0.17 p 0.246
+  Vitamin D      rho +0.19 p 0.165
+  Lion's mane    rho -0.01 p 0.969
+  NMN            rho -0.03 p 0.867
+  Creatine       rho -0.26 p 0.074
+  Ashwagandha    rho +0.12 p 0.450
+  L-theanine     rho +0.26 p 0.109
+  Zinc           rho -0.28 p 0.032
+  Tongkat ali    rho +0.46 p 0.002
+  Berberine      rho -0.08 p 0.612
+  Melatonin      rho -0.07 p 0.584
+  pooled within-ingredient rho +0.048 p 0.259
+
+dose in product name: hero 36% vs incidental 3%

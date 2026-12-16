@@ -1,0 +1,696 @@
+ingredient,dsld_id,product,brand,form,product_type,entry_year,off_market,hero,matched_rows,dose_per_serving,dose_unit,dose_daily_max,dose_daily_min,max_daily_servings,serving_qty,undisclosed_rows,n_ingredient_rows,has_proprietary_blend
+melatonin,216782,Sleep with Valerian & Melatonin,Village Vitality,Capsule,Other Combinations,2020,0,True,1,3.0,mg,3.0,3.0,1,2.0,0,8,True
+melatonin,185040,Melatonin-SR,Pure Encapsulations,Capsule,Non-Nutrient/Non-Botanical,2019,1,True,1,3.0,mg,3.0,3.0,1,1.0,0,1,False
+melatonin,299064,Melatonin-SR,Pure Encapsulations,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,3.0,mg,3.0,3.0,1,1.0,0,1,False
+melatonin,332395,Melatonin 2 mg,SuperSmart,Tablet or Pill,Non-Nutrient/Non-Botanical,2025,0,True,1,2.0,mg,2.0,2.0,1,2.0,0,1,False
+melatonin,3551,Melatonin,GNC,Tablet or Pill,Non-Nutrient/Non-Botanical,2011,1,True,1,5.0,mg,5.0,5.0,1,1.0,0,1,False
+melatonin,4863,Melatonin Liquid,Sundown Naturals,Liquid,Non-Nutrient/Non-Botanical,2012,1,True,1,1.0,mg,1.0,1.0,1,4.0,0,1,False
+melatonin,63397,Melatonin 300 mcg,Sundown Naturalist,Tablet or Pill,Non-Nutrient/Non-Botanical,2016,0,True,1,0.3,mg,0.3,0.3,1,1.0,0,1,False
+melatonin,13302,Melatonin 10 mg,Solgar,Tablet or Pill,Non-Nutrient/Non-Botanical,2012,1,True,1,10.0,mg,10.0,10.0,1,1.0,0,1,False
+melatonin,30227,Melatonin 300 mcg,Sundown Naturals,Tablet or Pill,Non-Nutrient/Non-Botanical,2014,1,True,1,0.3,mg,0.3,0.3,1,1.0,0,1,False
+melatonin,73873,Melatonin 3 mg,Puritan's Pride,Tablet or Pill,Non-Nutrient/Non-Botanical,2017,0,True,1,3.0,mg,3.0,3.0,1,1.0,0,1,False
+melatonin,242416,Melatonin 3 mg,Puritan's Pride,Tablet or Pill,Non-Nutrient/Non-Botanical,2021,0,True,1,3.0,mg,3.0,3.0,1,1.0,0,1,False
+melatonin,10843,Melatonin 3 mg,Good 'N Natural,Tablet or Pill,Non-Nutrient/Non-Botanical,2012,1,True,1,3.0,mg,3.0,3.0,1,1.0,0,1,False
+melatonin,258614,Melatonin 10 mg,21st Century,Tablet or Pill,Other Combinations,2022,0,True,1,10.0,mg,10.0,10.0,1,1.0,0,2,False
+melatonin,51278,Melatonin 3 mg,Natural Factors Stress-Relax,Tablet or Pill,Non-Nutrient/Non-Botanical,2015,1,True,1,3.0,mg,3.0,3.0,1,1.0,0,1,False
+melatonin,275629,Melatonin 2.5 mg Peppermint Flavor,Source Naturals Sleep Science,Lozenge,Other Combinations,2022,0,True,1,2.5,mg,2.5,2.5,1,1.0,0,2,False
+melatonin,60383,Super Snooze With Melatonin,Vitamin World,Capsule,Other Combinations,2016,0,True,1,5.0,mg,5.0,5.0,1,1.0,0,8,False
+melatonin,3473,Melatonin 10 mg,PhysioLogics,Capsule,Non-Nutrient/Non-Botanical,2011,1,True,1,10.0,mg,10.0,10.0,1,1.0,0,1,False
+melatonin,57310,Melatonin 3 mg,NOW,Lozenge,Other Combinations,2016,1,True,1,3.0,mg,3.0,3.0,1,1.0,0,2,False
+melatonin,51285,Melatonin 5 mg,Natural Factors Stress-Relax,Tablet or Pill,Non-Nutrient/Non-Botanical,2015,1,True,1,5.0,mg,5.0,5.0,1,1.0,0,1,False
+melatonin,255325,Melatonin 3 mg,Geri-Care,Tablet or Pill,Non-Nutrient/Non-Botanical,2021,0,True,1,3.0,mg,3.0,3.0,1,1.0,0,1,False
+melatonin,246995,Melatonin Plus 5 mg,Natural Nutra,Tablet or Pill,Other Combinations,2021,0,True,1,5.0,mg,5.0,5.0,1,1.0,0,3,False
+melatonin,174198,Melatonin 10 mg Strawberry Flavor,Natrol,Tablet or Pill,Non-Nutrient/Non-Botanical,2018,1,True,1,10.0,mg,10.0,10.0,1,1.0,0,1,False
+melatonin,216211,Melatonin Plus 5 mg,Village Vitality,Tablet or Pill,Non-Nutrient/Non-Botanical,2020,1,True,1,5.0,mg,5.0,5.0,1,1.0,0,3,False
+melatonin,63301,Quick Melt Melatonin 2.5 mg,Doctor's Best,Tablet or Pill,Non-Nutrient/Non-Botanical,2016,0,True,1,2.5,mg,2.5,2.5,1,1.0,0,1,False
+melatonin,276921,Melatonin 3 mg,Mason Natural,Tablet or Pill,Non-Nutrient/Non-Botanical,2022,0,True,1,3.0,mg,3.0,3.0,1,1.0,0,3,False
+melatonin,286130,Melatonin 12 mg,Puritan's Pride,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,12.0,mg,12.0,12.0,1,1.0,0,1,False
+melatonin,303978,Liposomal Melatonin Spray,DaVinci Laboratories,Liquid,Non-Nutrient/Non-Botanical,2023,1,True,1,3.0,mg,3.0,3.0,1,0.4,0,1,False
+melatonin,27240,Melatonin 5 mg,GNC,Tablet or Pill,Non-Nutrient/Non-Botanical,2013,1,True,1,5.0,mg,5.0,5.0,1,1.0,0,1,False
+melatonin,20467,Melatonin 3 mg,Allergy Research Group,Tablet or Pill,Non-Nutrient/Non-Botanical,2013,1,True,1,6.0,mg,6.0,6.0,1,2.0,0,1,False
+melatonin,265907,Melatonin 5 mg,DC,Softgel Capsule,Non-Nutrient/Non-Botanical,2022,0,True,1,5.0,mg,5.0,5.0,1,1.0,0,1,False
+melatonin,215476,Melatonin 3 mg,Wonder Laboratories,Tablet or Pill,Non-Nutrient/Non-Botanical,2020,1,True,1,3.0,mg,3.0,3.0,1,2.0,0,1,False
+melatonin,216835,Melatonin 5 mg,Mason Natural,Tablet or Pill,Other Combinations,2020,1,True,1,5.0,mg,5.0,5.0,1,1.0,0,3,False
+melatonin,318766,Melatonin 5 mg,Mason Natural,Tablet or Pill,Other Combinations,2024,0,True,1,5.0,mg,5.0,5.0,1,1.0,0,3,False
+melatonin,211858,Melatonin 3 mg,Thymely Solutions,Liquid,Non-Nutrient/Non-Botanical,2019,0,True,1,3.0,mg,3.0,3.0,1,1.0,0,1,False
+melatonin,212856,Melatonin 3 mg,NutraBio,Capsule,Non-Nutrient/Non-Botanical,2020,1,True,1,3.0,mg,3.0,3.0,1,1.0,0,1,False
+melatonin,35763,Melatonin 1 mg,Country Life,Tablet or Pill,Non-Nutrient/Non-Botanical,2014,1,True,1,1.0,mg,1.0,1.0,1,1.0,0,1,False
+melatonin,264314,Medi-Doze,Medi-Sulting,Capsule,Other Combinations,2021,0,False,1,6.0,mg,6.0,6.0,1,1.0,0,3,False
+melatonin,321939,Kids Sleep Quick Drops Mixed Berry,Wink Kids,Liquid,Non-Nutrient/Non-Botanical,2025,0,False,1,1.0,mg,1.0,1.0,1,1.0,0,1,False
+melatonin,271542,Cough Syrup + Mucus Natural Grape Flavor,Zarbee's Naturals,Liquid,Other Combinations,2022,0,False,1,0.5,mg,1.0,0.5,2,5.0,0,10,True
+melatonin,287523,Sleep+ Calm,Natrol,Capsule,Other Combinations,2023,1,False,1,6.0,mg,6.0,6.0,1,1.0,0,4,False
+melatonin,306426,Deep Sleep Gummies Vanilla & Raspberry Flavor,NUU3,Gummy or Jelly,Other Combinations,2024,0,False,1,2.0,mg,2.0,2.0,1,2.0,0,10,False
+melatonin,322942,Sleep-a-Saurus Kids' Gummies Strawberry,KAL Dinosaurs,Gummy or Jelly,Non-Nutrient/Non-Botanical,2024,0,False,1,1.0,mg,1.0,1.0,1,1.0,0,5,False
+melatonin,295176,Sleep Support Gummies Strawberry Flavored,Designer Wellness,Gummy or Jelly,Non-Nutrient/Non-Botanical,2023,0,False,1,5.0,mg,5.0,5.0,1,2.0,0,6,False
+melatonin,264657,REM-3,PEScience,Capsule,Other Combinations,2022,0,False,1,0.3,mg,0.3,0.3,1,1.0,0,3,False
+melatonin,269829,Sleep Melatonin-Free,Vital Performance,Capsule,Other Combinations,2022,1,True,0,,mg,,,1,3.0,0,7,False
+melatonin,212673,Berry Bedtime Organic Berry Flavor,Mountain Meadow Kids,Liquid,Other Combinations,2020,1,False,1,3.0,mg,3.0,3.0,1,0.25,0,10,True
+melatonin,274861,Sleep + Calm Strawberry,Natrol,Gummy or Jelly,Other Combinations,2022,0,False,1,6.0,mg,6.0,6.0,1,2.0,0,10,False
+melatonin,317093,Dreamtime CBD,Pure Prescriptions,Softgel Capsule,Other Combinations,2024,0,False,1,3.0,mg,3.0,3.0,1,1.0,0,4,False
+melatonin,240509,Zizzz,Princess Lifestyle,Capsule,Other Combinations,2021,0,False,1,3.0,mg,3.0,3.0,1,2.0,0,17,True
+melatonin,16100,Melaton-5,Thorne Research,Capsule,Non-Nutrient/Non-Botanical,2012,1,False,1,5.0,mg,5.0,5.0,1,1.0,0,1,False
+melatonin,274192,R.E.M. Maintenance,Metabolic Maintenance,Powder,Other Combinations,2022,0,False,1,1.0,mg,1.0,1.0,1,6.0,0,8,False
+melatonin,276531,Sleep,Wellthy,Capsule,Other Combinations,2022,0,False,1,8.0,mg,8.0,8.0,1,2.0,0,13,False
+melatonin,286101,Nighttime Circuleg,Puritan's Pride,Capsule,Other Combinations,2023,0,False,1,3.0,mg,3.0,3.0,1,1.0,0,2,False
+melatonin,314851,Sleep,Oweli,Capsule,Other Combinations,2024,0,False,1,10.0,mg,10.0,10.0,1,2.0,0,19,True
+melatonin,275521,Sleep Select,Moss Nutrition,Capsule,Other Combinations,2022,1,False,1,3.0,mg,3.0,3.0,1,2.0,0,14,False
+melatonin,28290,Total 5-HTP,Nutri-West,Tablet or Pill,Other Combinations,2013,0,False,1,1.0,mg,1.0,1.0,1,1.0,0,5,False
+melatonin,288563,Night Burn,Alpha Lion,Capsule,Other Combinations,2023,0,False,1,3.0,mg,3.0,3.0,1,2.0,0,5,False
+melatonin,304211,Mel-O-Licious! Gummies,Maxi Yum,Gummy or Jelly,Non-Nutrient/Non-Botanical,2023,0,False,1,1.0,mg,1.0,1.0,1,1.0,0,8,False
+melatonin,310090,Dream Goddess,Warp Wellness,Capsule,Other Combinations,2024,0,False,1,10.0,mg,10.0,10.0,1,2.0,0,20,True
+melatonin,319789,Menoprin PM,Approved Science,Capsule,Other Combinations,2024,0,False,1,2.5,mg,2.5,2.5,1,1.0,0,10,False
+vitamin_d,65059,Vitamin D3,WeCare Naturally,Capsule,Vitamin,2016,0,True,1,125.0,mcg,375.0,125.0,3,1.0,0,1,False
+vitamin_d,72882,Calcium + Vitamin D3,Hero Nutritionals Yummi Bears,Gummy or Jelly,Other Combinations,2017,1,True,1,7.5,mcg,7.5,7.5,1,3.0,0,7,False
+vitamin_d,174934,Vitamin D3 + K2,Seeking Health,Capsule,Vitamin,2018,1,True,1,125.0,mcg,125.0,125.0,1,1.0,0,2,False
+vitamin_d,230752,Vitamin D3 25 mcg,Meijer,Softgel Capsule,Vitamin,2020,0,True,1,25.0,mcg,25.0,25.0,1,1.0,0,1,False
+vitamin_d,233468,Vitamin D3 + K2,Seeking Health,Capsule,Vitamin,2020,1,True,1,125.0,mcg,125.0,125.0,1,1.0,0,2,False
+vitamin_d,176921,Vitamin D3 400 IU,Bluebonnet,Capsule,Vitamin,2018,1,True,0,,mcg,,,1,1.0,0,1,False
+vitamin_d,272934,Vitamin D3 125 mcg,AvPAK,Softgel Capsule,Vitamin,2022,0,True,1,125.0,mcg,125.0,125.0,1,1.0,0,1,False
+vitamin_d,182825,Calcium with Vitamin D3,Pure Encapsulations,Capsule,Single Vitamin and Mineral,2019,1,True,1,10.0,mcg,30.0,10.0,3,3.0,0,2,False
+vitamin_d,272933,Vitamin D3 125 mcg,AvPAK,Tablet or Pill,Vitamin,2022,0,True,1,125.0,mcg,125.0,125.0,1,1.0,0,1,False
+vitamin_d,313470,"Vitamin D3 50,000 IU",Ortho Molecular Products,Capsule,Vitamin,2024,0,True,1,1250.0,mcg,1250.0,1250.0,1,1.0,0,1,False
+vitamin_d,73651,Calcium 600 + Vitamin D3,Puritan's Pride,Other (e.g. tea bag),Single Vitamin and Mineral,2017,1,True,1,6.25,mcg,6.25,6.25,1,2.0,0,2,False
+vitamin_d,177861,Vitamin D3 5000 IU,Bluebonnet,Capsule,Vitamin,2018,1,True,0,,mcg,,,1,1.0,0,1,False
+vitamin_d,60692,Neuro-Mag Magnesium L-Threonate With Calcium And Vitamin D3 Natural Lemon Flavor,Life Extension,Powder,Other Combinations,2016,0,True,1,25.0,mcg,25.0,25.0,1,7.5,0,4,False
+vitamin_d,60696,Neuro-Mag Magnesium L-Threonate With Calcium And Vitamin D3 Natural Lemon Flavor,Life Extension,Powder,Other Combinations,2016,0,True,1,25.0,mcg,25.0,25.0,1,7.0,0,4,False
+vitamin_d,223074,Ultra Vitamin D3 5000 IU with 25 mg Trans-Resveratrol,Natures Plus,Tablet or Pill,Other Combinations,2020,1,True,1,125.0,mcg,125.0,125.0,1,1.0,0,6,False
+vitamin_d,67468,Adult's Chewable Vitamin D3 1000 IU Maui Berry Burst Flavor,Natures Plus,Tablet or Pill,Other Combinations,2016,1,True,1,25.0,mcg,25.0,25.0,1,1.0,0,17,False
+vitamin_d,283330,"Vitamin D3 1,000 IU + K2 45 mcg",LuckyVitamin,Capsule,Vitamin,2023,0,True,0,,mcg,,,2,1.0,0,2,False
+vitamin_d,206824,600+D3 plus Minerals Fruit Punch,21st Century,Tablet or Pill,Other Combinations,2019,0,True,1,20.0,mcg,20.0,20.0,1,1.0,0,11,False
+vitamin_d,260960,"Vitamin D3 10,000 IU (250 mcg)",Wonder Labs,Tablet or Pill,Single Vitamin and Mineral,2021,0,True,0,,mcg,,,1,1.0,0,2,False
+vitamin_d,76091,Calcium Magnesium Zinc,Nature's Bounty,Other (e.g. tea bag),Other Combinations,2017,0,False,1,5.0,mcg,5.0,5.0,1,1.0,0,4,False
+vitamin_d,315876,Complex Vitamin D3 Protection,Esmond Natural,Capsule,Other Combinations,2024,0,True,1,20.0,mcg,20.0,20.0,1,1.0,0,5,False
+vitamin_d,31682,Vitamin D3 5000 IU,The Vitamin Shoppe,Softgel Capsule,Vitamin,2014,1,True,1,125.0,mcg,125.0,125.0,1,1.0,0,1,False
+vitamin_d,218824,Vitamin D3 2000 IU,Rugby,Softgel Capsule,Vitamin,2020,0,True,1,50.0,mcg,50.0,50.0,1,1.0,0,1,False
+vitamin_d,299190,"Vitamin D3 5,000 IU",InnovaPharm Essentials,Capsule,Vitamin,2023,0,True,1,125.0,mcg,125.0,125.0,1,1.0,0,1,False
+vitamin_d,282955,TheraNatal One,Theralogix Nutritional Science,Softgel Capsule,Other Combinations,2023,0,False,1,75.0,mcg,75.0,75.0,1,1.0,0,14,False
+vitamin_d,74451,Osteo Bi-Flex Ease,Osteo Bi-Flex,Tablet or Pill,Other Combinations,2017,1,False,1,10.0,mcg,10.0,10.0,1,1.0,0,4,False
+vitamin_d,292123,Women's Living Green Liquid-Gel Multi,Irwin Naturals,Softgel Capsule,Other Combinations,2023,0,False,1,10.0,mcg,10.0,10.0,1,3.0,0,92,False
+vitamin_d,65863,Alive! Men's 50+,Nature's Way,Tablet or Pill,Other Combinations,2016,1,False,1,20.0,mcg,20.0,20.0,1,1.0,0,51,False
+vitamin_d,212255,Strong Bones Core Complex,Sundown Organics,Tablet or Pill,Other Combinations,2019,0,False,1,5.0,mcg,5.0,5.0,1,1.0,0,3,False
+vitamin_d,241216,U-Cubes Children's Multi-Vitamin and Mineral Gummies,Solgar,Gummy or Jelly,Other Combinations,2021,0,False,2,7.5,mcg,7.5,7.5,1,2.0,0,19,False
+vitamin_d,64741,Women's Complete,SmartyPants,Gummy or Jelly,Other Combinations,2016,1,False,1,25.0,mcg,25.0,25.0,1,6.0,0,27,False
+vitamin_d,248706,Plant-Based Multivitamin Kids Truly Cherry,Llama Naturals,Gummy or Jelly,Vitamin,2021,0,False,1,20.0,mcg,20.0,20.0,1,2.0,0,18,False
+vitamin_d,242406,Healthy Immunity Nighttime Elderberry Flavor,SmartyPants,Gummy or Jelly,Other Combinations,2021,1,False,1,25.0,mcg,25.0,25.0,1,2.0,0,14,False
+vitamin_d,206669,Kids Complete + Fiber,SmartyPants,Gummy or Jelly,Other Combinations,2019,1,False,1,15.0,mcg,15.0,15.0,1,4.0,0,22,False
+vitamin_d,65804,U-Cubes Children's Multi-Vitamins and Minerals Gummies,Solgar,Gummy or Jelly,Other Combinations,2016,1,False,1,7.5,mcg,7.5,7.5,1,2.0,0,17,False
+vitamin_d,278683,PNV Tabs 29-1,Virtus Pharmaceuticals,Tablet or Pill,Multi-Vitamin and Mineral (MVM),2022,0,False,1,10.0,mcg,10.0,10.0,1,1.0,0,19,False
+vitamin_d,206122,Kids Calcium+D3 Strawberry Cream,Life Nutrition,Tablet or Pill,Multi-Vitamin and Mineral (MVM),2019,0,True,1,10.0,mcg,10.0,10.0,1,4.0,0,15,False
+vitamin_d,206236,SuperNutes Chewable Multivitamin,Ortho Molecular Products,Tablet or Pill,Other Combinations,2019,1,False,1,10.0,mcg,10.0,10.0,1,2.0,0,32,False
+vitamin_d,207322,Immune+ Super Orange,Emergen-C,Powder,Other Combinations,2019,0,False,1,25.0,mcg,25.0,25.0,1,9.3,0,25,False
+vitamin_d,207382,Mega Multi for Women,21st Century,Tablet or Pill,Other Combinations,2019,1,False,1,10.0,mcg,10.0,10.0,1,2.0,0,35,False
+vitamin_d,207425,One Daily Maximum,21st Century,Tablet or Pill,Other Combinations,2019,1,False,1,10.0,mcg,10.0,10.0,1,1.0,0,32,False
+vitamin_d,207438,PreNatal,21st Century,Tablet or Pill,Multi-Vitamin and Mineral (MVM),2019,1,False,1,10.0,mcg,10.0,10.0,1,1.0,0,14,False
+vitamin_d,240836,Better Bladder Ultra Blend,TheraBotanics,Capsule,Botanical,2020,0,False,1,50.0,mcg,50.0,50.0,1,2.0,0,5,True
+vitamin_d,242805,Daily Best Women,DaVinci Laboratories of Vermont,Capsule,Other Combinations,2021,1,False,1,25.0,mcg,25.0,25.0,1,3.0,0,42,False
+vitamin_d,242949,A-D-K 10,DaVinci Laboratories of Vermont,Capsule,Vitamin,2021,1,False,1,250.0,mcg,250.0,250.0,1,1.0,0,3,False
+vitamin_d,243728,Omega-3 2100 with Vitamin D Vanilla Flavor,Oceanblue Professional,Softgel Capsule,Fat/Fatty Acid,2021,1,True,1,50.0,mcg,50.0,50.0,1,2.0,0,11,False
+vitamin_d,244201,Prelox Men's Multi,Purity Products,Tablet or Pill,Other Combinations,2021,0,False,1,50.0,mcg,50.0,50.0,1,3.0,0,24,False
+vitamin_d,244647,Osteo-Support Formula,Douglas Laboratories,Tablet or Pill,Other Combinations,2021,0,False,1,0.9,mcg,0.9,0.9,1,3.0,0,47,True
+vitamin_d,223571,Coral Calcium 400 mg,GNC,Capsule,Other Combinations,2020,0,False,1,5.0,mcg,5.0,5.0,1,2.0,0,3,False
+vitamin_d,227957,Children's Chewable DHA for Kids Natural Cherry Flavor,Natures Plus Source of Life Animal Parade,Tablet or Pill,Other Combinations,2020,1,False,1,0.5,mcg,0.5,0.5,1,3.0,0,18,False
+vitamin_d,228087,Prenatal Multi,SmartyPants,Gummy or Jelly,Other Combinations,2020,0,False,1,30.0,mcg,30.0,30.0,1,3.0,0,24,False
+vitamin_d,228109,Teen Guy Multi,SmartyPants,Gummy or Jelly,Other Combinations,2020,0,False,1,20.0,mcg,20.0,20.0,1,3.0,0,27,False
+vitamin_d,228708,Alive! Max 6 Daily Multi-Vitamin Max Potency,Nature's Way,Capsule,Other Combinations,2020,1,False,1,25.0,mcg,25.0,25.0,1,6.0,0,114,False
+vitamin_d,231137,Organic Multi Vitamin,Windmill Natural Vitamins,Tablet or Pill,Other Combinations,2020,1,False,1,10.0,mcg,10.0,10.0,1,1.0,0,45,True
+vitamin_d,233352,Master's Formula Women 50+,SmartyPants,Gummy or Jelly,Other Combinations,2020,0,False,1,30.0,mcg,30.0,30.0,1,4.0,0,33,False
+vitamin_d,233520,Ka'Chava Chocolate,Ka'Chava,Powder,Other Combinations,2020,0,False,1,5.0,mcg,5.0,5.0,1,62.0,0,91,False
+vitamin_d,236952,Adult Multivitamin Gummies,Nature's Bounty,Gummy or Jelly,Other Combinations,2020,1,False,1,20.0,mcg,20.0,20.0,1,2.0,0,19,False
+vitamin_d,278301,PureDefense w/NAC,Pure Encapsulations,Capsule,Other Combinations,2022,0,False,1,25.0,mcg,50.0,50.0,2,2.0,0,7,False
+vitamin_d,278332,PureNutrients Gummy Natural Raspberry-Lemonade Flavor,Pure Encapsulations,Gummy or Jelly,Botanical with Nutrients,2022,0,False,2,12.5,mcg,12.5,12.5,1,2.0,0,64,False
+vitamin_d,278358,SP Ultimate,Pure Encapsulations,Capsule,Other Combinations,2023,1,False,1,10.0,mcg,10.0,10.0,1,3.0,0,11,False
+vitamin_b12,10768,Vitamin B12,Douglas Laboratories,Tablet or Pill,Vitamin,2012,1,True,1,2500.0,mcg,2500.0,2500.0,1,1.0,0,1,False
+vitamin_b12,179055,Vitamin B12 500,ProCaps Laboratories,Capsule,Multi-Vitamin and Mineral (MVM),2018,1,True,1,500.0,mcg,500.0,500.0,1,1.0,0,11,False
+vitamin_b12,220792,Vitamin B12 250,ProCaps Laboratories,Capsule,Multi-Vitamin and Mineral (MVM),2020,1,True,1,250.0,mcg,250.0,250.0,1,1.0,0,12,False
+vitamin_b12,248632,Vitamin B12 500,ProCaps Laboratories,Capsule,Multi-Vitamin and Mineral (MVM),2021,1,True,1,500.0,mcg,500.0,500.0,1,1.0,0,12,False
+vitamin_b12,248631,Vitamin B12 100,ProCaps Laboratories,Capsule,Multi-Vitamin and Mineral (MVM),2021,1,True,1,100.0,mcg,100.0,100.0,1,1.0,0,12,False
+vitamin_b12,220795,Vitamin B12 500,ProCaps Laboratories,Capsule,Multi-Vitamin and Mineral (MVM),2020,1,True,1,500.0,mcg,500.0,500.0,1,1.0,0,12,False
+vitamin_b12,218992,Vitamin B12,Natures Plus Source of Life Garden,Capsule,Botanical with Nutrients,2020,1,True,1,1000.0,mcg,1000.0,1000.0,1,2.0,0,36,False
+vitamin_b12,251652,Vitamin B12 5000 mcg,Global Healing,Liquid,Vitamin,2021,0,True,0,,mcg,,,1,1.0,0,1,False
+vitamin_b12,226820,"Vitamin B12 2,000 mcg",Nutricost,Capsule,Vitamin,2020,1,True,1,2000000.0,mcg,2000000.0,2000000.0,1,1.0,0,1,False
+vitamin_b12,30599,Vitamin B12-100,ProCaps Laboratories,Capsule,Multi-Vitamin and Mineral (MVM),2014,1,True,1,100.0,mcg,100.0,100.0,1,1.0,0,11,False
+vitamin_b12,30249,Vitamin B12-500,ProCaps Laboratories,Capsule,Multi-Vitamin and Mineral (MVM),2014,1,True,1,500.0,mcg,500.0,500.0,1,1.0,0,11,False
+vitamin_b12,4701,Vitamin B12-500,ProCaps Laboratories,Capsule,Multi-Vitamin and Mineral (MVM),2012,0,True,1,500.0,mcg,500.0,500.0,1,1.0,0,11,False
+vitamin_b12,79963,Alive! Daily Energy,Nature's Way,Tablet or Pill,Other Combinations,2017,1,False,1,18.0,mcg,18.0,18.0,1,1.0,0,55,False
+vitamin_b12,80748,Iron-Free Formula VM-75,Solgar,Tablet or Pill,Other Combinations,2017,1,False,1,75.0,mcg,75.0,75.0,1,1.0,0,36,False
+vitamin_b12,66313,Alive! Gummies Multi-Vitamin For Children,Nature's Way,Gummy or Jelly,Other Combinations,2016,1,False,1,6.0,mcg,6.0,6.0,1,2.0,0,47,False
+vitamin_b12,6687,Essential-4 Nutrition Pack,Douglas Laboratories,Other (e.g. tea bag),Other Combinations,2012,1,False,0,,mcg,,,1,1.0,0,66,False
+vitamin_b12,78169,Alive! Women's Gummy Vitamins,Nature's Way,Gummy or Jelly,Other Combinations,2018,1,False,1,9.0,mcg,9.0,9.0,1,2.0,0,50,False
+vitamin_b12,79341,Formula V VM-75,Solgar,Capsule,Other Combinations,2017,0,False,1,75.0,mcg,75.0,75.0,1,2.0,0,43,False
+vitamin_b12,81970,Formula VM-75,Solgar,Tablet or Pill,Other Combinations,2018,1,False,1,75.0,mcg,75.0,75.0,1,1.0,0,42,False
+vitamin_b12,81675,Formula V VM-75,Solgar,Tablet or Pill,Other Combinations,2017,1,False,1,75.0,mcg,75.0,75.0,1,1.0,0,42,False
+vitamin_b12,82913,Flintstones plus Immunity Support,Bayer,Tablet or Pill,Multi-Vitamin and Mineral (MVM),2018,1,False,1,6.0,mcg,6.0,6.0,1,0.5,0,16,False
+vitamin_b12,9667,Maximum Two,VitaCeutical Labs,Tablet or Pill,Other Combinations,2012,1,False,1,100.0,mcg,100.0,100.0,1,2.0,0,30,False
+vitamin_b12,9883,Pro Gram Performance Super Protein Vanilla Bean,Nutrex Research,Powder,Amino acid/Protein,2012,0,False,1,1.0,mcg,4.0,2.0,4,41.0,0,37,False
+vitamin_b12,2348,Healthy Energy Peach Mango,FRS,Liquid,Other Combinations,2011,0,False,1,8.0,mcg,8.0,8.0,1,1.0,0,14,False
+vitamin_b12,65352,a2z Chewable Strawberry Flavored,doTERRA,Tablet or Pill,Other Combinations,2016,0,False,1,6.0,mcg,6.0,6.0,1,2.0,0,47,False
+vitamin_b12,6548,Methyl Protect,XYMOGEN,Capsule,Other Combinations,2012,1,False,1,1000.0,mcg,1000.0,1000.0,1,1.0,0,5,False
+vitamin_b12,65844,MediPro Vegan All-In-One Shake Chocolate Flavored,Thorne Research,Powder,Other Combinations,2016,1,False,1,9.0,mcg,9.0,9.0,1,47.0,0,59,True
+vitamin_b12,65956,Women's Daily Nutrition,Country Life Realfood Organics,Tablet or Pill,Botanical with Nutrients,2016,1,False,1,6.0,mcg,6.0,6.0,1,2.0,0,68,False
+vitamin_b12,66323,Jungamals SCS,Pharmanex,Tablet or Pill,Other Combinations,2016,1,False,1,2.0,mcg,6.0,2.0,3,1.0,0,30,False
+vitamin_b12,66388,metabolic reset Chocolate,Nature's Way,Powder,Other Combinations,2016,1,False,1,2.0,mcg,2.0,2.0,1,45.0,0,35,True
+vitamin_b12,66401,MediPro Vegan All-In-One Shake Vanilla Flavored,Thorne Research,Powder,Other Combinations,2016,1,False,1,9.0,mcg,9.0,9.0,1,44.0,0,59,True
+vitamin_b12,66444,LifePak,Pharmanex,Capsule,Other Combinations,2016,1,False,1,15.0,mcg,15.0,15.0,1,1.0,0,36,False
+vitamin_b12,66551,Pre Extreme Unflavored,NutraBio,Powder,Other Combinations,2016,1,False,1,150.0,mcg,150.0,150.0,1,37.7,0,42,False
+vitamin_b12,66600,Pre Green Apple,NutraBio,Powder,Other Combinations,2016,1,False,1,150.0,mcg,150.0,150.0,1,25.2,0,37,False
+vitamin_b12,66672,HCG Diet Support,Biomedx Research,Capsule,Other Combinations,2016,0,False,1,48.0,mcg,96.0,96.0,2,2.0,0,13,False
+vitamin_b12,66815,Kid's Multi With ConcenTrace Citrus Punch,Trace Minerals Research,Liquid,Other Combinations,2016,0,False,1,9.0,mcg,9.0,9.0,1,1.0,0,28,False
+vitamin_b12,250151,"1,000 mg Vitamin C Tropical",Emergen-C,Powder,Multi-Vitamin and Mineral (MVM),2021,0,False,1,25.0,mcg,25.0,25.0,1,9.2,0,21,False
+vitamin_b12,250195,Turmeric & Ginger Citrus-Ginger,Emergen-C,Powder,Botanical with Nutrients,2021,0,False,1,25.0,mcg,25.0,25.0,1,9.0,0,23,False
+vitamin_b12,250234,Immune Support 750 mg Vitamin C,Emergen-C,Gummy or Jelly,Multi-Vitamin and Mineral (MVM),2021,0,False,1,4.0,mcg,4.0,4.0,1,3.0,0,11,False
+vitamin_b12,250335,Immune+ Elderberry,Emergen-C,Powder,Other Combinations,2021,0,False,1,25.0,mcg,25.0,25.0,1,9.9,0,26,False
+vitamin_b12,25039,Super B Sustained Release,Bronson Laboratories,Tablet or Pill,Multi-Vitamin and Mineral (MVM),2013,0,False,1,100.0,mcg,100.0,100.0,1,1.0,0,10,False
+vitamin_b12,251195,Liquid Coenzyme Q10 Advanced Formula,California Academy of Health,Liquid,Other Combinations,2021,0,False,1,100.0,mcg,100.0,100.0,1,1.0,0,14,False
+vitamin_b12,251307,Prenatal One,Rainbow Light,Tablet or Pill,Other Combinations,2021,1,False,1,9.0,mcg,9.0,9.0,1,1.0,0,54,False
+vitamin_b12,251477,Alive! Once Daily Men's 50+ Ultra Potency,Nature's Way,Tablet or Pill,Other Combinations,2021,1,False,1,90.0,mcg,90.0,90.0,1,1.0,0,117,False
+vitamin_b12,251492,Alive! Women's Gummy Multivitamin Mixed Berry Flavor,Nature's Way,Gummy or Jelly,Other Combinations,2021,1,False,1,3.6,mcg,3.6,3.6,1,2.0,0,51,False
+vitamin_b12,251553,Doctor's Choice Multivitamin 50+ Men,Nature's Way,Tablet or Pill,Other Combinations,2021,0,False,1,800.0,mcg,800.0,800.0,1,4.0,0,53,False
+vitamin_b12,253197,LifeEssence Women,Pure Essence,Tablet or Pill,Other Combinations,2021,1,False,1,200.0,mcg,400.0,400.0,2,2.0,0,84,False
+vitamin_b12,25478,Sea Buddies Daily Multiple Splashberry,Enzymatic Therapy,Tablet or Pill,Botanical with Nutrients,2013,1,False,1,3.0,mcg,3.0,3.0,1,0.5,0,29,False
+vitamin_b12,221394,High Potency Ultra Freeda with Iron,Freeda,Capsule,Other Combinations,2020,0,False,1,100.0,mcg,100.0,100.0,1,4.0,0,26,False
+vitamin_b12,221518,SCD Multivitamin,Freeda,Capsule,Multi-Vitamin and Mineral (MVM),2020,1,False,1,100.0,mcg,100.0,100.0,1,4.0,0,22,False
+vitamin_b12,223073,All Day Shred Fruit Punch,EA Enhanced,Powder,Other Combinations,2020,0,False,1,100.0,mcg,100.0,100.0,1,6.8,0,15,False
+vitamin_b12,288633,Thyrocsin,Thorne,Capsule,Botanical with Nutrients,2023,1,False,1,100.0,mcg,200.0,200.0,2,2.0,0,9,False
+vitamin_b12,29887,The Foundation Multivitamin,aProven Product,Capsule,Multi-Vitamin and Mineral (MVM),2014,1,False,1,200.0,mcg,200.0,200.0,1,2.0,0,20,False
+vitamin_b12,3020,Metabolic Advantage,Enzymatic Therapy,Capsule,Other Combinations,2011,1,False,1,100.0,mcg,300.0,300.0,3,2.0,0,11,False
+vitamin_b12,30262,LifePak PreNatal,Pharmanex,Other (e.g. tea bag),Other Combinations,2014,1,False,1,8.0,mcg,16.0,16.0,2,1.0,0,29,False
+vitamin_b12,30661,Children's Complete Vitamin & Mineral Drink Lively Lemon!,ProCaps Laboratories,Powder,Multi-Vitamin and Mineral (MVM),2014,1,False,1,18.0,mcg,72.0,18.0,4,18.0,0,27,False
+vitamin_b12,30930,Colon Cleanse Every Day Cleanse,Health Plus,Capsule,Other Combinations,2014,0,False,1,280.0,mcg,280.0,280.0,1,5.0,0,39,False
+vitamin_b12,30945,G Fuel Blue Ice,Gamma Labs,Powder,Other Combinations,2014,1,False,1,250.0,mcg,250.0,250.0,1,7.0,0,42,False
+vitamin_b12,20492,Ultra Osteo Synergy,AB American Biologics,Capsule,Other Combinations,2013,1,False,1,1000.0,mcg,3000.0,1000.0,3,3.0,0,16,False
+vitamin_b12,20578,Vitamin B-12 Gummy Vitamins,Nutrition Now,Gummy or Jelly,Vitamin,2013,0,True,1,500.0,mcg,500.0,500.0,1,2.0,0,4,False
+magnesium,33919,Magnesium Glycinate,Vinco's,Powder,Mineral,2014,0,True,1,300.0,mg,600.0,300.0,2,1.0,0,1,False
+magnesium,255079,Magnesium Glycinate 400,KAL,Softgel Capsule,Mineral,2021,0,True,1,400.0,mg,400.0,400.0,1,2.0,0,6,False
+magnesium,310750,Magnesium Glycinate,BulkSupplements.com,Powder,Mineral,2024,0,True,1,225.0,mg,450.0,225.0,2,1250.0,0,1,False
+magnesium,183588,Magnesium Glycinate 400 mg,The Vitamin Shoppe,Tablet or Pill,Mineral,2018,1,True,1,400.0,mg,400.0,400.0,1,2.0,0,1,False
+magnesium,239374,Magnesium Glycinate 400 mg,aSquared Nutrition,Tablet or Pill,Non-Nutrient/Non-Botanical,2020,1,True,1,400.0,mg,400.0,400.0,1,2.0,0,4,False
+magnesium,183585,Magnesium Glycinate 400 mg,The Vitamin Shoppe,Tablet or Pill,Mineral,2019,1,True,1,400.0,mg,400.0,400.0,1,2.0,0,1,False
+magnesium,253226,Magnesium Glycinate 400,KAL,Tablet or Pill,Mineral,2021,0,True,1,400.0,mg,400.0,400.0,1,2.0,0,3,False
+magnesium,208724,Magnesium Glycinate 400 mg,The Vitamin Shoppe,Tablet or Pill,Mineral,2019,0,True,1,400.0,mg,400.0,400.0,1,2.0,0,1,False
+magnesium,9709,MagSense Magnesium Glycinate Formula,Natural Factors WomenSense,Powder,Other Combinations,2012,1,True,1,280.0,mg,280.0,280.0,1,6.78,0,17,False
+magnesium,241851,Magnesium Glycinate,Carlson,Tablet or Pill,Mineral,2021,1,True,1,400.0,mg,400.0,400.0,1,2.0,0,1,False
+magnesium,77166,Magnesium Glycinate 210 mg Unflavored,Nutricost,Powder,Mineral,2017,1,True,1,210.0,mg,420.0,210.0,2,0.84,0,1,False
+magnesium,329643,Magnesium Glycinate Powder,BulkSupplements.com,Powder,Mineral,2025,0,True,1,400.0,mg,800.0,400.0,2,2200.0,0,1,False
+magnesium,15713,Mega Men 50 Plus,GNC Mega Men,Other (e.g. tea bag),Other Combinations,2012,0,False,1,100.0,mg,100.0,100.0,1,2.0,0,34,False
+magnesium,15732,Adam Tablets,NOW,Tablet or Pill,Other Combinations,2012,1,False,1,100.0,mg,100.0,100.0,1,2.0,0,43,False
+magnesium,15784,Kid Vits Berry Blast,NOW,Tablet or Pill,Other Combinations,2012,1,False,1,10.0,mg,10.0,10.0,1,2.0,0,30,False
+magnesium,15811,Citramins,Thorne Research,Capsule,Mineral,2012,1,False,1,270.0,mg,270.0,270.0,1,3.0,0,13,False
+magnesium,15852,Citramins II,Thorne Research,Capsule,Mineral,2012,1,False,1,270.0,mg,270.0,270.0,1,3.0,0,11,False
+magnesium,15880,Joint Health Tangerine,Emergen-C,Powder,Other Combinations,2012,0,False,1,60.0,mg,180.0,180.0,3,9.3,0,24,False
+magnesium,15896,MSM Lite Citrus Flavored Fizzy Drink Mix,Emergen-C,Powder,Other Combinations,2012,0,False,1,60.0,mg,120.0,60.0,2,4.8,0,17,False
+magnesium,16019,Pure Hawaiian Spirulina Pacifica,Nutrex Hawaii,Powder,Other Combinations,2012,1,False,1,15.0,mg,15.0,15.0,1,1.0,0,19,False
+magnesium,16034,Children's Basic Nutrients,Thorne Research,Capsule,Other Combinations,2013,1,False,1,85.0,mg,85.0,85.0,1,6.0,0,35,False
+magnesium,16138,Cal Mag,Coral,Capsule,Other Combinations,2012,0,False,1,240.0,mg,240.0,240.0,1,3.0,0,23,True
+magnesium,16262,Basic Nutrients V With Copper Without Iron & Iodine,Thorne Research,Capsule,Other Combinations,2012,1,False,0,,mg,,,1,6.0,0,32,False
+magnesium,16800,Multi-Daily Vitamins & Minerals,Nature's Answer,Tablet or Pill,Other Combinations,2012,0,False,1,25.0,mg,25.0,25.0,1,1.0,0,25,False
+magnesium,38405,Every Woman Multivitamin,New Chapter,Tablet or Pill,Botanical with Nutrients,2014,1,False,1,10.0,mg,10.0,10.0,1,2.0,0,53,False
+magnesium,38453,Arthro-Vantage Comprehensive Care,Bricker Labs,Capsule,Other Combinations,2014,0,False,0,,mg,,,2,2.0,0,7,False
+magnesium,39434,Naturalean with 7-Keto,Enzymatic Therapy,Capsule,Other Combinations,2014,1,False,0,,mg,,,2,1.0,0,8,False
+magnesium,39460,Every Man's One Daily Multi,New Chapter,Tablet or Pill,Botanical with Nutrients,2014,1,False,1,5.0,mg,5.0,5.0,1,1.0,0,44,False
+magnesium,39496,Opti-Men,ON Optimum Nutrition,Tablet or Pill,Other Combinations,2014,1,False,1,80.0,mg,80.0,80.0,1,3.0,0,80,False
+magnesium,41496,Alive! Whole Food Energizer No Added Iron,Nature's Way,Capsule,Other Combinations,2015,1,False,1,125.0,mg,125.0,125.0,1,6.0,0,135,False
+magnesium,42670,Complete Menopause,Rainbow Light,Tablet or Pill,Other Combinations,2015,1,False,1,250.0,mg,500.0,500.0,2,4.0,0,41,False
+magnesium,42739,Women's One,Rainbow Light,Tablet or Pill,Other Combinations,2015,1,False,1,100.0,mg,100.0,100.0,1,1.0,0,42,False
+magnesium,42763,Calcium Citrate Chocolate Chewable,Rainbow Light,Other (e.g. tea bag),Botanical with Nutrients,2015,1,False,1,500.0,mg,500.0,500.0,1,3.0,0,17,False
+magnesium,42786,Prenatal One,Rainbow Light,Tablet or Pill,Other Combinations,2015,1,False,1,100.0,mg,100.0,100.0,1,1.0,0,38,False
+magnesium,43008,50+ Mini-Tablet,Rainbow Light,Tablet or Pill,Other Combinations,2015,1,False,1,100.0,mg,100.0,100.0,1,3.0,0,43,False
+magnesium,43017,Active Health Teen,Rainbow Light,Tablet or Pill,Other Combinations,2015,1,False,1,300.0,mg,300.0,300.0,1,3.0,0,57,False
+magnesium,272588,Thyroid Factors,MNP Michael's Naturopathic Programs,Capsule,Botanical with Nutrients,2022,1,False,0,,mg,,,1,3.0,0,8,True
+magnesium,274197,VitalEyes Complete,Metabolic Maintenance,Capsule,Other Combinations,2022,0,False,0,,mg,,,1,3.0,0,26,False
+magnesium,274240,MagTech,NS Natural Stacks,Capsule,Mineral,2022,0,False,1,200.0,mg,400.0,400.0,2,3.0,0,1,False
+magnesium,274300,Immu Cell,Professional Botanicals,Capsule,Other Combinations,2022,0,False,0,,mg,,,3,1.0,0,43,True
+magnesium,274461,Men's Multi 40+,Garden of Life MyKind Organics,Tablet or Pill,Other Combinations,2022,0,False,0,,mg,,,1,2.0,0,57,False
+magnesium,274525,Calm Thoughts,Source Naturals,Tablet or Pill,Other Combinations,2022,0,False,1,350.0,mg,350.0,350.0,1,3.0,0,32,False
+magnesium,274649,Animal Flex Cherry Berry Flavor,Animal,Powder,Other Combinations,2022,0,False,0,,mg,,,1,12.3,0,27,True
+magnesium,27478,"Multi-Nutrients 5 (Boron, Copper, and Iron Free)",Vital Nutrients,Capsule,Other Combinations,2013,1,False,1,200.0,mg,400.0,400.0,2,2.0,0,23,False
+magnesium,274819,Life Force Multiple,Source Naturals,Capsule,Other Combinations,2022,0,False,1,100.0,mg,200.0,100.0,2,4.0,0,56,False
+magnesium,27484,Multi-Nutrients 2 (with Copper & without Iron),Vital Nutrients,Capsule,Multi-Vitamin and Mineral (MVM),2013,1,False,1,275.0,mg,275.0,275.0,1,6.0,0,26,False
+magnesium,274887,Raw One For Men,Garden of Life Vitamin Code,Capsule,Other Combinations,2022,0,False,0,,mg,,,1,1.0,0,58,False
+magnesium,275411,Men,Garden of Life Vitamin Code,Capsule,Other Combinations,2022,1,False,0,,mg,,,1,4.0,0,66,False
+magnesium,280349,Multi For Her,Nature Made,Softgel Capsule,Multi-Vitamin and Mineral (MVM),2022,0,False,1,40.0,mg,40.0,40.0,1,1.0,0,27,False
+magnesium,281136,MultiThera 1 Capsule Formula,Klaire Labs,Capsule,Other Combinations,2023,1,False,1,250.0,mg,250.0,250.0,1,6.0,0,32,False
+magnesium,281390,VitaSpectrum Citrus Flavor,Klaire Labs,Powder,Other Combinations,2023,1,False,1,300.0,mg,300.0,300.0,1,5.5,0,33,False
+magnesium,285050,Mega Vita Gel,Puritan's Pride,Softgel Capsule,Other Combinations,2023,0,False,1,25.0,mg,25.0,25.0,1,2.0,0,30,False
+magnesium,285214,MM6 For Men,Nugevity,Other (e.g. tea bag),Other Combinations,2023,1,False,1,200.0,mg,200.0,200.0,1,1.0,0,46,False
+magnesium,285447,Ultra Woman 50 Plus,Puritan's Pride,Other (e.g. tea bag),Other Combinations,2023,1,False,1,100.0,mg,100.0,100.0,1,2.0,0,53,False
+magnesium,285498,Nootropic Brain Booster,Vimerson Health,Capsule,Other Combinations,2023,0,False,1,0.05,mg,0.05,0.05,1,2.0,0,43,True
+magnesium,285542,DS/SADI Bariatric Multivitamins with 60 mg Iron,ProCare Health,Capsule,Multi-Vitamin and Mineral (MVM),2023,0,False,1,100.0,mg,100.0,100.0,1,1.0,0,22,False
+magnesium,285622,FeelFit Pea Protein Shake Simply1 Strawberry Flavor,Arbonne,Powder,Other Combinations,2023,1,False,1,70.0,mg,140.0,70.0,2,31.0,0,39,False
+magnesium,286019,Daily One,Puritan's Pride,Other (e.g. tea bag),Other Combinations,2023,0,False,1,50.0,mg,50.0,50.0,1,1.0,0,25,False
+magnesium,286086,One Daily Women's Multivitamin,Puritan's Pride,Other (e.g. tea bag),Multi-Vitamin and Mineral (MVM),2023,1,False,0,,mg,,,1,1.0,0,22,False
+magnesium,286439,All Day Immune Support Ester-C Effervescent 1000 mg + Electrolytes Natural Orange Flavor,Puritan's Pride,Powder,Other Combinations,2023,0,False,1,60.0,mg,60.0,60.0,1,10.0,0,28,False
+zinc,248640,Zinc Picolinate,Pure Prescriptions,Capsule,Mineral,2021,0,True,1,30.0,mg,60.0,30.0,2,1.0,0,1,False
+zinc,54275,Zinc Picolinate,Allergy Research Group,Capsule,Mineral,2016,1,True,1,25.0,mg,25.0,25.0,1,1.0,0,1,False
+zinc,183878,Zinc Picolinate,NutriCology,Capsule,Mineral,2018,1,True,1,25.0,mg,25.0,25.0,1,1.0,0,1,False
+zinc,208515,Zinc Picolinate,Allergy Research Group,Capsule,Mineral,2019,0,True,1,25.0,mg,25.0,25.0,1,1.0,0,1,False
+zinc,221290,Zinc Picolinate 50 mg,Nutricost,Capsule,Mineral,2020,1,True,1,50.0,mg,50.0,50.0,1,1.0,0,1,False
+zinc,44452,Zinc Picolinate 22 mg,Solgar,Tablet or Pill,Mineral,2015,1,True,1,22.0,mg,22.0,22.0,1,1.0,0,1,False
+zinc,23026,Zinc Picolinate,Cardiovascular Research,Capsule,Mineral,2013,0,True,1,25.0,mg,25.0,25.0,1,2.0,0,1,False
+zinc,243560,Premium Zinc Picolinate 100 mg,Nutrivein,Capsule,Single Vitamin and Mineral,2021,1,True,1,100.0,mg,100.0,100.0,1,1.0,0,1,False
+zinc,178467,Zinc Picolinate 50 mg,Bluebonnet,Capsule,Mineral,2018,1,True,1,50.0,mg,50.0,50.0,1,1.0,0,1,False
+zinc,294317,Zinc Picolinate,BulkSupplements.com,Softgel Capsule,Vitamin,2023,0,True,1,11.0,mg,11.0,11.0,1,1.0,0,1,False
+zinc,14919,Zinc Picolinate 50 mg,NOW,Capsule,Mineral,2012,1,True,1,50.0,mg,50.0,50.0,1,1.0,0,1,False
+zinc,23720,Zinc Picolinate,DaVinci Laboratories Of Vermont,Capsule,Single Vitamin and Mineral,2013,0,True,1,15.0,mg,15.0,15.0,1,1.0,0,2,False
+zinc,277260,"Hair, Skin & Nails",Nature's Truth,Softgel Capsule,Other Combinations,2022,1,False,1,7.5,mg,7.5,7.5,1,3.0,0,24,False
+zinc,277376,Immuno Plus,Priority One Nutritional Supplements,Tablet or Pill,Other Combinations,2022,0,False,1,8.0,mg,24.0,24.0,3,2.0,0,18,False
+zinc,277416,Calcium Magnesium & Zinc with Vitamin D3,up&up,Other (e.g. tea bag),Other Combinations,2022,1,True,1,15.0,mg,15.0,15.0,1,3.0,0,4,False
+zinc,277429,For Men Under 50 Multivitamin Multimineral,up&up,Tablet or Pill,Other Combinations,2022,0,False,1,11.0,mg,11.0,11.0,1,1.0,0,31,False
+zinc,277466,Calcium Magnesium & Zinc,Trader Joe's,Tablet or Pill,Mineral,2022,0,True,1,15.0,mg,15.0,15.0,1,2.0,0,3,False
+zinc,277522,Liver Formula,Bel-Air Nutrition Corp,Capsule,Other Combinations,2022,0,False,1,30.0,mg,30.0,30.0,1,2.0,0,24,True
+zinc,277634,Multi-Vitamin,Alani Nu Self,Softgel Capsule,Other Combinations,2023,0,False,1,15.0,mg,15.0,15.0,1,2.0,0,28,False
+zinc,277732,Women's 73 Nutrient Soft-Gel Multi,Nature's Secret,Softgel Capsule,Other Combinations,2023,0,False,1,15.0,mg,15.0,15.0,1,2.0,0,88,False
+zinc,277785,First Thing,Beachbody,Powder,Other Combinations,2022,0,False,1,2.75,mg,2.75,2.75,1,7.5,0,26,False
+zinc,277840,Bone Growth Factor,TriVita,Capsule,Other Combinations,2022,0,False,1,5.0,mg,5.0,5.0,1,2.0,0,21,True
+zinc,277871,Food Based Women's Multi,BIOVEA,Tablet or Pill,Other Combinations,2023,0,False,1,15.0,mg,15.0,15.0,1,2.0,0,49,False
+zinc,277882,Alive! Men's Gummy Multivitamin Delicious Fruit Flavored,Nature's Way,Gummy or Jelly,Other Combinations,2022,1,False,1,3.6,mg,3.6,3.6,1,2.0,0,50,False
+zinc,333206,Max for Women Iron Free,Country Life,Capsule,Other Combinations,2025,0,False,1,15.0,mg,15.0,15.0,1,4.0,0,36,False
+zinc,333290,Core Daily-1 for Men 50+,Country Life,Tablet or Pill,Other Combinations,2025,0,False,1,5.0,mg,5.0,5.0,1,1.0,0,80,False
+zinc,333411,Hair Gummies Sugar Free Strawberry Flavor,Codeage,Gummy or Jelly,Other Combinations,2025,0,False,1,2.7,mg,2.7,2.7,1,2.0,0,17,False
+zinc,334605,Lift Caps,Life Priority,Capsule,Other Combinations,2025,0,False,1,3.0,mg,12.0,3.0,4,2.0,0,16,False
+zinc,208048,Men's 55+ Multivitamin,Innate Response Formulas,Tablet or Pill,Botanical with Nutrients,2019,0,False,1,15.0,mg,15.0,15.0,1,2.0,0,22,False
+zinc,208071,Men's Multivitamin,Innate Response Formulas,Tablet or Pill,Botanical with Nutrients,2019,0,False,1,22.5,mg,22.5,22.5,1,2.0,0,22,False
+zinc,208141,Women's 40+ Multivitamin,Innate Response Formulas,Tablet or Pill,Multi-Vitamin and Mineral (MVM),2019,0,False,1,15.0,mg,15.0,15.0,1,2.0,0,23,False
+zinc,209404,Multi Complete,Nature Made,Softgel Capsule,Multi-Vitamin and Mineral (MVM),2019,0,False,1,15.0,mg,15.0,15.0,1,1.0,0,27,False
+zinc,2095,Super Chelated Multi-Mineral,Vitamin World,Other (e.g. tea bag),Mineral,2011,1,False,1,10.0,mg,10.0,10.0,1,2.0,0,13,False
+zinc,209590,Concentrated Ultra Prostagen,Metagenics,Tablet or Pill,Other Combinations,2019,1,False,1,7.5,mg,7.5,7.5,1,1.0,0,11,False
+zinc,209606,UltraClear Renew Natural Berry Flavor,Metagenics,Powder,Other Combinations,2020,1,False,1,11.0,mg,22.0,22.0,2,40.0,0,58,False
+zinc,209648,MetaGlycemX,Metagenics,Tablet or Pill,Other Combinations,2019,1,False,1,9.0,mg,9.0,9.0,1,2.0,0,21,False
+zinc,604,Vitamins For The Hair,Vitamin World,Unknown,Other Combinations,2011,0,False,1,15.0,mg,15.0,15.0,1,1.0,0,15,False
+zinc,60539,Life Extension Mix Capsules,Life Extension,Capsule,Other Combinations,2016,1,False,1,35.0,mg,35.0,35.0,1,14.0,0,67,False
+zinc,60579,Skinny Gut Ultimate Shake Natural Chocolate Flavor,Renew Life,Powder,Other Combinations,2016,1,False,1,4.5,mg,4.5,4.5,1,41.0,0,71,False
+zinc,60630,Ultra Protein Plus Vanilla Bean Flavor,Douglas Laboratories,Powder,Other Combinations,2016,1,False,1,5.0,mg,5.0,5.0,1,30.2,0,38,False
+zinc,60680,DNA Protection Formula,Life Extension,Capsule,Other Combinations,2016,1,False,1,8.0,mg,8.0,8.0,1,1.0,0,6,False
+zinc,60739,Life Extension Mix Capsules Without Copper,Life Extension,Capsule,Other Combinations,2016,1,False,1,35.0,mg,70.0,70.0,2,7.0,0,64,False
+zinc,60894,Multivitamin Gummies,Well At Walgreens,Gummy or Jelly,Multi-Vitamin and Mineral (MVM),2016,0,False,1,2.5,mg,2.5,2.5,1,2.0,0,13,False
+zinc,46988,Chewable Adult Multi,Country Life,Other (e.g. tea bag),Other Combinations,2015,1,False,1,5.0,mg,5.0,5.0,1,1.0,0,31,False
+zinc,47009,Vitamins 4 Hair,Indiana Botanic Gardens,Tablet or Pill,Other Combinations,2015,1,False,1,50.0,mg,50.0,50.0,1,2.0,0,18,False
+zinc,47075,Maximum Vibrance,Vibrant Health,Powder,Other Combinations,2015,1,False,1,0.66,mg,1.32,0.66,2,23.5,0,138,False
+zinc,47234,Amplified Wheybolic Extreme 60 Casein Vanilla Frosting,GNC Pro Performance AMP,Powder,Other Combinations,2015,0,False,1,16.0,mg,16.0,16.0,1,83.0,0,41,False
+zinc,4727,Men's Life Rx Elite,ProCaps Laboratories,Capsule,Other Combinations,2012,1,False,1,30.0,mg,30.0,30.0,1,6.0,0,36,False
+zinc,303605,Foundation Essentials,XYMOGEN,Other (e.g. tea bag),Other Combinations,2024,1,False,1,6.5,mg,6.5,6.5,1,1.0,0,38,True
+zinc,303707,Immune Essentials Daily,XYMOGEN,Capsule,Other Combinations,2023,0,False,1,20.0,mg,20.0,20.0,1,2.0,0,6,False
+zinc,306597,Every Breath You Take,Love Me Nutrition,Capsule,Other Combinations,2024,0,False,1,16.0,mg,16.0,16.0,1,2.0,0,10,False
+zinc,306655,Calcium Magnesium Zinc,Nature's Truth,Other (e.g. tea bag),Mineral,2024,1,True,1,15.0,mg,15.0,15.0,1,3.0,0,3,False
+zinc,306730,Just 4 Kidz Multivitamin + Probiotic Gummies Natural Berry Punch Flavor,Nature's Truth,Gummy or Jelly,Other Combinations,2024,0,False,2,1.5,mg,1.5,1.5,1,1.0,0,32,False
+zinc,306742,Liver Health Formula,Nature's Truth,Softgel Capsule,Other Combinations,2024,0,False,1,30.0,mg,30.0,30.0,1,2.0,0,17,False
+zinc,306751,Prenatal Formula,SmartyPants,Capsule,Other Combinations,2024,0,False,1,4.5,mg,4.5,4.5,1,1.0,0,35,False
+zinc,306841,C + Zinc Natural Orange Vanilla Flavor,VitaMist,Liquid,Single Vitamin and Mineral,2024,0,True,1,1.0,mg,1.0,1.0,1,0.47,0,2,False
+zinc,306878,Bone Mineral Formula,Beyond Health,Tablet or Pill,Multi-Vitamin and Mineral (MVM),2024,0,False,1,10.0,mg,10.0,10.0,1,4.0,0,18,False
+zinc,306998,Elderberry Gummies,IVL,Gummy or Jelly,Botanical with Nutrients,2024,0,False,1,5.0,mg,5.0,5.0,1,2.0,0,8,False
+zinc,307271,Echinacea With Zinc & Vitamin C,Oregon's Wild Harvest,Capsule,Botanical with Nutrients,2024,0,True,1,30.0,mg,60.0,60.0,2,2.0,0,4,False
+zinc,307411,Kid's Chewable Zinc 5 mg Natural Mixed Berry Flavor,Carlson,Tablet or Pill,Mineral,2024,0,True,1,5.0,mg,5.0,5.0,1,1.0,0,5,False
+ashwagandha,323200,Ashwagandha,Oregon's Wild Harvest,Capsule,Botanical,2025,0,True,1,1200.0,mg,3600.0,3600.0,3,1.0,0,1,False
+ashwagandha,210829,Ashwagandha Extract,Seeking Health,Capsule,Botanical,2020,0,True,1,420.0,mg,420.0,420.0,1,1.0,0,1,False
+ashwagandha,180525,Ashwagandha,Moringa Source,Liquid,Botanical,2018,1,True,1,,mg,,,3,0.25,0,1,False
+ashwagandha,250553,Super Ashwagandha 600 mg,SuperSmart,Capsule,Botanical,2021,1,True,1,600.0,mg,1200.0,1200.0,2,1.0,0,1,False
+ashwagandha,74939,Ashwagandha,Herbal Hills,Capsule,Botanical,2017,0,True,1,350.0,mg,700.0,700.0,2,1.0,0,1,False
+ashwagandha,229574,Ashwagandha,Bixa Botanical,Capsule,Botanical,2020,0,True,1,450.0,mg,900.0,900.0,2,1.0,0,1,False
+ashwagandha,221252,Ashwagandha,Nature's Sunshine,Capsule,Botanical,2020,0,True,1,600.0,mg,600.0,600.0,1,2.0,0,6,True
+ashwagandha,13653,Ashwagandha 450 mg,Nature's Plus Herbal Actives,Capsule,Botanical,2013,1,True,1,450.0,mg,450.0,450.0,1,1.0,0,1,False
+ashwagandha,44575,Ashwagandha Root,Gaia Herbs Single Herbs,Capsule,Botanical,2015,1,True,2,350.0,mg,700.0,700.0,2,1.0,0,3,False
+ashwagandha,80197,Ashwagandha,Himalaya,Other (e.g. tea bag),Botanical,2017,1,True,3,670.0,mg,670.0,670.0,1,1.0,0,3,False
+ashwagandha,328593,Ashwagandha Extra Strength,Built By Nature,Capsule,Botanical,2025,0,True,1,650.0,mg,1300.0,1300.0,2,1.0,0,2,False
+ashwagandha,25775,Ashwagandha,Himalaya,Other (e.g. tea bag),Botanical,2013,1,True,3,670.0,mg,670.0,670.0,1,1.0,0,3,False
+ashwagandha,307430,Ashwagandha Alcohol-Free,Herb Pharm,Liquid,Botanical,2024,0,True,1,833.0,mg,2499.0,1666.0,3,0.7,0,2,False
+ashwagandha,288918,Ashwagandha Non-Alcohol,Hawaii Pharm,Liquid,Botanical,2023,1,True,1,1156.0,mg,4624.0,1156.0,4,1.0,0,1,False
+ashwagandha,256695,Organic Ashwagandha Powder,Micro Ingredients,Powder,Botanical,2021,0,True,1,2000.0,mg,6000.0,6000.0,3,2.0,0,1,False
+ashwagandha,258054,BrainWave Plus,Allergy Research Group,Capsule,Other Combinations,2021,0,False,1,100.0,mg,300.0,100.0,3,4.0,0,13,False
+ashwagandha,275709,Triumph,Cutler Nutrition,Capsule,Other Combinations,2022,0,False,1,600.0,mg,600.0,600.0,1,2.0,0,6,False
+ashwagandha,317737,Daily Balance,Bragg,Capsule,Other Combinations,2024,0,False,1,125.0,mg,125.0,125.0,1,3.0,0,6,False
+ashwagandha,271113,Red White & Boom Back In Black Lemonade,'Merica Labz,Powder,Other Combinations,2022,0,False,1,600.0,mg,600.0,600.0,1,20.5,0,11,False
+ashwagandha,258049,BrainWave Plus,Allergy Research Group,Capsule,Other Combinations,2021,0,False,1,100.0,mg,300.0,100.0,3,4.0,0,13,False
+ashwagandha,228422,CoEnzymated Adrenal Health,Emerald,Capsule,Other Combinations,2020,1,False,1,250.0,mg,250.0,250.0,1,2.0,0,38,True
+ashwagandha,181203,CoEnzymated Adrenal Health,Emerald,Capsule,Other Combinations,2018,1,False,1,250.0,mg,250.0,250.0,1,2.0,0,38,True
+ashwagandha,298089,HARD Extreme Pineapple Strawberry,Core Nutritionals,Powder,Other Combinations,2023,0,False,1,600.0,mg,2400.0,1200.0,4,1.95,0,7,False
+ashwagandha,271644,Red White & Boom Fresa Lima,'Merica Labz,Powder,Other Combinations,2022,0,False,1,600.0,mg,600.0,600.0,1,20.3,0,11,False
+ashwagandha,24003,Good Mood Tonic Compound,Herb Pharm,Liquid,Botanical,2013,0,False,1,,mg,,,4,40.0,1,5,False
+ashwagandha,313010,Testosil,Leading Edge Health,Capsule,Botanical with Nutrients,2024,0,False,1,300.0,mg,600.0,300.0,2,4.0,0,12,False
+ashwagandha,316380,Menopause Support,NATURELO Premium Supplements,Capsule,Other Combinations,2024,0,False,1,250.0,mg,250.0,250.0,1,2.0,0,8,False
+ashwagandha,282379,Testro-X,UMZU,Capsule,Other Combinations,2023,1,False,1,400.0,mg,400.0,400.0,1,3.0,0,10,False
+ashwagandha,246829,ZuSleep Apple Cinnamon Flavor,UMZU,Powder,Botanical with Nutrients,2021,0,False,1,300.0,mg,300.0,300.0,1,5.0,0,6,False
+ashwagandha,177265,Adrenal,RidgeCrest Herbals,Capsule,Other Combinations,2018,1,False,2,125.0,mg,250.0,250.0,2,2.0,0,27,False
+ashwagandha,246810,Thyrite,UMZU,Capsule,Other Combinations,2021,1,False,1,350.0,mg,350.0,350.0,1,4.0,0,12,False
+ashwagandha,335767,Sleep Performance Shot,Magic Mind,Liquid,Other Combinations,2025,0,False,1,,mg,,,1,2.0,1,18,False
+ashwagandha,210880,Optimal Adrenal,Seeking Health,Capsule,Other Combinations,2020,0,False,2,200.0,mg,200.0,200.0,1,3.0,0,28,False
+ashwagandha,298087,HARD,Core Nutritionals,Capsule,Other Combinations,2023,0,False,1,600.0,mg,2400.0,1800.0,4,1.0,0,5,False
+ashwagandha,235436,Cutler Safeguard,Cutler Nutrition,Capsule,Other Combinations,2020,0,False,1,125.0,mg,125.0,125.0,1,3.0,0,26,False
+ashwagandha,26966,Cell Energy with Cordyceps Sinensis,Vinco's,Capsule,Other Combinations,2013,1,False,1,200.0,mg,600.0,400.0,3,4.0,0,11,False
+ashwagandha,308967,Thyroid Health 1,Professional Botanicals,Capsule,Other Combinations,2024,0,False,1,,mg,,,3,2.0,1,18,True
+ashwagandha,308974,Liver Detox,Professional Botanicals,Capsule,Other Combinations,2024,0,False,1,,mg,,,3,1.0,1,21,True
+ashwagandha,308978,Znac,Professional Botanicals,Capsule,Other Combinations,2024,0,False,1,,mg,,,2,2.0,1,23,True
+ashwagandha,308980,Ultimate Fiber,Professional Botanicals,Capsule,Other Combinations,2024,0,False,1,,mg,,,1,1.0,1,14,True
+ashwagandha,308987,Leaky Gut,Professional Botanicals,Capsule,Other Combinations,2024,0,False,1,,mg,,,3,1.0,1,27,True
+ashwagandha,310091,Serene Goddess,Warp Wellness,Capsule,Other Combinations,2024,0,False,1,,mg,,,1,2.0,1,29,True
+ashwagandha,312849,MenoSolve plus Probiotics,Greens First Female,Capsule,Other Combinations,2024,0,False,1,75.0,mg,75.0,75.0,1,2.0,0,20,False
+ashwagandha,313088,Glandular System,Nature's Sunshine,Capsule,Other Combinations,2024,0,False,1,,mg,,,2,4.0,1,59,True
+ashwagandha,313848,Cortisol Manager Allergen Free,Integrative Therapeutics,Capsule,Other Combinations,2024,0,False,1,,mg,,,1,2.0,1,10,True
+ashwagandha,31669,Halotropin,PS ProSupps,Capsule,Other Combinations,2014,1,False,1,,mg,,,3,1.0,1,22,False
+ashwagandha,319951,Super Greens Mixed Berry Flavor,BIOHM,Powder,Other Combinations,2024,0,False,1,,mg,,,1,8.0,1,51,False
+ashwagandha,321585,Thyro-Excel,MuscleForce,Capsule,Other Combinations,2025,0,False,1,50.0,mg,100.0,100.0,2,2.0,0,20,False
+ashwagandha,307872,Mdrive Testosterone Support,DreamBrands,Capsule,Other Combinations,2024,0,False,1,600.0,mg,600.0,600.0,1,2.0,0,17,False
+ashwagandha,309886,Veda Balance Brain,Prajna Ayurveda,Capsule,Other Combinations,2024,1,False,1,600.0,mg,600.0,600.0,1,2.0,0,9,False
+ashwagandha,313091,Joint Health,Nature's Sunshine,Capsule,Botanical,2024,0,False,1,,mg,,,3,2.0,1,15,True
+ashwagandha,321284,Estro-Test,Fight Labs,Capsule,Other Combinations,2024,0,False,1,,mg,,,2,1.0,1,7,True
+ashwagandha,322266,Cortisol Management,Klaire Labs,Capsule,Botanical,2024,0,False,1,85.0,mg,255.0,255.0,3,1.0,0,3,False
+ashwagandha,322885,Thyrizol,ProEnzol,Capsule,Other Combinations,2024,0,False,1,,mg,,,1,2.0,1,11,False
+ashwagandha,323144,Libido-Max Pink,Applied Nutrition,Softgel Capsule,Other Combinations,2025,0,False,1,,mg,,,2,2.0,1,18,False
+ashwagandha,323261,ProCell,APOPTOSIS Nutraceuticals,Capsule,Botanical,2025,0,False,1,650.0,mg,1300.0,1300.0,2,1.0,0,2,False
+ashwagandha,323601,Mood-Ease,Earth Friend Herb Co.,Liquid,Botanical,2024,0,False,1,,mg,,,3,10.0,1,15,False
+ashwagandha,3251,Om,Highland Laboratories,Tablet or Pill,Other Combinations,2011,0,False,1,125.0,mg,250.0,250.0,2,2.0,0,10,False
+ashwagandha,305670,Women's Libido,Crystal Star,Capsule,Other Combinations,2024,0,False,1,,mg,,,2,2.0,1,19,False
+ashwagandha,305796,Organic Super Greens,Ancient Nutrition,Powder,Other Combinations,2024,0,False,1,,mg,,,1,8.0,1,46,False
+creatine,205180,Creatine Monohydrate,NOW Sports,Powder,Non-Nutrient/Non-Botanical,2019,1,True,1,5.0,g,20.0,15.0,4,1.5,0,1,False
+creatine,277480,Creatine Monohydrate,NOW Sports,Powder,Non-Nutrient/Non-Botanical,2022,1,True,1,5.0,g,20.0,15.0,4,5.0,0,1,False
+creatine,205209,Creatine Monohydrate,NOW Sports,Capsule,Non-Nutrient/Non-Botanical,2019,1,True,1,4.5,g,18.0,4.5,4,6.0,0,1,False
+creatine,37020,Creatine Monohydrate,NOW Sports,Powder,Amino acid/Protein,2014,1,True,1,5.0,g,20.0,5.0,4,5.0,0,2,False
+creatine,40297,Creatine Monohydrate,NOW Sports,Powder,Non-Nutrient/Non-Botanical,2014,1,True,1,5.0,g,20.0,5.0,4,5.0,0,1,False
+creatine,40296,Creatine Monohydrate,NOW Sports,Powder,Non-Nutrient/Non-Botanical,2014,1,True,1,5.0,g,20.0,5.0,4,5.0,0,1,False
+creatine,245306,Creatine Monohydrate,NOW Sports,Capsule,Non-Nutrient/Non-Botanical,2021,1,True,1,4.5,g,4.5,4.5,1,6.0,0,1,False
+creatine,62383,Creatine Monohydrate,NOW Sports,Powder,Non-Nutrient/Non-Botanical,2016,1,True,1,5.0,g,20.0,15.0,4,5.0,0,1,False
+creatine,205212,Micronized Creatine Monohydrate,NOW Sports,Powder,Non-Nutrient/Non-Botanical,2019,1,True,1,4.2,g,16.8,4.2,4,1.5,0,1,False
+creatine,245315,Micronized Creatine Monohydrate,NOW Sports,Powder,Non-Nutrient/Non-Botanical,2021,0,True,1,4.2,g,4.2,4.2,1,1.5,0,1,False
+creatine,13018,Creatine Monohydrate,NOW Sports,Powder,Non-Nutrient/Non-Botanical,2012,1,True,1,5.0,g,20.0,15.0,4,5.0,0,2,False
+creatine,36869,Creatine Monohydrate,Pure Advantage,Powder,Non-Nutrient/Non-Botanical,2014,1,True,1,5.0,g,5.0,5.0,1,2.0,0,1,False
+creatine,219842,LIT AF Gummy Worm,GNC Beyond Raw,Powder,Other Combinations,2020,0,False,1,2.0,g,2.0,2.0,1,22.98,0,20,False
+creatine,17664,Creatine 300,PS ProSupps,Powder,Non-Nutrient/Non-Botanical,2013,1,True,1,5.0,g,5.0,5.0,1,5.0,0,1,False
+creatine,82951,COR-Performance Gainer Vanilla,Cellucor,Powder,Other Combinations,2018,0,False,1,,g,,,4,87.0,1,16,True
+creatine,323177,Creagen Creatine Matrix Blue Razz,PS ProSupps,Powder,Other Combinations,2025,0,True,1,3.0,g,3.0,3.0,1,14.6,0,6,False
+creatine,76385,Prepare Tropical Mango Flavor,Herbalife 24,Powder,Other Combinations,2017,1,False,1,2.1,g,2.1,2.1,1,16.0,0,16,False
+creatine,243022,Strawberry Lemonade,GNC Beyond Raw,Powder,Other Combinations,2021,0,False,1,1.5,g,1.5,1.5,1,13.75,0,16,False
+creatine,219813,LIT Rainbow Candy,GNC Beyond Raw,Powder,Other Combinations,2020,0,False,1,1.5,g,1.5,1.5,1,13.86,0,16,False
+creatine,219972,LIT Cotton Candy,GNC Beyond Raw,Powder,Other Combinations,2020,0,False,1,1.5,g,1.5,1.5,1,13.52,0,15,False
+creatine,220004,LIT Iced Tea Lemonade,GNC Beyond Raw,Powder,Other Combinations,2020,0,False,1,1.5,g,1.5,1.5,1,13.6,0,14,False
+creatine,78148,LIT Gummy Worm,GNC Beyond Raw,Powder,Other Combinations,2017,0,False,1,1.5,g,1.5,1.5,1,13.76,0,14,False
+creatine,75022,Amplified Wheybolic Extreme 60 Power Chocolate Fudge,GNC Pro Performance AMP,Powder,Other Combinations,2017,1,False,1,6.0,g,12.0,6.0,2,85.0,0,43,False
+creatine,27809,Amplified Wheybolic Extreme 60 Power French Vanilla,GNC Pro Performance AMP,Powder,Other Combinations,2013,0,False,1,6.0,g,12.0,6.0,2,86.0,0,49,False
+creatine,22453,KreAlkalyn Pro Buffered Creatine,Designs for Health,Capsule,Non-Nutrient/Non-Botanical,2013,0,True,1,1.8,g,1.8,1.8,1,2.0,0,1,False
+creatine,53426,Super Charge! Grape,Labrada,Powder,Other Combinations,2015,0,False,1,5.0,g,5.0,5.0,1,27.0,0,29,False
+creatine,47858,Creatine Drive Unflavored,Nutrex Research,Powder,Non-Nutrient/Non-Botanical,2015,1,True,1,5.0,g,10.0,5.0,2,5.0,0,1,False
+creatine,174180,Elite Mass Double Chocolate,Dymatize,Powder,Other Combinations,2018,1,False,1,1.0,g,1.0,1.0,1,150.0,0,28,False
+creatine,13119,Kre-Alkalyn Creatine,NOW Sports,Capsule,Non-Nutrient/Non-Botanical,2012,1,True,1,1.5,g,6.0,3.0,4,2.0,0,1,False
+creatine,12900,PHOSFLEX Creatine Sugar Free Fruit Punch,Betancourt Nutrition,Powder,Other Combinations,2012,0,True,0,,g,,,1,45.0,0,10,False
+creatine,62407,Kre-Alkalyn Creatine,NOW Sports,Capsule,Non-Nutrient/Non-Botanical,2016,1,True,1,1.5,g,6.0,3.0,4,2.0,0,1,False
+creatine,58294,Creatine DNA Unflavored,BSN,Powder,Non-Nutrient/Non-Botanical,2016,1,True,1,5.0,g,5.0,5.0,1,5.15,0,1,False
+creatine,328536,Creatine Unflavored,BSN,Powder,Non-Nutrient/Non-Botanical,2025,0,True,1,5.0,g,5.0,5.0,1,5.0,0,1,False
+creatine,297633,TruCreatine 3 g,PEScience,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,3.0,g,3.0,3.0,1,4.0,0,1,False
+creatine,302421,Super Mass Gainer Rich Chocolate,Dymatize,Powder,Other Combinations,2024,0,False,1,2.0,g,2.0,2.0,1,335.0,0,24,False
+creatine,302420,Super Mass Gainer Rich Chocolate,Dymatize,Powder,Other Combinations,2024,0,False,1,2.0,g,2.0,2.0,1,335.0,0,24,False
+creatine,53442,Ultimate Protein System Vanilla,BioChem Sports,Powder,Amino acid/Protein,2015,0,False,1,,g,,,1,28.4,1,28,True
+creatine,56085,Xxtra Clean Herbal Cleanse Tropical Fruit Flavor,Detoxify Brand,Liquid,Other Combinations,2016,1,False,1,0.625,g,0.625,0.625,1,20.0,0,28,False
+creatine,58324,Pre-Gro Delicious Lemon Drop Supreme,iSatori,Powder,Other Combinations,2016,0,False,2,4.5,g,4.5,4.5,1,16.0,0,27,False
+creatine,58347,Energized Training Formula Fruit Punch,True Athlete,Powder,Other Combinations,2016,1,False,1,1.0,g,1.0,1.0,1,10.8,0,7,False
+creatine,63149,Pre-Workout Explosioin Fruit Punch,Six Star Pro Nutrition,Powder,Other Combinations,2016,0,False,1,1.5,g,3.0,1.5,2,7.0,0,20,False
+creatine,67132,Pre-Workout Ignition Elite Series Fruit Punch,Six Star Pro Nutrition,Powder,Other Combinations,2016,0,False,1,,g,,,1,18.0,1,8,False
+creatine,70035,X8 Lemonade,Ubervita,Powder,Other Combinations,2017,1,False,1,,g,,,1,1.0,1,7,True
+creatine,72260,CreAbolic Exotic Punch,Chaotic-Labz,Powder,Other Combinations,2017,0,False,3,,g,,,2,6.5,3,6,False
+creatine,80686,Training Formula,True Athlete,Powder,Other Combinations,2017,0,False,1,1.0,g,1.0,1.0,1,8.1,0,6,False
+creatine,65928,Universal Gain Fast 3100 Strawberry Shake,Universal,Powder,Other Combinations,2016,0,False,1,,g,,,3,229.0,1,68,False
+creatine,6637,Anabolic Switch Multi-Phasic Anabolic Creatine,MRI,Powder,Other Combinations,2012,0,True,5,,g,,,2,45.0,5,33,False
+creatine,66602,Prodrene Vanilla Flavor,NewtonEverett,Powder,Other Combinations,2016,1,False,1,5.0,g,5.0,5.0,1,65.0,0,52,False
+creatine,228105,SuperPump MAX Orange Cooler,Gaspari Nutrition,Powder,Other Combinations,2020,0,False,1,1.3,g,1.3,1.3,1,32.0,0,32,True
+creatine,228775,C4 Dynasty MMXX Strawberry Lemonade,Cellucor,Powder,Other Combinations,2020,0,False,3,5.0,g,5.0,5.0,1,28.4,0,23,False
+creatine,229547,Mass XXX Strawberry,GNC AMP Advanced Muscle Performance,Powder,Other Combinations,2020,0,False,2,1.2000000000000002,g,2.4000000000000004,1.2000000000000002,2,205.0,0,27,False
+creatine,20070,Creatine Max,Apex,Tablet or Pill,Other Combinations,2013,1,True,1,2.0,g,2.0,2.0,1,4.0,0,2,False
+creatine,201332,PRE Sweet Tart,Bodycor Naturals,Powder,Other Combinations,2019,1,False,1,,g,,,1,36.0,1,14,True
+creatine,202633,Carbon Prep Cranberry Grape,Biolayne,Powder,Other Combinations,2019,0,False,1,3.0,g,3.0,3.0,1,17.3,0,13,False
+creatine,210630,intraMAX 2.0 Peach Mango Flavor,Drucker Labs,Liquid,Other Combinations,2020,1,False,1,,g,,,1,1.0,1,318,True
+creatine,243812,Bulk 1340 Double Chocolate,GNC Pro Performance,Powder,Other Combinations,2021,0,False,1,2.0,g,4.0,2.0,2,360.0,0,85,False
+creatine,249621,Creature,Beast Sports Nutrition,Capsule,Other Combinations,2021,0,False,3,,g,,,2,3.0,3,13,False
+creatine,249657,Creatine,Musclegen Performance Nutrition,Powder,Non-Nutrient/Non-Botanical,2021,0,True,1,5.0,g,5.0,5.0,1,5.0,0,1,False
+creatine,10939,MitoTone,Douglas Laboratories,Tablet or Pill,Other Combinations,2012,1,False,1,0.2,g,0.2,0.2,1,2.0,0,17,False
+creatine,15668,Advanced Creatine Blast Grape,MET-Rx,Powder,Other Combinations,2012,1,True,4,6.122,g,12.244,6.122,2,48.0,3,22,False
+l_theanine,81908,L-Theanine With Suntheanine 150 mg,Doctor's Best,Capsule,Non-Nutrient/Non-Botanical,2017,1,True,1,150.0,mg,150.0,150.0,1,1.0,0,1,False
+l_theanine,176534,L-Theanine 150 mg,Bluebonnet,Capsule,Non-Nutrient/Non-Botanical,2018,1,True,1,150.0,mg,150.0,150.0,1,1.0,0,1,False
+l_theanine,303742,L-Theanine,XYMOGEN,Capsule,Amino acid/Protein,2023,0,True,1,400.0,mg,800.0,800.0,2,2.0,0,1,False
+l_theanine,203818,L-Theanine 200 mg,Bluebonnet,Capsule,Non-Nutrient/Non-Botanical,2019,0,True,1,200.0,mg,200.0,200.0,1,1.0,0,1,False
+l_theanine,293999,L-Theanine,Pure Encapsulations,Capsule,Non-Nutrient/Non-Botanical,2023,1,True,1,400.0,mg,1200.0,400.0,3,2.0,0,1,False
+l_theanine,337162,L-Theanine,Dr. Berg,Capsule,Other Combinations,2025,0,True,1,200.0,mg,600.0,600.0,3,1.0,0,10,True
+l_theanine,310543,L-Theanine + Caffeine,Sports Research,Softgel Capsule,Other Combinations,2024,0,True,1,200.0,mg,400.0,200.0,2,1.0,0,6,False
+l_theanine,29356,L-Theanine 200 mg,VitaCeutical Labs,Capsule,Non-Nutrient/Non-Botanical,2014,0,True,1,200.0,mg,200.0,200.0,1,1.0,0,1,False
+l_theanine,25290,L-Theanine,Enzymatic Therapy,Capsule,Non-Nutrient/Non-Botanical,2013,1,True,1,100.0,mg,300.0,200.0,3,1.0,0,1,False
+l_theanine,338185,L-Theanine,SuperiorLabs,Capsule,Non-Nutrient/Non-Botanical,2025,0,True,1,250.0,mg,500.0,250.0,2,1.0,0,1,False
+l_theanine,288299,L-Theanine 200 mg,DaVinci Laboratories,Capsule,Non-Nutrient/Non-Botanical,2023,1,True,1,200.0,mg,200.0,200.0,1,1.0,0,1,False
+l_theanine,58061,L-Theanine,Enzymatic Therapy,Capsule,Non-Nutrient/Non-Botanical,2016,1,True,1,100.0,mg,300.0,100.0,3,2.0,0,1,False
+l_theanine,49741,RelaxMax,XYMOGEN,Powder,Other Combinations,2015,1,False,1,50.0,mg,100.0,50.0,2,3.0,0,5,False
+l_theanine,6125,RelaxMax,XYMOGEN,Powder,Other Combinations,2012,1,False,1,50.0,mg,200.0,50.0,4,3.0,0,5,False
+l_theanine,182428,Hydroxycut Hardcore Elite,MuscleTech Performance Series,Capsule,Other Combinations,2018,0,False,1,100.0,mg,200.0,100.0,2,2.0,0,6,False
+l_theanine,320539,Sleep+ Immune,Quantum Health,Capsule,Other Combinations,2025,0,False,1,,mg,,,1,1.0,1,8,True
+l_theanine,64673,PM Formula,Integrative Therapeutics,Tablet or Pill,Botanical,2016,1,False,1,50.0,mg,50.0,50.0,1,1.0,0,5,False
+l_theanine,320540,Sleep+ Immune Extra Strength,Quantum Health,Capsule,Other Combinations,2025,0,False,1,,mg,,,1,1.0,1,8,True
+l_theanine,24835,Platinum Tri-Celle Casein Vanilla Bliss,ON Optimum Nutrition,Powder,Amino acid/Protein,2013,0,False,0,,mg,,,1,41.0,0,16,False
+l_theanine,255872,Hydroxycut Hardcore Elite,MuscleTech,Capsule,Other Combinations,2021,0,False,1,100.0,mg,100.0,100.0,1,2.0,0,6,False
+l_theanine,249127,Seredyn,BioNeurix,Capsule,Other Combinations,2021,0,False,1,,mg,,,3,2.0,1,7,True
+l_theanine,78840,Day,Natrol,Tablet or Pill,Other Combinations,2017,1,False,1,50.0,mg,100.0,50.0,2,1.0,0,5,False
+l_theanine,54704,Mellow Mood With GABA,Carlson,Capsule,Other Combinations,2015,0,False,1,100.0,mg,300.0,100.0,3,1.0,0,11,False
+l_theanine,181525,Relax & Focus,ENZO,Capsule,Other Combinations,2018,1,False,1,125.0,mg,125.0,125.0,1,2.0,0,9,False
+l_theanine,182978,VaporX5 Ripped Strawberry Limeade,MuscleTech Performance Series,Powder,Other Combinations,2019,0,False,1,150.0,mg,150.0,150.0,1,12.0,0,21,False
+l_theanine,79309,VaporX5 Ripped Strawberry Limeade,MuscleTech Performance Series,Powder,Other Combinations,2017,1,False,1,150.0,mg,300.0,150.0,2,12.0,0,21,False
+l_theanine,319235,Adrenal Support,VitaScript,Capsule,Other Combinations,2024,0,False,1,50.0,mg,50.0,50.0,1,2.0,0,21,False
+l_theanine,259658,Brain Lift Natural Strawberry,Brain Forza,Powder,Other Combinations,2022,0,False,1,200.0,mg,200.0,200.0,1,2.85,0,13,False
+l_theanine,246114,5-HTP Complex,Higher Nature,Capsule,Other Combinations,2021,0,False,0,,mg,,,1,1.0,0,6,False
+l_theanine,260305,Leanfire Ultimate,Force Factor,Capsule,Other Combinations,2022,0,False,1,250.0,mg,250.0,250.0,1,2.0,0,11,False
+l_theanine,12778,Hyper Shock Furious Fruit-PuncH,MYOGENIX,Powder,Other Combinations,2013,0,False,0,,mg,,,1,45.0,0,19,False
+l_theanine,57692,Anabolic Muscle v2.0 Vanilla Shake,Healthy 'N Fit,Powder,Amino acid/Protein,2016,0,False,0,,mg,,,2,113.5,0,22,False
+l_theanine,11516,Leanology,TriVita,Capsule,Other Combinations,2012,0,False,0,,mg,,,2,3.0,0,15,False
+l_theanine,13881,St. John's Wort 300 mg,NOW,Capsule,Botanical,2012,1,False,0,,mg,,,3,1.0,0,1,False
+l_theanine,212010,GABA Soothe,Jarrow Formulas,Capsule,Other Combinations,2020,1,False,1,100.0,mg,100.0,100.0,1,1.0,0,3,False
+l_theanine,256130,Revitalizing Sleep Formula,Nature's Way,Capsule,Botanical,2021,0,False,1,200.0,mg,800.0,200.0,4,1.0,0,6,False
+l_theanine,291607,Sleep Support Melatonin 10 mg,Dr. Mercola,Capsule,Other Combinations,2023,0,False,1,,mg,,,1,1.0,1,10,False
+l_theanine,29354,P.M. Formula,Nature's Bounty Optimal Solutions,Tablet or Pill,Other Combinations,2014,1,False,1,50.0,mg,50.0,50.0,1,1.0,0,6,False
+l_theanine,294143,Night Slim,Extreme Products,Capsule,Other Combinations,2023,1,False,1,200.0,mg,200.0,200.0,1,1.0,0,7,False
+l_theanine,295177,Stress Support Gummies Raspberry Sweet-Tea Flavored,Designer Wellness,Gummy or Jelly,Other Combinations,2023,0,False,1,100.0,mg,100.0,100.0,1,2.0,0,9,False
+l_theanine,301111,Gorilla Mind Smooth,Gorilla Mind,Capsule,Other Combinations,2023,0,False,1,300.0,mg,300.0,300.0,1,6.0,0,8,False
+l_theanine,302071,ENGN Pre-Workout Engine Blue Raz,Evlution Nutrition,Powder,Other Combinations,2024,1,False,1,,mg,,,1,8.5,1,19,True
+l_theanine,170291,Muscle Martini Mixed Berry Candy,GAT,Powder,Other Combinations,2019,0,False,1,,mg,,,1,12.0,1,50,False
+l_theanine,182638,VaporX5 Next Gen Orange Mango Pineapple,MuscleTech Performance Series,Powder,Other Combinations,2018,0,False,1,187.5,mg,187.5,187.5,1,18.0,0,21,False
+l_theanine,219608,Bioactive Sleep Shot Dreamberry,Isodiol,Liquid,Other Combinations,2020,0,False,1,100.0,mg,100.0,100.0,1,1.93,0,18,False
+l_theanine,22112,Neuro-5-HTP Plus,Biotics Research Corporation,Capsule,Other Combinations,2013,0,False,1,50.0,mg,100.0,100.0,2,1.0,0,6,False
+l_theanine,221699,Luna Gentle Sleep Aid,Nested Naturals,Capsule,Other Combinations,2020,0,False,1,200.0,mg,200.0,200.0,1,2.0,0,8,False
+l_theanine,228244,Sleep Juice Sweet Tea,EA Enhnaced,Powder,Other Combinations,2020,0,False,1,500.0,mg,500.0,500.0,1,8.8,0,16,False
+l_theanine,182218,Alphamine Cotton Candy,PEScience,Powder,Other Combinations,2018,0,False,1,,mg,,,3,2.9,1,7,True
+l_theanine,239672,Qualia Night,Qualia,Capsule,Other Combinations,2021,0,False,1,50.0,mg,50.0,50.0,1,4.0,0,25,False
+l_theanine,243988,Happy Sleep,Biotech Nutritions,Capsule,Other Combinations,2021,0,False,1,,mg,,,1,1.0,1,12,False
+l_theanine,244024,Calm G,NS NeuroScience,Capsule,Other Combinations,2021,1,False,1,,mg,,,1,2.0,1,7,True
+l_theanine,246146,Animal PM,Animal,Other (e.g. tea bag),Other Combinations,2021,0,False,1,,mg,,,1,1.0,1,27,False
+l_theanine,247125,Max Relax,Adaptogen Research,Capsule,Other Combinations,2021,0,False,1,100.0,mg,100.0,100.0,1,2.0,0,10,False
+l_theanine,247742,Burn,Lady Boss,Capsule,Other Combinations,2021,0,False,1,,mg,,,1,2.0,1,8,True
+l_theanine,248109,Take Control,Vitinity,Tablet or Pill,Other Combinations,2021,0,False,1,,mg,,,1,4.0,1,31,True
+l_theanine,251072,Dopify,VitaMonk,Capsule,Other Combinations,2021,0,False,1,50.0,mg,50.0,50.0,1,2.0,0,11,False
+l_theanine,252110,Stress Relief,Vimerson Health,Capsule,Other Combinations,2021,1,False,1,,mg,,,1,2.0,1,29,True
+l_theanine,252241,Attention,BodSmith,Liquid,Other Combinations,2021,1,False,1,,mg,,,1,1.0,1,94,False
+l_theanine,200992,Mr Hyde NitroX Sour Green Apple,PS ProSupps,Liquid,Other Combinations,2019,0,False,1,50.0,mg,50.0,50.0,1,7.5,0,20,False
+berberine,333404,Berberine Phytosome+,Codeage,Capsule,Other Combinations,2025,0,True,1,500.0,mg,500.0,500.0,1,1.0,0,4,False
+berberine,242974,Berberine Force,DaVinci Laboratories of Vermont,Capsule,Other Combinations,2021,1,True,1,500.0,mg,1000.0,1000.0,2,1.0,0,4,False
+berberine,220894,Berberine,Nature's Sunshine,Capsule,Non-Nutrient/Non-Botanical,2020,1,True,1,333.0,mg,999.0,999.0,3,1.0,0,1,False
+berberine,222932,Berberine 1000 mg,SuperSmart,Capsule,Non-Nutrient/Non-Botanical,2020,1,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,1,False
+berberine,327458,Berberine+,NutraBetic,Capsule,Botanical with Nutrients,2025,0,True,1,240.0,mg,240.0,240.0,1,2.0,0,8,False
+berberine,244132,Berberine,We Like Vitamins,Capsule,Non-Nutrient/Non-Botanical,2021,0,True,1,1200.0,mg,1200.0,1200.0,1,2.0,0,1,False
+berberine,331652,Berberine Glucose Support,Vitality For Life,Tablet or Pill,Other Combinations,2025,0,True,1,,mg,,,2,1.0,1,4,True
+berberine,241903,Berberine,Fresh Nutrition,Capsule,Other Combinations,2021,0,True,1,500.0,mg,500.0,500.0,1,3.0,0,2,False
+berberine,249951,Berberine 1000 mg,ZHOU,Capsule,Other Combinations,2021,0,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,2,False
+berberine,207891,Metabolic Age Support Berberine,IN.FORM Nature's Sunshine,Capsule,Non-Nutrient/Non-Botanical,2019,0,True,1,333.0,mg,999.0,999.0,3,1.0,0,1,False
+berberine,325721,Berberine MetX 500 mg,Terry Naturally,Capsule,Botanical,2025,0,True,1,500.0,mg,1500.0,1500.0,3,1.0,0,1,False
+berberine,298058,Berberine,Thorne,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,200.0,mg,600.0,400.0,3,1.0,0,1,False
+berberine,255748,"Berberine 1,000 mg",AN Amazing Nutrition Amazing Formulas,Capsule,Non-Nutrient/Non-Botanical,2021,0,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,1,False
+berberine,290202,Berberine VasoQX,NuMedica,Capsule,Other Combinations,2023,1,True,1,500.0,mg,1500.0,500.0,3,1.0,0,3,False
+berberine,333191,Berberine Phytosome,MegaFood,Capsule,Non-Nutrient/Non-Botanical,2025,0,True,1,550.0,mg,1100.0,1100.0,2,1.0,0,1,False
+berberine,251141,"Berberine 1,500 mg",Whitaker Nutrition,Capsule,Non-Nutrient/Non-Botanical,2021,1,True,1,500.0,mg,500.0,500.0,1,3.0,0,1,False
+berberine,262931,Berberine 500 mg,Wonder Labs,Capsule,Other Combinations,2022,1,True,1,500.0,mg,1500.0,1500.0,3,1.0,0,3,False
+berberine,262930,Berberine 500 mg,Wonder Labs,Capsule,Other Combinations,2022,1,True,1,500.0,mg,1500.0,1500.0,3,1.0,0,3,False
+berberine,177490,Berberine HCl 500 mg,Health Thru Nutrition Naturally,Capsule,Non-Nutrient/Non-Botanical,2018,1,True,1,500.0,mg,500.0,500.0,1,1.0,0,1,False
+berberine,229720,Berberine HCl 500 mg,Health Thru Nutrition,Capsule,Non-Nutrient/Non-Botanical,2020,0,True,1,500.0,mg,500.0,500.0,1,1.0,0,1,False
+berberine,260856,Berberine 500 mg,Wonder Labs,Capsule,Other Combinations,2021,1,True,1,500.0,mg,1500.0,1500.0,3,1.0,0,3,False
+berberine,255743,"Berberine 1,000 mg",AN Amazing Nutrition Amazing Formulas,Capsule,Non-Nutrient/Non-Botanical,2021,0,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,1,False
+berberine,271738,Berberine 200 mg,Vital Nutrients,Capsule,Non-Nutrient/Non-Botanical,2022,1,True,1,400.0,mg,800.0,800.0,2,2.0,0,1,False
+berberine,318351,Berberine HCL+,Healths Harmony,Capsule,Botanical,2024,0,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,3,False
+berberine,216096,CandiBactin-BR,Metagenics,Tablet or Pill,Other Combinations,2020,1,False,1,400.0,mg,800.0,800.0,2,2.0,0,10,False
+berberine,263261,Goldenseal Root 400 mg,Eclectic Institute,Capsule,Other Combinations,2022,1,False,1,30.0,mg,30.0,30.0,1,3.0,0,3,False
+berberine,243362,Core Berberine Blend,Energetix,Liquid,Botanical,2021,0,True,0,,mg,,,2,1.2,0,6,False
+berberine,258788,Berberine 1200 mg,Aceworkz,Capsule,Non-Nutrient/Non-Botanical,2022,0,True,1,1200.0,mg,1200.0,1200.0,1,2.0,0,1,False
+berberine,216124,CandiBactin-BR,Metagenics,Tablet or Pill,Other Combinations,2020,1,False,1,400.0,mg,800.0,800.0,2,2.0,0,10,False
+berberine,338966,UTI Clear,Signature Supplements,Capsule,Other Combinations,2025,0,False,1,200.0,mg,200.0,200.0,1,3.0,0,5,False
+berberine,264001,Goldenseal Root Alcohol-Free,Nature's Answer,Liquid,Other Combinations,2022,0,False,1,16.0,mg,48.0,48.0,3,1.0,0,3,False
+berberine,316987,GlucoGold with Berberine,Doctors' Preferred,Tablet or Pill,Other Combinations,2024,0,True,1,500.0,mg,1500.0,1500.0,3,1.0,0,4,False
+berberine,313661,Berberine 500 mg,longlifenutri,Capsule,Non-Nutrient/Non-Botanical,2024,0,True,1,500.0,mg,1000.0,1000.0,2,1.0,0,1,False
+berberine,175237,Berberine 400 mg,Swanson Premium Brand,Capsule,Non-Nutrient/Non-Botanical,2018,1,True,1,400.0,mg,800.0,400.0,2,1.0,0,1,False
+berberine,22690,Core Berberine Blend,Energetix,Liquid,Botanical,2013,1,True,0,,mg,,,2,30.0,0,5,False
+berberine,71940,Berberine 500 mg,Vital Nutrients,Capsule,Non-Nutrient/Non-Botanical,2017,1,True,1,1000.0,mg,2000.0,2000.0,2,2.0,0,1,False
+berberine,201050,Super Immuno-Tone,Integrative Therapeutics,Capsule,Other Combinations,2019,0,False,0,,mg,,,3,2.0,0,10,False
+berberine,184927,Yeast Formula,Integrative Therapeutics,Softgel Capsule,Botanical,2019,0,False,0,,mg,,,2,2.0,0,4,False
+berberine,63604,Elevation Ultraplex Detox Nutrient Pack,Elevation Health,Capsule,Other Combinations,2016,0,False,1,,mg,,,1,6.0,1,16,True
+berberine,12618,Goldenseal Root Alcohol-Free,Nature's Answer,Liquid,Botanical,2012,1,False,0,,mg,,,3,1.0,0,1,False
+berberine,182385,Liver Cleanse,Thorne,Capsule,Other Combinations,2018,1,False,1,,mg,,,3,1.0,1,6,True
+berberine,77786,Super Immuno-Tone,Integrative Therapeutics,Capsule,Other Combinations,2018,1,False,0,,mg,,,3,2.0,0,10,False
+berberine,15933,Liver Cleanse,Thorne Research,Capsule,Other Combinations,2012,1,False,1,,mg,,,1,2.0,1,7,True
+berberine,16068,Undecyn,Thorne Research,Capsule,Other Combinations,2012,1,False,1,150.0,mg,450.0,300.0,3,3.0,0,3,False
+berberine,278161,Glucose Formula,Longevity Premier,Capsule,Other Combinations,2022,0,False,1,500.0,mg,1000.0,500.0,2,2.0,0,5,False
+berberine,37484,Nutritional Detox Packets,The Cheat System Diet,Capsule,Other Combinations,2014,0,False,1,,mg,,,1,6.0,1,17,True
+berberine,338619,Blood Sugar Balance,Signature Supplements,Capsule,Other Combinations,2025,0,False,1,250.0,mg,250.0,250.0,1,2.0,0,7,False
+berberine,206805,Counter Attack,Rainbow Light,Tablet or Pill,Other Combinations,2019,1,False,1,,mg,,,2,2.0,1,21,False
+berberine,41187,Abolish H2-NO,Chaotic-Labz,Capsule,Botanical with Nutrients,2015,0,False,0,,mg,,,2,2.0,0,23,True
+berberine,271223,Release,GOLO,Capsule,Other Combinations,2023,1,False,1,,mg,,,3,1.0,1,11,True
+berberine,65868,ALAmax Protect,XYMOGEN,Capsule,Non-Nutrient/Non-Botanical,2016,1,False,1,500.0,mg,1000.0,1000.0,2,2.0,0,2,False
+berberine,270865,Oregon Grape,Oregon's Wild Harvest,Capsule,Botanical,2022,1,False,0,,mg,,,1,3.0,0,1,False
+berberine,4513,Golden Seal,Nature's Sunshine,Capsule,Botanical,2012,1,False,0,,mg,,,2,2.0,0,1,False
+berberine,258404,Tricycline,Allergy Research Group,Capsule,Other Combinations,2021,0,False,1,400.0,mg,1200.0,800.0,3,2.0,0,4,False
+berberine,208455,Tricycline,Allergy Research Group,Capsule,Other Combinations,2019,1,False,1,400.0,mg,1200.0,800.0,3,2.0,0,4,False
+berberine,229013,Glyco-X 250,Good State,Capsule,Other Combinations,2020,0,False,1,250.0,mg,1500.0,250.0,6,1.0,0,2,False
+berberine,234808,TriBiotics,NutriCology,Capsule,Other Combinations,2020,0,False,1,400.0,mg,1200.0,800.0,3,2.0,0,4,False
+berberine,233176,Tricycline,Allergy Research Group,Capsule,Other Combinations,2020,1,False,1,400.0,mg,1200.0,800.0,3,2.0,0,4,False
+berberine,208459,Tricycline,Allergy Research Group,Capsule,Other Combinations,2019,1,False,1,400.0,mg,1200.0,800.0,3,2.0,0,4,False
+berberine,176065,Oregon Grape,Oregon's Wild Harvest,Capsule,Botanical,2018,1,False,0,,mg,,,1,3.0,0,1,False
+nmn,285371,Nicotinamide Mononucleotide 125 mg,SuperSmart,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,125.0,mg,125.0,125.0,1,1.0,0,1,False
+nmn,259124,NMN Nicotinamide Mononucleotide 250 mg,ForestLeaf,Capsule,Non-Nutrient/Non-Botanical,2022,0,True,1,250.0,mg,250.0,250.0,1,8.0,0,1,False
+nmn,241908,NMN Nicotinamide Mononucleotide,Double Wood Supplements,Powder,Non-Nutrient/Non-Botanical,2021,0,True,1,1000.0,mg,1000.0,1000.0,1,1.0,0,1,False
+nmn,268378,NMN Nicotinamide Mononucleotide,GeneX Formulas,Capsule,Non-Nutrient/Non-Botanical,2022,0,True,1,250.0,mg,250.0,250.0,1,2.0,0,1,False
+nmn,252756,NMN (Nicotinamide Mononucleotide),BulkSupplements.com,Powder,Non-Nutrient/Non-Botanical,2021,0,True,1,250.0,mg,250.0,250.0,1,250.0,0,1,False
+nmn,311129,NMN (Nicotinamide Mononucleotide),BulkSupplements.com,Powder,Non-Nutrient/Non-Botanical,2024,0,True,1,250.0,mg,250.0,250.0,1,250.0,0,1,False
+nmn,311130,NMN (Nicotinamide Mononucleotide),BulkSupplements.com,Powder,Non-Nutrient/Non-Botanical,2024,0,True,1,250.0,mg,250.0,250.0,1,250.0,0,1,False
+nmn,321809,NMN 400 mg,Dr. Emil Nutrition,Capsule,Non-Nutrient/Non-Botanical,2025,0,True,1,400.0,mg,400.0,400.0,1,1.0,0,1,False
+nmn,275744,NMN Plus,Wholly You,Capsule,Non-Nutrient/Non-Botanical,2022,0,True,1,200.0,mg,200.0,200.0,1,1.0,0,2,False
+nmn,299933,NMN,Dorado Nutrition,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,250.0,mg,250.0,250.0,1,2.0,0,1,False
+nmn,240781,Pure NMN Powder,CurEase,Powder,Non-Nutrient/Non-Botanical,2020,0,True,1,25000.0,mg,25000.0,25000.0,1,0.25,0,1,False
+nmn,230858,Pure NMN,Alive By Nature,Powder,Non-Nutrient/Non-Botanical,2020,0,True,1,125.0,mg,500.0,250.0,4,1.0,0,1,False
+nmn,299660,NMN 300 mg,California Gold Nutrition,Powder,Non-Nutrient/Non-Botanical,2023,0,True,1,300.0,mg,300.0,300.0,1,0.34,0,1,False
+nmn,240769,Pure NMN Powder,CurEase,Powder,Non-Nutrient/Non-Botanical,2020,0,True,1,,mg,,,1,0.25,1,1,False
+nmn,286905,Pure NMN Fast Dissolve Powder,Renue By Science,Powder,Non-Nutrient/Non-Botanical,2023,0,True,1,500.0,mg,1000.0,1000.0,2,0.5,0,1,False
+nmn,283059,NMN 500 mg,Vitamatic,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,500.0,mg,500.0,500.0,1,2.0,0,1,False
+nmn,230850,Sublingual NMNs,Alive By Nature,Tablet or Pill,Non-Nutrient/Non-Botanical,2020,0,True,1,125.0,mg,500.0,250.0,4,1.0,0,2,False
+nmn,319006,Pure NMN Fast Dissolve Powder,Renue By Science,Powder,Non-Nutrient/Non-Botanical,2024,0,True,1,500.0,mg,1000.0,1000.0,2,0.5,0,1,False
+nmn,288065,Pure NMN Fast Dissolve Powder,Renue By Science,Powder,Non-Nutrient/Non-Botanical,2023,0,True,1,500.0,mg,500.0,500.0,1,0.5,0,1,False
+nmn,230848,Sublingual NMNs,Alive By Nature,Tablet or Pill,Non-Nutrient/Non-Botanical,2020,0,True,1,125.0,mg,1000.0,500.0,8,1.0,0,1,False
+nmn,264769,LIPO NAD+ Complete,Alive By Science,Capsule,Non-Nutrient/Non-Botanical,2022,0,False,1,150.0,mg,150.0,150.0,1,1.0,0,3,False
+nmn,319020,Lipo NAD+ Complete,Renue By Science,Capsule,Other Combinations,2024,0,False,1,250.0,mg,250.0,250.0,1,2.0,0,5,False
+nmn,275850,NMN,Ageless Foundation Laboratories,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,260.0,mg,260.0,260.0,1,2.0,0,1,False
+nmn,303142,Ultra Strength NMN 15000,CATALO,Capsule,Other Combinations,2024,0,True,1,250.0,mg,500.0,250.0,2,1.0,0,2,False
+nmn,286888,Lipo NMN,Renue By Science,Capsule,Non-Nutrient/Non-Botanical,2023,1,True,1,250.0,mg,250.0,250.0,1,1.0,0,1,False
+nmn,284106,Liposomal NMN 300 mg,HUMANX,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,,mg,,,1,2.0,1,2,True
+nmn,319000,Liposomal NAD+ Complete Oral Spray,Renue By Science,Liquid,Other Combinations,2024,0,False,1,12.0,mg,12.0,12.0,1,2.0,0,4,False
+nmn,315491,Pure NMN,DoNotAge.org,Capsule,Non-Nutrient/Non-Botanical,2024,0,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,1,False
+nmn,285854,NMN Tablets 125 mg,Nootropics Depot,Tablet or Pill,Non-Nutrient/Non-Botanical,2023,0,True,1,125.0,mg,250.0,125.0,2,1.0,0,1,False
+nmn,270614,NMN 1 g,Nutricost,Powder,Non-Nutrient/Non-Botanical,2022,0,True,1,1000.0,mg,1000.0,1000.0,1,1.0,0,1,False
+nmn,295349,NMN 250 mg,aSquared Nutrition,Capsule,Non-Nutrient/Non-Botanical,2023,0,True,1,250.0,mg,250.0,250.0,1,2.0,0,1,False
+nmn,299857,Limitless Mind,Lean Factor,Capsule,Other Combinations,2023,0,False,1,20.0,mg,20.0,20.0,1,10.0,0,96,True
+nmn,223005,Daily 3 BioPQQ & NMN,SuperSmart,Capsule,Other Combinations,2020,1,True,1,10.0,mg,10.0,10.0,1,3.0,0,41,False
+nmn,270688,NMN 12000 400 mg,Doctor's Best,Capsule,Non-Nutrient/Non-Botanical,2022,0,True,1,400.0,mg,400.0,400.0,1,2.0,0,1,False
+nmn,315909,NMN Plus,Esmond Natural,Capsule,Non-Nutrient/Non-Botanical,2024,0,True,0,,mg,,,1,2.0,0,4,False
+lions_mane,220765,Lion's Mane,Samsara Herbs,Powder,Non-Nutrient/Non-Botanical,2020,1,True,1,3519.0,mg,10557.0,3519.0,3,3.519,0,1,False
+lions_mane,220766,Lion's Mane,Samsara Herbs,Powder,Non-Nutrient/Non-Botanical,2020,1,True,1,3519.0,mg,10557.0,3519.0,3,3.519,0,1,False
+lions_mane,244058,Lion's Mane 1000 mg,Biotech Nutritions,Capsule,Botanical,2021,0,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,1,False
+lions_mane,264241,Lion's Mane,HealthForce SuperFoods Integrity Extracts,Powder,Botanical,2022,1,True,1,3000.0,mg,3000.0,3000.0,1,3.0,0,2,False
+lions_mane,218934,Lion's Mane,Om Mushroom Superfood,Capsule,Non-Nutrient/Non-Botanical,2020,1,True,1,,mg,,,1,3.0,1,2,False
+lions_mane,312394,Lion's Mane,Host Defense Mushrooms,Capsule,Botanical,2024,0,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,3,False
+lions_mane,307331,Lion's Mane Plus,Oregon's Wild Harvest,Capsule,Botanical with Nutrients,2024,1,True,1,1000.0,mg,3000.0,3000.0,3,1.0,0,10,False
+lions_mane,312244,Lion's Mane,Host Defense Mushrooms,Powder,Botanical,2024,0,True,1,1500.0,mg,4500.0,1500.0,3,1.5,0,3,False
+lions_mane,307995,Lion's Mane,Sun Potion,Powder,Botanical,2024,0,True,1,1800.0,mg,1800.0,1800.0,1,1.8,0,1,False
+lions_mane,318044,Lion's Mane,Om Mushroom Superfood,Capsule,Botanical,2024,0,True,2,,mg,,,1,3.0,2,3,False
+lions_mane,184151,Lion's Mane,Host Defense Mushrooms,Capsule,Non-Nutrient/Non-Botanical,2019,1,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,2,False
+lions_mane,231018,Lion's Mane 4X,Pure Essence MyPure,Capsule,Botanical,2020,1,True,2,500.0,mg,500.0,500.0,1,1.0,0,2,False
+lions_mane,312917,Lion's Mane Mushroom Extract 1000 mg Veg Capsules,BulkSupplements.com,Capsule,Botanical,2024,0,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,1,False
+lions_mane,71553,Fermented Lion's Mane 500 mg,Solaray,Capsule,Non-Nutrient/Non-Botanical,2017,1,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,1,False
+lions_mane,317233,Super Lion's Mane Focus Natural Flavor,Nested Naturals,Powder,Other Combinations,2024,0,True,1,1000.0,mg,1000.0,1000.0,1,9.0,0,63,False
+lions_mane,256431,Lion's Mane Complex,Natures Craft,Capsule,Botanical,2021,1,True,1,500.0,mg,1000.0,500.0,2,1.0,0,5,False
+lions_mane,318045,Lion's Mane Mushroom Gummies Strawberry Flavored,Om Mushroom Superfood,Gummy or Jelly,Botanical,2024,0,True,1,1000.0,mg,2000.0,1000.0,2,2.0,0,5,False
+lions_mane,312351,Lion's Mane Mushroom,BulkSupplements.com,Powder,Botanical,2024,0,True,1,1000.0,mg,1000.0,1000.0,1,1000.0,0,1,False
+lions_mane,313329,Lion's Mane Mushroom,Fungies,Gummy or Jelly,Botanical with Nutrients,2024,0,True,1,500.0,mg,500.0,500.0,1,1.0,0,6,False
+lions_mane,272517,Lion's Mane Mushroom,Gaia Herbs,Capsule,Botanical with Nutrients,2022,0,True,1,450.0,mg,450.0,450.0,1,1.0,0,2,False
+lions_mane,321497,Lion's Mane Mushroom,MycoGenix,Capsule,Botanical,2025,0,True,1,1000.0,mg,1000.0,1000.0,1,2.0,0,2,False
+lions_mane,255487,Lion's Mane 20:1 Concentrated Extract,Samsara Herbs,Powder,Non-Nutrient/Non-Botanical,2021,0,True,1,3500.0,mg,10500.0,3500.0,3,3500.0,0,1,False
+lions_mane,255485,Lion's Mane 20:1 Concentrated Extract,Samsara Herbs,Powder,Non-Nutrient/Non-Botanical,2021,0,True,1,3500.0,mg,10500.0,3500.0,3,3500.0,0,1,False
+lions_mane,328685,Organic Lion's Mane Mushroom Liquid Drops,dr.bo HERBALS,Liquid,Botanical,2025,0,True,1,,mg,,,3,0.5,0,1,False
+lions_mane,258521,CogniBrain Neuro Formula,NutriCology,Tablet or Pill,Other Combinations,2022,0,False,1,600.0,mg,600.0,600.0,1,3.0,0,6,False
+lions_mane,257971,Advanced NeuroPlus,Allergy Research Group,Tablet or Pill,Other Combinations,2022,0,False,1,600.0,mg,600.0,600.0,1,3.0,0,6,False
+lions_mane,312724,RealClarity,Real Mushrooms,Capsule,Botanical,2024,1,False,1,500.0,mg,500.0,500.0,1,2.0,0,4,False
+lions_mane,250153,Complete Spore Restore,Dr. Mercola,Capsule,Non-Nutrient/Non-Botanical,2021,1,False,1,,mg,,,1,1.0,1,9,False
+lions_mane,41220,MyCommunity Extract,Host Defense Mushrooms,Liquid,Non-Nutrient/Non-Botanical,2015,1,False,1,,mg,,,2,1.0,1,20,True
+lions_mane,328895,Luminate Berry + Mango Flavored,Juice Plus+,Powder,Botanical,2025,0,False,1,,mg,,,2,1.0,1,15,False
+lions_mane,250549,Brain Fuel,prima,Powder,Other Combinations,2021,0,False,1,200.0,mg,200.0,200.0,1,3.0,0,8,False
+lions_mane,200119,MyCommunity Extract,Host Defense Mushrooms,Liquid,Non-Nutrient/Non-Botanical,2019,1,False,1,,mg,,,2,1.0,1,20,True
+lions_mane,64510,MyCommunity Extract,Host Defense Mushrooms,Liquid,Non-Nutrient/Non-Botanical,2016,1,False,1,,mg,,,2,1.0,1,20,True
+lions_mane,231689,Mighty Mushrooms,Country Farms,Capsule,Non-Nutrient/Non-Botanical,2020,0,False,1,,mg,,,1,2.0,1,11,False
+lions_mane,64514,MyCommunity Extract,Host Defense Mushrooms,Liquid,Non-Nutrient/Non-Botanical,2016,1,False,1,,mg,,,2,1.0,1,20,True
+lions_mane,200129,MyCommunity Extract,Host Defense Mushrooms,Liquid,Non-Nutrient/Non-Botanical,2019,1,False,1,,mg,,,2,1.0,1,20,True
+lions_mane,308179,Vigor Venice Beach,Arms Race Nutrition,Powder,Other Combinations,2024,0,False,0,,mg,,,1,12.3,0,5,False
+lions_mane,313189,Thuper Thavage Pre-Workout White Cherry,RAW,Powder,Other Combinations,2024,0,False,0,,mg,,,1,30.9,0,17,False
+lions_mane,328375,Vigor 2nd Edition Bombsicle,Arms Race Nutrition,Powder,Other Combinations,2025,0,False,0,,mg,,,1,13.8,0,5,False
+lions_mane,205397,"Mushroom 7 1,500 mg",Nature's Lab,Capsule,Non-Nutrient/Non-Botanical,2019,0,False,1,214.0,mg,214.0,214.0,1,2.0,0,8,False
+lions_mane,250659,Brain Fuel,prima,Powder,Other Combinations,2021,0,False,1,200.0,mg,200.0,200.0,1,3.0,0,8,False
+lions_mane,298317,Children's Chewable Multi-Vitamin & Mineral Supplement,NaturesPlus Source of Life Animal Parade,Tablet or Pill,Other Combinations,2023,1,False,0,,mg,,,1,2.0,0,32,False
+lions_mane,299314,Reboot,Northestar,Capsule,Other Combinations,2023,0,False,1,,mg,,,1,2.0,1,20,False
+lions_mane,255172,Stamets 7,Host Defense Mushrooms,Powder,Non-Nutrient/Non-Botanical,2021,0,False,1,214.0,mg,642.0,214.0,3,1.5,0,10,False
+lions_mane,259740,Immune Brew,Rapid Fire,Other (e.g. tea bag),Other Combinations,2022,0,False,1,,mg,,,1,12.0,1,18,True
+lions_mane,278608,MyCommunity Extract,Host Defense Mushrooms,Liquid,Botanical,2023,1,False,1,,mg,,,2,1.0,1,20,True
+lions_mane,278621,Stress Decompress,Host Defense MycoBotanicals,Capsule,Botanical,2023,1,False,1,300.0,mg,300.0,300.0,1,2.0,0,5,False
+lions_mane,265516,Beyond Greens Light Matcha Flavor,Live Conscious,Powder,Other Combinations,2022,0,False,1,25.0,mg,25.0,25.0,1,3.8,0,14,False
+lions_mane,312610,Stamets 7,Host Defense Mushrooms,Capsule,Botanical,2024,0,False,1,143.0,mg,143.0,143.0,1,2.0,0,9,False
+lions_mane,333986,Pump Ocalypse Yuzu & Peach,Bucked Up,Powder,Other Combinations,2025,0,False,1,,mg,,,1,13.1,1,15,False
+lions_mane,45936,Organic Fermented Protein & Greens Vegan Superfood Shake,SoTru,Powder,Other Combinations,2015,1,False,1,,mg,,,1,27.0,1,45,False
+lions_mane,76926,Myelin Sheath Support 820 mg,Planetary Herbals,Tablet or Pill,Other Combinations,2017,0,False,1,,mg,,,2,2.0,1,41,True
+lions_mane,82438,Elite Sour Gummy Flavor,Scivation XTEND,Powder,Other Combinations,2018,0,False,1,,mg,,,1,39.6,1,24,False
+lions_mane,317202,Castle Bravo Mango Foxtrot,Merica Labz,Powder,Other Combinations,2024,0,False,1,,mg,,,1,20.8,1,18,False
+lions_mane,319462,Build XT,Jacked Factory,Capsule,Other Combinations,2024,0,False,1,,mg,,,1,2.0,1,9,False
+lions_mane,217961,Neuro Cogent,Amazon Therapeutics,Liquid,Other Combinations,2020,0,False,1,,mg,,,3,15.0,1,9,False
+lions_mane,229778,Peak02,GNC Beyond Raw Chemistry Labs,Powder,Non-Nutrient/Non-Botanical,2020,0,False,1,,mg,,,1,2.0,1,9,False
+lions_mane,296765,Blood Sugar Health,SNAP,Capsule,Other Combinations,2023,0,False,1,,mg,,,2,2.0,1,26,False
+lions_mane,178178,Renewal Greens,Innate Response Formulas,Powder,Other Combinations,2018,0,False,1,,mg,,,1,10.0,1,73,True
+lions_mane,173788,NKC,New Sun,Capsule,Other Combinations,2018,1,False,1,,mg,,,3,3.0,1,9,False
+tongkat_ali,332147,Tongkat Ali + Fadogia Agrestis,ForestLeaf,Capsule,Botanical,2025,0,True,1,300.0,mg,600.0,300.0,2,2.0,0,3,False
+tongkat_ali,317330,Longjack Tongkat Ali,Bronson,Capsule,Botanical,2024,0,True,1,1200.0,mg,1200.0,1200.0,1,2.0,0,1,False
+tongkat_ali,337947,Tongkat Ali 200 mg,Advance Physician Formulas,Capsule,Botanical,2025,0,True,1,200.0,mg,200.0,200.0,1,1.0,0,1,False
+tongkat_ali,326414,Tongkat Ali Complex,Evlution Nutrition,Capsule,Botanical,2025,0,True,1,800.0,mg,800.0,800.0,1,2.0,0,2,False
+tongkat_ali,284114,Turkesterone & Tongkat Ali,HUMANX,Capsule,Other Combinations,2023,0,True,1,,mg,,,1,2.0,1,4,True
+tongkat_ali,308786,Tongkat Ali 400 mg,Swanson,Capsule,Botanical,2024,0,True,1,800.0,mg,800.0,800.0,1,2.0,0,1,False
+tongkat_ali,273302,Tongkat Ali,Source Naturals,Tablet or Pill,Botanical,2023,0,True,1,80.0,mg,160.0,160.0,2,1.0,0,1,False
+tongkat_ali,334144,Tongkat Ali Capsule 200 mcg,O Orgeuos,Capsule,Other Combinations,2025,0,True,1,200.0,mg,200.0,200.0,1,2.0,0,9,False
+tongkat_ali,72970,Tongkat Ali,Source Naturals,Tablet or Pill,Botanical,2017,1,True,1,80.0,mg,160.0,160.0,2,1.0,0,1,False
+tongkat_ali,80962,Tongkat Ali,Source Naturals,Tablet or Pill,Botanical,2017,0,True,1,80.0,mg,160.0,160.0,2,1.0,0,1,False
+tongkat_ali,258167,Tongkat Ali,Herbadiet,Capsule,Botanical,2021,0,True,1,80.0,mg,160.0,160.0,2,1.0,0,7,False
+tongkat_ali,322070,Fadogia Agrestis with Tongkat Ali,aSquared Nutrition,Capsule,Botanical,2024,0,True,1,400.0,mg,400.0,400.0,1,2.0,0,3,False
+tongkat_ali,187391,Ultra GHT Male Maximum Strength,Natures Plus,Tablet or Pill,Other Combinations,2019,1,False,1,125.0,mg,125.0,125.0,1,3.0,0,40,False
+tongkat_ali,187554,Ultra T MALE Maximum Strength,Natures Plus,Tablet or Pill,Other Combinations,2019,1,False,1,100.0,mg,100.0,100.0,1,2.0,0,21,False
+tongkat_ali,324616,Tongkat Ali Sugar Free Alcohol Free,Herbal Terra,Liquid,Botanical,2025,0,True,1,1156.0,mg,4624.0,1156.0,4,1.0,0,1,False
+tongkat_ali,247493,Algoran Energy & Rejuvenation,Marine Technology Corp,Capsule,Other Combinations,2021,0,False,1,300.0,mg,300.0,300.0,1,2.0,0,3,False
+tongkat_ali,266096,Optimize-T,SNS Serious Nutrition Solutions,Capsule,Other Combinations,2022,0,False,1,300.0,mg,300.0,300.0,1,4.0,0,12,False
+tongkat_ali,257680,Horny Goat Weed with Tongkat Ali & Maca,Herbadiet,Capsule,Botanical,2021,0,True,1,100.0,mg,200.0,200.0,2,1.0,0,3,False
+tongkat_ali,13507,Extra Strength TestoJack 200,NOW,Capsule,Botanical,2012,1,False,1,200.0,mg,600.0,200.0,3,2.0,0,7,False
+tongkat_ali,223587,Ultra T MALE Maximum Strength,Natures Plus,Tablet or Pill,Other Combinations,2020,1,False,1,100.0,mg,100.0,100.0,1,2.0,0,21,False
+tongkat_ali,250507,Ultra T MALE Maximum Strength,NaturesPlus,Tablet or Pill,Other Combinations,2021,0,False,1,100.0,mg,100.0,100.0,1,2.0,0,21,False
+tongkat_ali,293488,Horny Goat Weed with Maca & Tongkat Ali Powder,Herbadiet,Powder,Botanical,2023,0,True,1,100.0,mg,100.0,100.0,1,1000.0,0,3,False
+tongkat_ali,2854,TestoJack 100,NOW,Capsule,Other Combinations,2011,1,False,1,50.0,mg,100.0,50.0,2,2.0,0,7,False
+tongkat_ali,23681,Virility For Men,Protocol For Life Balance,Capsule,Other Combinations,2013,1,False,1,50.0,mg,50.0,50.0,1,2.0,0,6,False
+tongkat_ali,9264,Sexual Vitality For Men,Natural Factors,Capsule,Other Combinations,2012,1,False,1,25.0,mg,25.0,25.0,1,6.0,0,19,True
+tongkat_ali,312196,Longjack Extract,BulkSupplements.com,Powder,Botanical,2024,1,False,1,80.0,mg,80.0,80.0,1,80.0,0,1,False
+tongkat_ali,315126,Tongkat 100,CHOQ,Capsule,Botanical,2024,0,True,1,100.0,mg,100.0,100.0,1,4.0,0,1,False
+tongkat_ali,76257,Climax,BioXgenic,Capsule,Botanical with Nutrients,2017,0,False,1,,mg,,,2,1.0,1,10,True
+tongkat_ali,295784,Longjack Extract,BulkSupplements.com,Powder,Botanical,2023,0,False,1,1000.0,mg,1000.0,1000.0,1,1000.0,0,1,False
+tongkat_ali,2163,Muscle XPlosion Fruit Punch,RightWay Nutrition,Powder,Other Combinations,2011,1,False,1,,mg,,,2,20.0,1,47,True
+tongkat_ali,319825,Testosterone Booster +BioPerine,Approved Science,Capsule,Botanical with Nutrients,2024,0,False,1,150.0,mg,300.0,300.0,2,1.0,0,11,False
+tongkat_ali,323707,Super Maca Blend,Health Solution USA,Tablet or Pill,Other Combinations,2025,0,False,1,500.0,mg,500.0,500.0,1,2.0,0,20,True
+tongkat_ali,257760,Maca,Herbadiet,Capsule,Botanical,2021,0,False,1,45.0,mg,90.0,90.0,2,1.0,0,7,False
+tongkat_ali,81035,Power Finish,BioXgenic,Capsule,Botanical with Nutrients,2017,1,False,1,,mg,,,1,2.0,1,10,True
+tongkat_ali,184653,3-Test-OXO,Legal Limit Labs,Capsule,Other Combinations,2019,0,False,1,,mg,,,1,3.0,1,22,False
+tongkat_ali,315735,TestoJack 100,NOW,Capsule,Botanical with Nutrients,2024,0,False,1,50.0,mg,50.0,50.0,1,2.0,0,5,False
+tongkat_ali,183819,Mdrive Prime,DreamBrands,Capsule,Other Combinations,2018,1,False,1,,mg,,,1,2.0,1,11,False
+tongkat_ali,303106,Men's Extra Maca Vitality Formula,CATALO,Capsule,Botanical,2023,0,False,1,,mg,,,2,2.0,1,11,False
+tongkat_ali,34290,Isa-Test,iSatori,Capsule,Other Combinations,2014,1,False,1,,mg,,,1,4.0,1,20,False
+tongkat_ali,72953,Tribulong Tribulus + Longjack 800/400 mg,Hard Rhino,Capsule,Botanical,2017,0,False,1,400.0,mg,800.0,400.0,2,2.0,0,2,False
+tongkat_ali,231121,X-Energy,ViMulti,Capsule,Other Combinations,2020,0,False,1,5.0,mg,10.0,5.0,2,1.0,0,18,False
+tongkat_ali,213146,Prodrene Cinnamon Vanilla Flavor,NewtonEverett,Powder,Other Combinations,2020,0,False,1,250.0,mg,250.0,250.0,1,65.0,0,50,False
+tongkat_ali,244309,Testosterone 7000,Tigercraft,Other (e.g. tea bag),Other Combinations,2021,1,False,1,,mg,,,1,2.0,1,10,True
+tongkat_ali,183579,Mdrive Boost & Burn,DreamBrands,Capsule,Other Combinations,2018,1,False,1,,mg,,,2,1.0,1,19,False
+tongkat_ali,268592,LJ100,Bluebonnet Intimate Essentials,Capsule,Botanical,2022,1,False,1,100.0,mg,100.0,100.0,1,2.0,0,1,False
+tongkat_ali,30616,T-Strong,Applied Nutrition,Tablet or Pill,Other Combinations,2014,0,False,1,100.0,mg,100.0,100.0,1,2.0,0,10,False
+tongkat_ali,15816,Stack Pre-Workout,Baddass,Powder,Other Combinations,2012,1,False,0,,mg,,,1,19.1,0,21,False
+tongkat_ali,20814,Love Rider,Nutratech,Capsule,Other Combinations,2013,1,False,0,,mg,,,1,1.0,0,5,True
+tongkat_ali,244063,Testosterone Booster Extra Strength,Purely Optimal,Capsule,Other Combinations,2021,0,False,1,50.0,mg,50.0,50.0,1,2.0,0,9,False
+tongkat_ali,245871,Adam's Secret 3000 Extra Strength,Adam's Secret,Capsule,Other Combinations,2021,1,False,1,,mg,,,1,1.0,1,22,True
+tongkat_ali,249289,Viaxal Enhance,nutra4health,Tablet or Pill,Other Combinations,2021,1,False,1,400.0,mg,400.0,400.0,1,2.0,0,22,True
+tongkat_ali,199603,Xtreme Shred,Anabolic Technologies,Capsule,Other Combinations,2019,1,False,1,100.0,mg,100.0,100.0,1,1.0,0,8,False
+tongkat_ali,267801,Hellnox Black Edition Blue Lemonade,Aggressive Labz,Powder,Other Combinations,2022,1,False,1,,mg,,,1,12.5,1,33,False
+tongkat_ali,323263,SuccessFuel,APOPTOSIS Nutraceuticals,Capsule,Other Combinations,2025,0,False,1,400.0,mg,400.0,400.0,1,2.0,0,22,True
+tongkat_ali,334282,Booty Boost,SkinnyBean,Tablet or Pill,Other Combinations,2025,0,False,1,400.0,mg,400.0,400.0,1,2.0,0,22,True
+tongkat_ali,70042,Ubertest,Ubervita,Capsule,Other Combinations,2017,1,False,1,,mg,,,1,6.0,1,17,True
+tongkat_ali,184754,Ultra Response Male Passion Formula,Swanson Passion,Capsule,Botanical with Nutrients,2019,1,False,1,75.0,mg,75.0,75.0,1,1.0,0,6,False
+tongkat_ali,277544,Men's Multi,VitaHustle,Capsule,Other Combinations,2022,0,False,1,,mg,,,1,4.0,1,47,False
+tongkat_ali,215023,Arimid-X,Max Drive Nutrition,Capsule,Other Combinations,2020,0,False,1,,mg,,,1,2.0,1,12,False
+tongkat_ali,30404,Androtrex,GHC Global Healing Center,Liquid,Botanical,2014,1,False,1,,mg,,,2,0.25,1,9,True
