@@ -1,0 +1,20 @@
+Build #99 — Open AI Is Plumbing — 2026-12-17 — tech-industry
+Census: top 5,000 Hugging Face models by 30-day downloads = 2.76B/month.
+- Embeddings & reranking 20.5% of downloads; text-generation LLMs 14.1%;
+  LLM+multimodal 30.7%. #1 model all-MiniLM-L6-v2 (2022), 146M/mo.
+  GPT-2 #9, BERT #10. Median downloaded model 137M params.
+- Top 100 models = 48.9% of downloads; effective models ~114,
+  effective authors ~39 (of 1,266 in top 5,000).
+- 46.5% of downloads are derivative repos; GGUF repacks 20.8%;
+  known repackagers' repos 17.8% (floor).
+- Weights attribution: Qwen 17.6% of all downloads, Alibaba total 19.5%;
+  UKP embedding ecosystem 9.9%; Google 6.0%; Meta all-in 3.5%;
+  meta-llama 0.5%. Qwen catalog 188M/mo vs meta-llama 10.2M/mo.
+- Origin: China 30.0% vs US 30.2% overall (22.2% unclassified);
+  LLM-only China 54.3% vs US 23.7%, Europe 1.3%.
+- Pre-2023 repos 22.5% of downloads; not modified >1y 41.8%, >2y 23.3%.
+- Gated = 1.8% of downloads; regression gating penalty ~44% fewer
+  downloads. Permissive licenses 79.4%.
+- Likes vs downloads: overlap 270/1000, Spearman 0.37, 10x likes = 1.8x
+  downloads. chronos-2: 128.8M downloads, 57 likes.
+- Supply: ~4,700 uploads/day implied; 35.3% of newest repos labeled.

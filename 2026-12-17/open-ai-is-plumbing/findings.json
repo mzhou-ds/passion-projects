@@ -1,0 +1,826 @@
+{
+ "snapshot": "2026-12-17",
+ "top5000_downloads_per_month": 2755295343,
+ "cutoff_downloads_rank5000": 37512,
+ "top1_share": 0.05308846195803264,
+ "top10_share": 0.2272730724097914,
+ "top100_share": 0.48886358241850375,
+ "top1000_share": 0.8366897355874492,
+ "gini_top5000": 0.7911571905700419,
+ "effective_models": 113.77966286614898,
+ "n_authors_top5000": 1266,
+ "effective_authors": 38.53914874084812,
+ "top10_authors_share": 0.4351951902529674,
+ "group_shares": {
+  "Embeddings & reranking": 0.20503299380780757,
+  "Multimodal LLM": 0.16581001929998906,
+  "LLM (text generation)": 0.14094200136714707,
+  "Speech & audio": 0.12531150530819882,
+  "Other / unlabeled": 0.12275483528808766,
+  "Legacy NLP": 0.07995772596927007,
+  "Time-series forecasting": 0.06108406397433525,
+  "Generative media": 0.06023047018230307,
+  "Vision (classic)": 0.0388763848028614
+ },
+ "top25_models": [
+  {
+   "id": "sentence-transformers/all-MiniLM-L6-v2",
+   "downloads": 146274392,
+   "likes": 5937,
+   "group": "Embeddings & reranking"
+  },
+  {
+   "id": "autogluon/chronos-2",
+   "downloads": 128766339,
+   "likes": 57,
+   "group": "Time-series forecasting"
+  },
+  {
+   "id": "argmaxinc/whisperkit-coreml",
+   "downloads": 103396883,
+   "likes": 229,
+   "group": "Speech & audio"
+  },
+  {
+   "id": "cross-encoder/ms-marco-MiniLM-L6-v2",
+   "downloads": 49039520,
+   "likes": 334,
+   "group": "Embeddings & reranking"
+  },
+  {
+   "id": "BAAI/bge-small-en-v1.5",
+   "downloads": 38600239,
+   "likes": 589,
+   "group": "Embeddings & reranking"
+  },
+  {
+   "id": "Comfy-Org/MiniMax-H3",
+   "downloads": 35019781,
+   "likes": 2854,
+   "group": "Other / unlabeled"
+  },
+  {
+   "id": "BAAI/bge-m3",
+   "downloads": 33720640,
+   "likes": 3699,
+   "group": "Embeddings & reranking"
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "downloads": 33426285,
+   "likes": 4187,
+   "group": "Multimodal LLM"
+  },
+  {
+   "id": "openai-community/gpt2",
+   "downloads": 30450749,
+   "likes": 3816,
+   "group": "LLM (text generation)"
+  },
+  {
+   "id": "google-bert/bert-base-uncased",
+   "downloads": 27509610,
+   "likes": 2850,
+   "group": "Legacy NLP"
+  },
+  {
+   "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+   "downloads": 23499790,
+   "likes": 1408,
+   "group": "Embeddings & reranking"
+  },
+  {
+   "id": "BAAI/bge-large-en-v1.5",
+   "downloads": 17783637,
+   "likes": 704,
+   "group": "Embeddings & reranking"
+  },
+  {
+   "id": "sentence-transformers/all-mpnet-base-v2",
+   "downloads": 16807475,
+   "likes": 1333,
+   "group": "Embeddings & reranking"
+  },
+  {
+   "id": "Qwen/Qwen3-4B-Instruct-2507",
+   "downloads": 16670150,
+   "likes": 1098,
+   "group": "LLM (text generation)"
+  },
+  {
+   "id": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+   "downloads": 16486855,
+   "likes": 69,
+   "group": "Speech & audio"
+  },
+  {
+   "id": "Comfy-Org/Wan-2.2",
+   "downloads": 16156297,
+   "likes": 1104,
+   "group": "Generative media"
+  },
+  {
+   "id": "Comfy-Org/Z-Image-Turbo",
+   "downloads": 16116431,
+   "likes": 1095,
+   "group": "Other / unlabeled"
+  },
+  {
+   "id": "google-t5/t5-small",
+   "downloads": 15693249,
+   "likes": 634,
+   "group": "Legacy NLP"
+  },
+  {
+   "id": "openai/clip-vit-base-patch32",
+   "downloads": 15562722,
+   "likes": 1062,
+   "group": "Vision (classic)"
+  },
+  {
+   "id": "Alibaba-NLP/gte-multilingual-base",
+   "downloads": 14871060,
+   "likes": 392,
+   "group": "Embeddings & reranking"
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V3.2",
+   "downloads": 14638568,
+   "likes": 1545,
+   "group": "LLM (text generation)"
+  },
+  {
+   "id": "hexgrad/Kokoro-82M",
+   "downloads": 13890847,
+   "likes": 7538,
+   "group": "Speech & audio"
+  },
+  {
+   "id": "ai-coustics/quail-voice-focus",
+   "downloads": 13754744,
+   "likes": 35,
+   "group": "Speech & audio"
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "downloads": 13017502,
+   "likes": 4122,
+   "group": "Multimodal LLM"
+  },
+  {
+   "id": "microsoft/Florence-2-base",
+   "downloads": 12949176,
+   "likes": 428,
+   "group": "Multimodal LLM"
+  }
+ ],
+ "repo_author_top15": {
+  "sentence-transformers": 0.07751765615349497,
+  "Qwen": 0.06772730316337634,
+  "unsloth": 0.05216732005342775,
+  "autogluon": 0.051047243032341594,
+  "Comfy-Org": 0.04927577776550541,
+  "BAAI": 0.042416576973106,
+  "argmaxinc": 0.037652594762143436,
+  "cross-encoder": 0.020238684808026403,
+  "google": 0.01886778930326817,
+  "openai": 0.018284244238277292,
+  "facebook": 0.017411776244562107,
+  "microsoft": 0.016008035259107975,
+  "OpenMed": 0.014024075530838655,
+  "lmstudio-community": 0.01314915407963218,
+  "google-bert": 0.012845744863584302
+ },
+ "base_author_top15": {
+  "Qwen": 0.17631791714606038,
+  "nreimers": 0.05402019074947495,
+  "autogluon": 0.051047243032341594,
+  "BAAI": 0.04444729756870931,
+  "google": 0.040871621362153186,
+  "argmaxinc": 0.037652594762143436,
+  "MiniMaxAI": 0.026471857249460752,
+  "sentence-transformers": 0.02632047710756066,
+  "openai": 0.021568387632555877,
+  "facebook": 0.019579336254117133,
+  "microsoft": 0.019201471136083576,
+  "cross-encoder": 0.018654741362149504,
+  "deepseek-ai": 0.014163841672779977,
+  "nvidia": 0.013797356097081024,
+  "OpenMed": 0.01374812979531828
+ },
+ "derivative_share": 0.46534144742682126,
+ "gguf_share": 0.20784931221799696,
+ "derivative_model_share": 0.5156,
+ "repo_role_shares": {
+  "community": 0.03929905165161091,
+  "infra/research": 0.2610343696283742,
+  "lab": 0.2816770946068412,
+  "repackager": 0.17751968305054402,
+  "unclassified": 0.2404698010626297
+ },
+ "meta_llama_repo_share": 0.0036236082731984642,
+ "meta_llama_base_share": 0.005271056344974921,
+ "qwen_repo_share": 0.06772730316337634,
+ "qwen_base_share": 0.17631791714606038,
+ "origin_shares": {
+  "Brazil": 0.010373689366047755,
+  "China": 0.29966079574649795,
+  "Community (global)": 0.012617559162331876,
+  "Europe": 0.14853616765249983,
+  "Israel": 0.004740468942171039,
+  "United States": 0.3016308556944416,
+  "unclassified": 0.22244046343600996
+ },
+ "origin_shares_llm_only": {
+  "China": 0.5430472723102316,
+  "Europe": 0.012524626137971938,
+  "United States": 0.23694229229085342,
+  "unclassified": 0.20748580926094304
+ },
+ "llm_downloads_per_month": 845192414,
+ "created_year_shares": {
+  "2022": 0.2248890833333797,
+  "2023": 0.09901560197280092,
+  "2024": 0.15097881613920328,
+  "2025": 0.19933904014877146,
+  "2026": 0.32577745840584466
+ },
+ "pre2023_share": 0.2248890833333797,
+ "not_modified_1y_share": 0.41835495636737624,
+ "not_modified_2y_share": 0.23255861903440236,
+ "not_modified_3y_share": 0.0756791476201468,
+ "dl_weighted_median_age_years": 2.1672399500657598,
+ "sized_download_coverage": 0.5478909866542028,
+ "params_le_100m_share_of_sized": 0.2817441579833529,
+ "params_le_500m_share_of_sized": 0.6485342014939355,
+ "params_le_1b_share_of_sized": 0.7220657978632459,
+ "params_le_4b_share_of_sized": 0.7834976320147815,
+ "params_le_10b_share_of_sized": 0.865199501221476,
+ "dl_weighted_median_params": 137022720.0,
+ "license_top8": {
+  "apache-2.0": 0.5776270779985128,
+  "mit": 0.21447418314022826,
+  "other": 0.10630717419972789,
+  "(none)": 0.05023025874580444,
+  "cc-by-nc-4.0": 0.010399077932895124,
+  "cc-by-4.0": 0.010240606718145206,
+  "gemma": 0.005380459135774034,
+  "cc-by-nc-sa-4.0": 0.004358676840401425
+ },
+ "permissive_license_share": 0.7942955641978886,
+ "gated_share": 0.018098837254122997,
+ "gated_models_in_top5000": 125,
+ "overlap_top1000_likes_downloads": 270,
+ "median_downloads_top1000_liked": 62802.0,
+ "median_likes_top1000_downloaded": 177.0,
+ "spearman_likes_downloads_top5000": 0.36795479902316536,
+ "most_machine_pulled_top500": [
+  {
+   "id": "autogluon/chronos-2",
+   "downloads": 128766339,
+   "likes": 57,
+   "dl_per_like": 2259058.5789473685
+  },
+  {
+   "id": "lmstudio-community/Inkling-2-Mini-MLX-6bit",
+   "downloads": 1640213,
+   "likes": 0,
+   "dl_per_like": 1640213.0
+  },
+  {
+   "id": "BVRA/MegaDescriptor-B-224",
+   "downloads": 1376347,
+   "likes": 0,
+   "dl_per_like": 1376347.0
+  },
+  {
+   "id": "lmstudio-community/Qwen4-35B-A3B-MLX-8bit",
+   "downloads": 1331862,
+   "likes": 1,
+   "dl_per_like": 1331862.0
+  },
+  {
+   "id": "lmstudio-community/gemma-4-E4B-it-MLX-5bit",
+   "downloads": 1154600,
+   "likes": 0,
+   "dl_per_like": 1154600.0
+  },
+  {
+   "id": "unslothai/1",
+   "downloads": 987040,
+   "likes": 1,
+   "dl_per_like": 987040.0
+  },
+  {
+   "id": "E-MIMIC/inclusively-reformulation-it5",
+   "downloads": 1898127,
+   "likes": 2,
+   "dl_per_like": 949063.5
+  },
+  {
+   "id": "trl-internal-testing/tiny-Qwen3MoeForCausalLM",
+   "downloads": 881460,
+   "likes": 1,
+   "dl_per_like": 881460.0
+  }
+ ],
+ "most_human_loved_top500": [
+  {
+   "id": "facebook/sam3",
+   "downloads": 1139636,
+   "likes": 8912,
+   "dl_per_like": 127.8765709156194
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-R1",
+   "downloads": 2193999,
+   "likes": 13728,
+   "dl_per_like": 159.81927447552448
+  },
+  {
+   "id": "Qwen/Qwen3.8-27B",
+   "downloads": 3476499,
+   "likes": 21603,
+   "dl_per_like": 160.92667685043745
+  },
+  {
+   "id": "black-forest-labs/flux-3-image-klein-comfy",
+   "downloads": 971235,
+   "likes": 5164,
+   "dl_per_like": 188.0780402788536
+  },
+  {
+   "id": "Lightricks/LTX-2.5",
+   "downloads": 3390345,
+   "likes": 16036,
+   "dl_per_like": 211.42086555250685
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+   "downloads": 886891,
+   "likes": 3992,
+   "dl_per_like": 222.1670841683367
+  },
+  {
+   "id": "zai-org/GLM-5.2",
+   "downloads": 1301779,
+   "likes": 5115,
+   "dl_per_like": 254.50224828934506
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V3",
+   "downloads": 1095154,
+   "likes": 4092,
+   "dl_per_like": 267.6329423264907
+  }
+ ],
+ "ols_r2": 0.217787110268869,
+ "ols_coefs": {
+  "const": {
+   "coef": 4.95867489002407,
+   "se": 0.03267908744828358
+  },
+  "log_likes": {
+   "coef": 0.24963562362234973,
+   "se": 0.00771928625695788
+  },
+  "age_years": {
+   "coef": 0.01523622504136185,
+   "se": 0.00983165561853636
+  },
+  "stale_years": {
+   "coef": -0.03476977628543326,
+   "se": 0.011053591713996586
+  },
+  "gated": {
+   "coef": -0.24892402646087144,
+   "se": 0.043303656041195904
+  },
+  "is_derivative": {
+   "coef": 0.015125010278363858,
+   "se": 0.01750681483383713
+  },
+  "gguf": {
+   "coef": -0.0656004114400322,
+   "se": 0.017473440092165813
+  },
+  "permissive": {
+   "coef": 0.05265757983981609,
+   "se": 0.014556146594686452
+  },
+  "Generative media": {
+   "coef": -0.2622220417488279,
+   "se": 0.03535541738480302
+  },
+  "LLM (text generation)": {
+   "coef": -0.2548473088501152,
+   "se": 0.030035288165852058
+  },
+  "Legacy NLP": {
+   "coef": -0.05253157321815854,
+   "se": 0.030889623707915776
+  },
+  "Multimodal LLM": {
+   "coef": -0.1682145706514814,
+   "se": 0.031764098247951525
+  },
+  "Other / unlabeled": {
+   "coef": -0.182436097092343,
+   "se": 0.02954126579369081
+  },
+  "Speech & audio": {
+   "coef": -0.030762047554953962,
+   "se": 0.03511887872441084
+  },
+  "Time-series forecasting": {
+   "coef": 0.15812768188345624,
+   "se": 0.07665234572589395
+  },
+  "Vision (classic)": {
+   "coef": -0.07783722708950089,
+   "se": 0.03784962637066554
+  }
+ },
+ "org_catalogs": [
+  {
+   "org": "meta-llama",
+   "models": 70,
+   "downloads_per_month": 10194423,
+   "median_downloads": 2006.0,
+   "share_under_100": 0.3,
+   "gated_share_models": 1.0,
+   "top_model": "meta-llama/Llama-3.1-8B-Instruct",
+   "top_model_downloads": 3554606
+  },
+  {
+   "org": "facebook",
+   "models": 2367,
+   "downloads_per_month": 50419733,
+   "median_downloads": 74.0,
+   "share_under_100": 0.6692015209125475,
+   "gated_share_models": 0.07646810308407266,
+   "top_model": "facebook/contriever",
+   "top_model_downloads": 8241933
+  },
+  {
+   "org": "Qwen",
+   "models": 471,
+   "downloads_per_month": 188077420,
+   "median_downloads": 12563.0,
+   "share_under_100": 0.0021231422505307855,
+   "gated_share_models": 0.0,
+   "top_model": "Qwen/Qwen3-4B-Instruct-2507",
+   "top_model_downloads": 16670150
+  },
+  {
+   "org": "Alibaba-NLP",
+   "models": 74,
+   "downloads_per_month": 22291330,
+   "median_downloads": 133.5,
+   "share_under_100": 0.44594594594594594,
+   "gated_share_models": 0.013513513513513514,
+   "top_model": "Alibaba-NLP/gte-multilingual-base",
+   "top_model_downloads": 14871060
+  },
+  {
+   "org": "deepseek-ai",
+   "models": 107,
+   "downloads_per_month": 26471650,
+   "median_downloads": 3387.0,
+   "share_under_100": 0.0,
+   "gated_share_models": 0.0,
+   "top_model": "deepseek-ai/DeepSeek-V3.2",
+   "top_model_downloads": 14638568
+  },
+  {
+   "org": "BAAI",
+   "models": 191,
+   "downloads_per_month": 117016348,
+   "median_downloads": 176.0,
+   "share_under_100": 0.28272251308900526,
+   "gated_share_models": 0.07853403141361257,
+   "top_model": "BAAI/bge-small-en-v1.5",
+   "top_model_downloads": 38600239
+  },
+  {
+   "org": "google",
+   "models": 1144,
+   "downloads_per_month": 53807063,
+   "median_downloads": 431.0,
+   "share_under_100": 0.2631118881118881,
+   "gated_share_models": 0.3094405594405594,
+   "top_model": "google/vit-base-patch16-224",
+   "top_model_downloads": 5683564
+  },
+  {
+   "org": "google-bert",
+   "models": 15,
+   "downloads_per_month": 35442393,
+   "median_downloads": 51555.0,
+   "share_under_100": 0.0,
+   "gated_share_models": 0.0,
+   "top_model": "google-bert/bert-base-uncased",
+   "top_model_downloads": 27509610
+  },
+  {
+   "org": "microsoft",
+   "models": 572,
+   "downloads_per_month": 45281661,
+   "median_downloads": 505.0,
+   "share_under_100": 0.14335664335664336,
+   "gated_share_models": 0.006993006993006993,
+   "top_model": "microsoft/Florence-2-base",
+   "top_model_downloads": 12949176
+  },
+  {
+   "org": "openai",
+   "models": 39,
+   "downloads_per_month": 50426058,
+   "median_downloads": 23281.0,
+   "share_under_100": 0.20512820512820512,
+   "gated_share_models": 0.0,
+   "top_model": "openai/clip-vit-base-patch32",
+   "top_model_downloads": 15562722
+  },
+  {
+   "org": "openai-community",
+   "models": 7,
+   "downloads_per_month": 32153397,
+   "median_downloads": 151036.0,
+   "share_under_100": 0.0,
+   "gated_share_models": 0.0,
+   "top_model": "openai-community/gpt2",
+   "top_model_downloads": 30450749
+  },
+  {
+   "org": "mistralai",
+   "models": 86,
+   "downloads_per_month": 8837740,
+   "median_downloads": 10794.0,
+   "share_under_100": 0.023255813953488372,
+   "gated_share_models": 0.011627906976744186,
+   "top_model": "mistralai/Mistral-7B-Instruct-v0.3",
+   "top_model_downloads": 1486482
+  },
+  {
+   "org": "nvidia",
+   "models": 1127,
+   "downloads_per_month": 28204966,
+   "median_downloads": 549.0,
+   "share_under_100": 0.2236024844720497,
+   "gated_share_models": 0.06299911268855368,
+   "top_model": "nvidia/bigvgan_v2_44khz_128band_512x",
+   "top_model_downloads": 2626246
+  },
+  {
+   "org": "apple",
+   "models": 160,
+   "downloads_per_month": 1613399,
+   "median_downloads": 126.5,
+   "share_under_100": 0.44375,
+   "gated_share_models": 0.0,
+   "top_model": "apple/DFN5B-CLIP-ViT-H-14-378",
+   "top_model_downloads": 698516
+  },
+  {
+   "org": "amazon",
+   "models": 53,
+   "downloads_per_month": 15583942,
+   "median_downloads": 180.0,
+   "share_under_100": 0.16981132075471697,
+   "gated_share_models": 0.0,
+   "top_model": "amazon/chronos-2",
+   "top_model_downloads": 11891002
+  },
+  {
+   "org": "ibm-granite",
+   "models": 259,
+   "downloads_per_month": 17236529,
+   "median_downloads": 2716.0,
+   "share_under_100": 0.09266409266409266,
+   "gated_share_models": 0.0,
+   "top_model": "ibm-granite/granite-embedding-small-english-r2",
+   "top_model_downloads": 9355056
+  },
+  {
+   "org": "allenai",
+   "models": 1016,
+   "downloads_per_month": 4651611,
+   "median_downloads": 224.0,
+   "share_under_100": 0.1220472440944882,
+   "gated_share_models": 0.017716535433070866,
+   "top_model": "allenai/specter2_base",
+   "top_model_downloads": 989772
+  },
+  {
+   "org": "moonshotai",
+   "models": 20,
+   "downloads_per_month": 1360422,
+   "median_downloads": 20114.5,
+   "share_under_100": 0.0,
+   "gated_share_models": 0.0,
+   "top_model": "moonshotai/Kimi-K3",
+   "top_model_downloads": 357283
+  },
+  {
+   "org": "zai-org",
+   "models": 154,
+   "downloads_per_month": 10423554,
+   "median_downloads": 694.5,
+   "share_under_100": 0.1038961038961039,
+   "gated_share_models": 0.0,
+   "top_model": "zai-org/GLM-5.3-Flash",
+   "top_model_downloads": 3885452
+  },
+  {
+   "org": "MiniMaxAI",
+   "models": 24,
+   "downloads_per_month": 8636641,
+   "median_downloads": 5746.5,
+   "share_under_100": 0.0,
+   "gated_share_models": 0.0,
+   "top_model": "MiniMaxAI/MiniMax-H3",
+   "top_model_downloads": 6585265
+  },
+  {
+   "org": "stepfun-ai",
+   "models": 54,
+   "downloads_per_month": 616991,
+   "median_downloads": 1667.5,
+   "share_under_100": 0.07407407407407407,
+   "gated_share_models": 0.018518518518518517,
+   "top_model": "stepfun-ai/Step-3.5-Flash",
+   "top_model_downloads": 167270
+  },
+  {
+   "org": "tencent",
+   "models": 276,
+   "downloads_per_month": 5539528,
+   "median_downloads": 1218.5,
+   "share_under_100": 0.17753623188405798,
+   "gated_share_models": 0.021739130434782608,
+   "top_model": "tencent/Hy-MT2-7B-GGUF",
+   "top_model_downloads": 1444141
+  },
+  {
+   "org": "stabilityai",
+   "models": 120,
+   "downloads_per_month": 9712118,
+   "median_downloads": 659.0,
+   "share_under_100": 0.35833333333333334,
+   "gated_share_models": 0.3,
+   "top_model": "stabilityai/stable-diffusion-xl-base-1.0",
+   "top_model_downloads": 4773257
+  },
+  {
+   "org": "black-forest-labs",
+   "models": 44,
+   "downloads_per_month": 4799577,
+   "median_downloads": 10947.5,
+   "share_under_100": 0.20454545454545456,
+   "gated_share_models": 0.7272727272727273,
+   "top_model": "black-forest-labs/flux-3-image-klein-comfy",
+   "top_model_downloads": 971235
+  },
+  {
+   "org": "HuggingFaceTB",
+   "models": 84,
+   "downloads_per_month": 5692490,
+   "median_downloads": 829.5,
+   "share_under_100": 0.19047619047619047,
+   "gated_share_models": 0.0,
+   "top_model": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+   "top_model_downloads": 1294480
+  },
+  {
+   "org": "EleutherAI",
+   "models": 984,
+   "downloads_per_month": 2433650,
+   "median_downloads": 0.0,
+   "share_under_100": 0.8292682926829268,
+   "gated_share_models": 0.0,
+   "top_model": "EleutherAI/pythia-70m-deduped",
+   "top_model_downloads": 514599
+  },
+  {
+   "org": "sentence-transformers",
+   "models": 128,
+   "downloads_per_month": 213795601,
+   "median_downloads": 1565.5,
+   "share_under_100": 0.125,
+   "gated_share_models": 0.0,
+   "top_model": "sentence-transformers/all-MiniLM-L6-v2",
+   "top_model_downloads": 146274392
+  },
+  {
+   "org": "cross-encoder",
+   "models": 38,
+   "downloads_per_month": 55956626,
+   "median_downloads": 23344.5,
+   "share_under_100": 0.07894736842105263,
+   "gated_share_models": 0.0,
+   "top_model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+   "top_model_downloads": 49039520
+  },
+  {
+   "org": "intfloat",
+   "models": 20,
+   "downloads_per_month": 29740419,
+   "median_downloads": 124517.0,
+   "share_under_100": 0.05,
+   "gated_share_models": 0.0,
+   "top_model": "intfloat/multilingual-e5-small",
+   "top_model_downloads": 10729565
+  },
+  {
+   "org": "autogluon",
+   "models": 24,
+   "downloads_per_month": 140679793,
+   "median_downloads": 51685.0,
+   "share_under_100": 0.08333333333333333,
+   "gated_share_models": 0.0,
+   "top_model": "autogluon/chronos-2",
+   "top_model_downloads": 128766339
+  },
+  {
+   "org": "argmaxinc",
+   "models": 28,
+   "downloads_per_month": 103820425,
+   "median_downloads": 508.0,
+   "share_under_100": 0.39285714285714285,
+   "gated_share_models": 0.0,
+   "top_model": "argmaxinc/whisperkit-coreml",
+   "top_model_downloads": 103396883
+  },
+  {
+   "org": "unsloth",
+   "models": 1510,
+   "downloads_per_month": 149648412,
+   "median_downloads": 1550.5,
+   "share_under_100": 0.13642384105960265,
+   "gated_share_models": 0.0,
+   "top_model": "unsloth/Qwen4-35B-A3B-GGUF",
+   "top_model_downloads": 33426285
+  },
+  {
+   "org": "Comfy-Org",
+   "models": 105,
+   "downloads_per_month": 136132342,
+   "median_downloads": 127720.0,
+   "share_under_100": 0.02857142857142857,
+   "gated_share_models": 0.0,
+   "top_model": "Comfy-Org/MiniMax-H3",
+   "top_model_downloads": 35019781
+  },
+  {
+   "org": "bartowski",
+   "models": 2667,
+   "downloads_per_month": 28960597,
+   "median_downloads": 1912.0,
+   "share_under_100": 0.22947131608548932,
+   "gated_share_models": 0.0003749531308586427,
+   "top_model": "bartowski/TheDrummer_Artemis-31B-v1.2-GGUF",
+   "top_model_downloads": 3044652
+  },
+  {
+   "org": "TheBloke",
+   "models": 3863,
+   "downloads_per_month": 2540175,
+   "median_downloads": 29.0,
+   "share_under_100": 0.6790059539218224,
+   "gated_share_models": 0.0,
+   "top_model": "TheBloke/Mistral-7B-Instruct-v0.2-GGUF",
+   "top_model_downloads": 75530
+  },
+  {
+   "org": "mlx-community",
+   "models": 6001,
+   "downloads_per_month": 12880098,
+   "median_downloads": 56.0,
+   "share_under_100": 0.6390601566405599,
+   "gated_share_models": 0.0014997500416597234,
+   "top_model": "mlx-community/parakeet-tdt-0.6b-v3",
+   "top_model_downloads": 3468053
+  },
+  {
+   "org": "NousResearch",
+   "models": 127,
+   "downloads_per_month": 1197536,
+   "median_downloads": 707.0,
+   "share_under_100": 0.08661417322834646,
+   "gated_share_models": 0.0,
+   "top_model": "NousResearch/Hermes-3-Llama-3.1-8B",
+   "top_model_downloads": 337557
+  }
+ ],
+ "recent2000_span_hours": 10.158611111111112,
+ "uploads_per_day_implied": 4725.055371742637,
+ "recent_unique_authors": 937,
+ "recent_with_pipeline_share": 0.353,
+ "recent_with_license_share": 0.6115,
+ "recent_top_author": {
+  "loom-draft": 185,
+  "fastforks": 124,
+  "sympo-paper": 40
+ }
+}
