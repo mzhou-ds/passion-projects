@@ -1,0 +1,746 @@
+{
+ "overall_same_ancestry_pct": 68.0873182254354,
+ "overall_asian_race_spouse_pct": 77.20285274755528,
+ "segments": [
+  {
+   "n": 23434,
+   "same_ancestry": 87.3,
+   "other_asian": 1.61,
+   "white_spouse": 4.6,
+   "rest": 6.48,
+   "segment": "FB, married pre-entry",
+   "share_of_married_asian_ancestry": 31.21
+  },
+  {
+   "n": 38633,
+   "same_ancestry": 68.24,
+   "other_asian": 5.66,
+   "white_spouse": 16.69,
+   "rest": 9.41,
+   "segment": "FB, married post-entry",
+   "share_of_married_asian_ancestry": 50.11
+  },
+  {
+   "n": 15016,
+   "same_ancestry": 35.59,
+   "other_asian": 13.25,
+   "white_spouse": 35.83,
+   "rest": 15.33,
+   "segment": "US-born",
+   "share_of_married_asian_ancestry": 18.68
+  }
+ ],
+ "share_of_same_ancestry_marriages_by_segment": {
+  "FB, married post-entry": 50.21709858715167,
+  "FB, married pre-entry": 40.01656779330263,
+  "US-born": 9.766333619545703
+ },
+ "same_ancestry_excl_imported_pct": 59.36918749847897,
+ "married_2020_24": {
+  "n": 7727,
+  "same_ancestry": 52.79423936811815,
+  "asian_race_spouse": 64.71441959308012
+ },
+ "usborn_sex1": {
+  "n": 6950,
+  "same_ancestry": 40.50623403935707,
+  "other_asian": 15.79295079906681,
+  "white_spouse": 29.750331858746204,
+  "rest": 13.95048330282992,
+  "of_out_other_asian": 26.545555730182492,
+  "of_out_white": 49.884703281640896
+ },
+ "usborn_sex2": {
+  "n": 8066,
+  "same_ancestry": 31.33539132591943,
+  "other_asian": 11.044707611609837,
+  "white_spouse": 41.09648465327424,
+  "rest": 16.523416409196493,
+  "of_out_other_asian": 16.08500772797527,
+  "of_out_white": 59.80583462132921
+ },
+ "arrival_age": [
+  {
+   "arr_age": "0-5",
+   "mid": 2.5,
+   "n": 3056,
+   "same_ancestry": 39.27,
+   "other_asian": 11.38,
+   "white_spouse": 35.52,
+   "rest": 13.83,
+   "same_men": 46.46,
+   "same_women": 34.35
+  },
+  {
+   "arr_age": "6-9",
+   "mid": 7.5,
+   "n": 2031,
+   "same_ancestry": 50.39,
+   "other_asian": 11.53,
+   "white_spouse": 24.36,
+   "rest": 13.72,
+   "same_men": 56.68,
+   "same_women": 44.52
+  },
+  {
+   "arr_age": "10-12",
+   "mid": 11.0,
+   "n": 1834,
+   "same_ancestry": 63.3,
+   "other_asian": 9.1,
+   "white_spouse": 16.98,
+   "rest": 10.62,
+   "same_men": 69.68,
+   "same_women": 57.11
+  },
+  {
+   "arr_age": "13-15",
+   "mid": 14.0,
+   "n": 2126,
+   "same_ancestry": 69.91,
+   "other_asian": 6.72,
+   "white_spouse": 12.52,
+   "rest": 10.85,
+   "same_men": 76.17,
+   "same_women": 63.74
+  },
+  {
+   "arr_age": "16-17",
+   "mid": 16.5,
+   "n": 1941,
+   "same_ancestry": 70.77,
+   "other_asian": 6.51,
+   "white_spouse": 12.57,
+   "rest": 10.14,
+   "same_men": 77.8,
+   "same_women": 63.28
+  },
+  {
+   "arr_age": "18-21",
+   "mid": 19.5,
+   "n": 6066,
+   "same_ancestry": 73.49,
+   "other_asian": 4.46,
+   "white_spouse": 12.75,
+   "rest": 9.3,
+   "same_men": 78.96,
+   "same_women": 68.25
+  },
+  {
+   "arr_age": "22-29",
+   "mid": 25.5,
+   "n": 15938,
+   "same_ancestry": 76.63,
+   "other_asian": 4.08,
+   "white_spouse": 11.64,
+   "rest": 7.65,
+   "same_men": 82.97,
+   "same_women": 70.6
+  },
+  {
+   "arr_age": "30-90",
+   "mid": 35.0,
+   "n": 5442,
+   "same_ancestry": 62.0,
+   "other_asian": 4.18,
+   "white_spouse": 24.43,
+   "rest": 9.4,
+   "same_men": 80.53,
+   "same_women": 48.24
+  }
+ ],
+ "fb_gap01_sex1": {
+  "n": 2566,
+  "spouse_usborn": 7.120910050428051,
+  "same_ancestry": 86.62992064422814
+ },
+ "fb_gap01_sex2": {
+  "n": 6386,
+  "spouse_usborn": 28.394023019452106,
+  "same_ancestry": 69.24249271627612
+ },
+ "by_group": [
+  {
+   "group": "Bangladeshi",
+   "n": 1045,
+   "overall_same": 85.92,
+   "usborn_share": 3.66,
+   "pre_n": 532,
+   "pre_same": 91.91,
+   "pre_other_asian": 0.62,
+   "post_n": 474,
+   "post_same": 81.69,
+   "post_other_asian": 2.88,
+   "usborn_n": 39,
+   "usborn_same": NaN,
+   "usborn_other_asian": NaN
+  },
+  {
+   "group": "Asian Indian",
+   "n": 17920,
+   "overall_same": 84.67,
+   "usborn_share": 7.88,
+   "pre_n": 7602,
+   "pre_same": 92.47,
+   "pre_other_asian": 0.48,
+   "post_n": 8854,
+   "post_same": 82.33,
+   "post_other_asian": 1.6,
+   "usborn_n": 1464,
+   "usborn_same": 57.53,
+   "usborn_other_asian": 5.8
+  },
+  {
+   "group": "Burmese",
+   "n": 445,
+   "overall_same": 84.14,
+   "usborn_share": 2.67,
+   "pre_n": 237,
+   "pre_same": 89.83,
+   "pre_other_asian": 1.31,
+   "post_n": 188,
+   "post_same": 78.15,
+   "post_other_asian": 5.48,
+   "usborn_n": 20,
+   "usborn_same": NaN,
+   "usborn_other_asian": NaN
+  },
+  {
+   "group": "Nepali",
+   "n": 737,
+   "overall_same": 83.25,
+   "usborn_share": 2.34,
+   "pre_n": 367,
+   "pre_same": 82.82,
+   "pre_other_asian": 2.36,
+   "post_n": 352,
+   "post_same": 83.53,
+   "post_other_asian": 1.73,
+   "usborn_n": 18,
+   "usborn_same": NaN,
+   "usborn_other_asian": NaN
+  },
+  {
+   "group": "Hmong",
+   "n": 495,
+   "overall_same": 78.99,
+   "usborn_share": 39.09,
+   "pre_n": 58,
+   "pre_same": NaN,
+   "pre_other_asian": NaN,
+   "post_n": 242,
+   "post_same": 85.09,
+   "post_other_asian": 2.33,
+   "usborn_n": 195,
+   "usborn_same": 65.99,
+   "usborn_other_asian": 5.78
+  },
+  {
+   "group": "Pakistani",
+   "n": 1822,
+   "overall_same": 78.68,
+   "usborn_share": 13.63,
+   "pre_n": 672,
+   "pre_same": 89.0,
+   "pre_other_asian": 2.71,
+   "post_n": 905,
+   "post_same": 75.46,
+   "post_other_asian": 5.95,
+   "usborn_n": 245,
+   "usborn_same": 61.91,
+   "usborn_other_asian": 9.26
+  },
+  {
+   "group": "Vietnamese",
+   "n": 6200,
+   "overall_same": 70.85,
+   "usborn_share": 15.54,
+   "pre_n": 1626,
+   "pre_same": 91.25,
+   "pre_other_asian": 1.93,
+   "post_n": 3653,
+   "post_same": 71.41,
+   "post_other_asian": 8.18,
+   "usborn_n": 921,
+   "usborn_same": 34.04,
+   "usborn_other_asian": 19.35
+  },
+  {
+   "group": "Chinese",
+   "n": 18312,
+   "overall_same": 70.09,
+   "usborn_share": 18.72,
+   "pre_n": 5383,
+   "pre_same": 88.92,
+   "pre_other_asian": 1.93,
+   "post_n": 9357,
+   "post_same": 71.08,
+   "post_other_asian": 7.05,
+   "usborn_n": 3572,
+   "usborn_same": 37.18,
+   "usborn_other_asian": 17.41
+  },
+  {
+   "group": "Sri Lankan",
+   "n": 336,
+   "overall_same": 69.76,
+   "usborn_share": 6.05,
+   "pre_n": 153,
+   "pre_same": 91.31,
+   "pre_other_asian": 3.55,
+   "post_n": 165,
+   "post_same": 59.2,
+   "post_other_asian": 9.6,
+   "usborn_n": 18,
+   "usborn_same": NaN,
+   "usborn_other_asian": NaN
+  },
+  {
+   "group": "Korean",
+   "n": 7222,
+   "overall_same": 62.92,
+   "usborn_share": 19.11,
+   "pre_n": 2037,
+   "pre_same": 86.17,
+   "pre_other_asian": 1.23,
+   "post_n": 3787,
+   "post_same": 61.38,
+   "post_other_asian": 6.62,
+   "usborn_n": 1398,
+   "usborn_same": 31.64,
+   "usborn_other_asian": 13.57
+  },
+  {
+   "group": "Laotian",
+   "n": 524,
+   "overall_same": 56.02,
+   "usborn_share": 22.6,
+   "pre_n": 70,
+   "pre_same": NaN,
+   "pre_other_asian": NaN,
+   "post_n": 329,
+   "post_same": 59.81,
+   "post_other_asian": 13.86,
+   "usborn_n": 125,
+   "usborn_same": 21.04,
+   "usborn_other_asian": 20.66
+  },
+  {
+   "group": "Taiwanese",
+   "n": 2284,
+   "overall_same": 55.17,
+   "usborn_share": 21.77,
+   "pre_n": 552,
+   "pre_same": 80.98,
+   "pre_other_asian": 8.97,
+   "post_n": 1286,
+   "post_same": 55.2,
+   "post_other_asian": 20.08,
+   "usborn_n": 446,
+   "usborn_same": 29.62,
+   "usborn_other_asian": 31.47
+  },
+  {
+   "group": "Filipino",
+   "n": 12885,
+   "overall_same": 53.18,
+   "usborn_share": 25.81,
+   "pre_n": 2990,
+   "pre_same": 77.39,
+   "pre_other_asian": 1.18,
+   "post_n": 6685,
+   "post_same": 54.65,
+   "post_other_asian": 3.74,
+   "usborn_n": 3210,
+   "usborn_same": 28.69,
+   "usborn_other_asian": 8.87
+  },
+  {
+   "group": "Cambodian",
+   "n": 754,
+   "overall_same": 51.82,
+   "usborn_share": 23.46,
+   "pre_n": 136,
+   "pre_same": 79.49,
+   "pre_other_asian": 3.46,
+   "post_n": 465,
+   "post_same": 56.33,
+   "post_other_asian": 12.61,
+   "usborn_n": 153,
+   "usborn_same": 20.45,
+   "usborn_other_asian": 24.43
+  },
+  {
+   "group": "Indonesian",
+   "n": 403,
+   "overall_same": 39.63,
+   "usborn_share": 13.22,
+   "pre_n": 110,
+   "pre_same": 62.55,
+   "pre_other_asian": 12.19,
+   "post_n": 240,
+   "post_same": 38.31,
+   "post_other_asian": 8.32,
+   "usborn_n": 53,
+   "usborn_same": NaN,
+   "usborn_other_asian": NaN
+  },
+  {
+   "group": "Japanese",
+   "n": 4774,
+   "overall_same": 37.19,
+   "usborn_share": 59.47,
+   "pre_n": 750,
+   "pre_same": 63.74,
+   "pre_other_asian": 4.99,
+   "post_n": 1069,
+   "post_same": 33.65,
+   "post_other_asian": 9.51,
+   "usborn_n": 2955,
+   "usborn_same": 30.8,
+   "usborn_other_asian": 12.85
+  },
+  {
+   "group": "Thai",
+   "n": 925,
+   "overall_same": 25.7,
+   "usborn_share": 20.62,
+   "pre_n": 159,
+   "pre_same": 39.55,
+   "pre_other_asian": 7.64,
+   "post_n": 582,
+   "post_same": 27.22,
+   "post_other_asian": 11.59,
+   "usborn_n": 184,
+   "usborn_same": 9.6,
+   "usborn_other_asian": 12.95
+  }
+ ],
+ "cohort": [
+  {
+   "cohort": "1970-1989",
+   "segment": "FB, married post-entry",
+   "n": 5903,
+   "same_ancestry": 73.96,
+   "other_asian": 4.97,
+   "white_spouse": 14.72,
+   "rest": 6.35
+  },
+  {
+   "cohort": "1970-1989",
+   "segment": "US-born",
+   "n": 1923,
+   "same_ancestry": 46.26,
+   "other_asian": 9.0,
+   "white_spouse": 34.23,
+   "rest": 10.51
+  },
+  {
+   "cohort": "1990-1999",
+   "segment": "FB, married post-entry",
+   "n": 7131,
+   "same_ancestry": 73.58,
+   "other_asian": 4.94,
+   "white_spouse": 13.58,
+   "rest": 7.9
+  },
+  {
+   "cohort": "1990-1999",
+   "segment": "US-born",
+   "n": 1772,
+   "same_ancestry": 41.79,
+   "other_asian": 9.17,
+   "white_spouse": 36.93,
+   "rest": 12.11
+  },
+  {
+   "cohort": "2000-2009",
+   "segment": "FB, married post-entry",
+   "n": 9998,
+   "same_ancestry": 69.65,
+   "other_asian": 5.52,
+   "white_spouse": 15.5,
+   "rest": 9.34
+  },
+  {
+   "cohort": "2000-2009",
+   "segment": "US-born",
+   "n": 3041,
+   "same_ancestry": 36.11,
+   "other_asian": 13.28,
+   "white_spouse": 36.11,
+   "rest": 14.5
+  },
+  {
+   "cohort": "2010-2019",
+   "segment": "FB, married post-entry",
+   "n": 10906,
+   "same_ancestry": 64.99,
+   "other_asian": 6.09,
+   "white_spouse": 18.26,
+   "rest": 10.66
+  },
+  {
+   "cohort": "2010-2019",
+   "segment": "US-born",
+   "n": 5139,
+   "same_ancestry": 31.5,
+   "other_asian": 14.96,
+   "white_spouse": 36.38,
+   "rest": 17.16
+  },
+  {
+   "cohort": "2020-2024",
+   "segment": "FB, married post-entry",
+   "n": 4337,
+   "same_ancestry": 60.32,
+   "other_asian": 6.7,
+   "white_spouse": 21.15,
+   "rest": 11.83
+  },
+  {
+   "cohort": "2020-2024",
+   "segment": "US-born",
+   "n": 2788,
+   "same_ancestry": 30.63,
+   "other_asian": 14.81,
+   "white_spouse": 37.03,
+   "rest": 17.52
+  }
+ ],
+ "affinity_lift": {
+  "Asian Indian": {
+   "Asian Indian": NaN,
+   "Chinese": 0.36,
+   "Filipino": 0.49,
+   "Japanese": 0.1,
+   "Korean": 0.29,
+   "Vietnamese": 0.17
+  },
+  "Chinese": {
+   "Asian Indian": 1.15,
+   "Chinese": NaN,
+   "Filipino": 1.02,
+   "Japanese": 1.42,
+   "Korean": 1.84,
+   "Vietnamese": 1.81
+  },
+  "Filipino": {
+   "Asian Indian": 1.42,
+   "Chinese": 0.77,
+   "Filipino": NaN,
+   "Japanese": 1.06,
+   "Korean": 0.53,
+   "Vietnamese": 0.94
+  },
+  "Japanese": {
+   "Asian Indian": 0.27,
+   "Chinese": 0.96,
+   "Filipino": 0.99,
+   "Japanese": NaN,
+   "Korean": 0.75,
+   "Vietnamese": 0.27
+  },
+  "Korean": {
+   "Asian Indian": 1.09,
+   "Chinese": 1.5,
+   "Filipino": 0.95,
+   "Japanese": 1.23,
+   "Korean": NaN,
+   "Vietnamese": 1.55
+  },
+  "Vietnamese": {
+   "Asian Indian": 0.87,
+   "Chinese": 2.19,
+   "Filipino": 1.86,
+   "Japanese": 0.52,
+   "Korean": 1.6,
+   "Vietnamese": NaN
+  }
+ },
+ "geography_usborn": [
+  {
+   "state": "California",
+   "n": 5335,
+   "same_ancestry": 40.42,
+   "other_asian": 18.76,
+   "white_spouse": 25.35,
+   "rest": 15.47
+  },
+  {
+   "state": "New York",
+   "n": 809,
+   "same_ancestry": 40.54,
+   "other_asian": 8.64,
+   "white_spouse": 35.77,
+   "rest": 15.05
+  },
+  {
+   "state": "Washington",
+   "n": 743,
+   "same_ancestry": 26.15,
+   "other_asian": 13.98,
+   "white_spouse": 44.12,
+   "rest": 15.76
+  },
+  {
+   "state": "Texas",
+   "n": 905,
+   "same_ancestry": 35.78,
+   "other_asian": 16.45,
+   "white_spouse": 28.38,
+   "rest": 19.38
+  },
+  {
+   "state": "All other states",
+   "n": 7224,
+   "same_ancestry": 32.79,
+   "other_asian": 9.57,
+   "white_spouse": 42.97,
+   "rest": 14.66
+  }
+ ],
+ "usborn_ba_spouse_ba": {
+  "same_ancestry": {
+   "n": 3785,
+   "spouse_ba_pct": 84.46330521439376,
+   "spouse_grad_pct": 43.483514685663934
+  },
+  "other_asian": {
+   "n": 1624,
+   "spouse_ba_pct": 85.78697909186039,
+   "spouse_grad_pct": 43.1663828302932
+  },
+  "white_spouse": {
+   "n": 3922,
+   "spouse_ba_pct": 80.67640973318666,
+   "spouse_grad_pct": 38.668555240793204
+  }
+ },
+ "mexican": {
+  "FB, married pre-entry": {
+   "n": 7260,
+   "same_ancestry": 87.72863741095175,
+   "share": 14.8349039910646
+  },
+  "FB, married post-entry": {
+   "n": 22270,
+   "same_ancestry": 75.13344309830401,
+   "share": 43.89364401120597
+  },
+  "US-born": {
+   "n": 23537,
+   "same_ancestry": 54.07612746216442,
+   "share": 41.27145199772943
+  }
+ },
+ "logit_usborn": [
+  {
+   "term": "const",
+   "odds_ratio": 2.44,
+   "z": 12.749
+  },
+  {
+   "term": "female",
+   "odds_ratio": 0.65,
+   "z": -11.536
+  },
+  {
+   "term": "bachelor_plus",
+   "odds_ratio": 0.945,
+   "z": -1.318
+  },
+  {
+   "term": "married_2010_plus",
+   "odds_ratio": 0.562,
+   "z": -14.731
+  },
+  {
+   "term": "california",
+   "odds_ratio": 1.582,
+   "z": 11.546
+  },
+  {
+   "term": "Chinese",
+   "odds_ratio": 0.346,
+   "z": -16.506
+  },
+  {
+   "term": "Filipino",
+   "odds_ratio": 0.245,
+   "z": -21.092
+  },
+  {
+   "term": "Japanese",
+   "odds_ratio": 0.24,
+   "z": -20.448
+  },
+  {
+   "term": "Korean",
+   "odds_ratio": 0.312,
+   "z": -15.049
+  },
+  {
+   "term": "Vietnamese",
+   "odds_ratio": 0.362,
+   "z": -11.856
+  }
+ ],
+ "logit_fb_post": [
+  {
+   "term": "const",
+   "odds_ratio": 4.991,
+   "z": 27.735
+  },
+  {
+   "term": "female",
+   "odds_ratio": 0.471,
+   "z": -28.676
+  },
+  {
+   "term": "bachelor_plus",
+   "odds_ratio": 0.893,
+   "z": -4.007
+  },
+  {
+   "term": "arrived_13_17",
+   "odds_ratio": 2.054,
+   "z": 15.057
+  },
+  {
+   "term": "arrived_18_plus",
+   "odds_ratio": 1.871,
+   "z": 15.395
+  },
+  {
+   "term": "in_us_10y_before_marriage",
+   "odds_ratio": 0.567,
+   "z": -16.375
+  },
+  {
+   "term": "Chinese",
+   "odds_ratio": 0.627,
+   "z": -12.502
+  },
+  {
+   "term": "Filipino",
+   "odds_ratio": 0.314,
+   "z": -29.758
+  },
+  {
+   "term": "Japanese",
+   "odds_ratio": 0.125,
+   "z": -27.976
+  },
+  {
+   "term": "Korean",
+   "odds_ratio": 0.501,
+   "z": -15.135
+  },
+  {
+   "term": "Vietnamese",
+   "odds_ratio": 0.711,
+   "z": -6.897
+  }
+ ]
+}
