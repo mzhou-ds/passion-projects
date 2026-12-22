@@ -1,0 +1,385 @@
+{
+  "entries": 1877,
+  "words_matched": 1818,
+  "total_words_capped_m": 30.03,
+  "median_words": 15766.5,
+  "median_arrival_year": 2007,
+  "east_entries": 74,
+  "east_word_share_pct": 3.96,
+  "east_median_arrival": 2012,
+  "chinese_median_arrival": 2015,
+  "logic_words_m": 1.454,
+  "east_words_m": 1.189,
+  "projected_unwritten": 115,
+  "replaced_over_1y": 144,
+  "median_stale_years": 4.47,
+  "stale_over_10y_pct": 6.9,
+  "never_revised_pct": 18.8,
+  "demand_words_spearman": -0.086,
+  "demand_words_p": 0.635,
+  "absent": {
+    "sun-tzu": true,
+    "han-feizi": true,
+    "fanon": true,
+    "appiah": true,
+    "wiredu": true,
+    "nozick": true,
+    "freud": true,
+    "atheism": true,
+    "capital-punishment": true,
+    "care-ethics": true,
+    "ubuntu": true,
+    "dogen": true,
+    "martin-luther-king": true
+  },
+  "authors": {
+    "unique_authors": 2248,
+    "solo_share_pct": 65.3,
+    "mean_authors": 1.43,
+    "authors_one_entry_pct": 84.8,
+    "top_authors": [
+      [
+        "Christian Wildberg",
+        6
+      ],
+      [
+        "Alessandro Conti",
+        6
+      ],
+      [
+        "Wilfrid Hodges",
+        5
+      ],
+      [
+        "Carl Huffman",
+        5
+      ],
+      [
+        "Paolo Mancosu",
+        4
+      ],
+      [
+        "Chris Fraser",
+        4
+      ],
+      [
+        "David Wong",
+        4
+      ],
+      [
+        "Peter Adamson",
+        4
+      ],
+      [
+        "David Leopold",
+        4
+      ],
+      [
+        "David Wasserman",
+        4
+      ]
+    ]
+  },
+  "period": [
+    {
+      "period": "1995-2000",
+      "entries": 138,
+      "east_share": 0.0,
+      "median_words": 15605.0,
+      "mean_authors": 1.5579710144927537
+    },
+    {
+      "period": "2001-2008",
+      "entries": 913,
+      "east_share": 0.019715224534501644,
+      "median_words": 15575.5,
+      "mean_authors": 1.4074479737130339
+    },
+    {
+      "period": "2009-2016",
+      "entries": 478,
+      "east_share": 0.07322175732217573,
+      "median_words": 15795.0,
+      "mean_authors": 1.399581589958159
+    },
+    {
+      "period": "2017-2026",
+      "entries": 348,
+      "east_share": 0.0603448275862069,
+      "median_words": 16049.5,
+      "mean_authors": 1.4770114942528736
+    }
+  ],
+  "ols_log_words": {
+    "beta": [
+      9.4348,
+      0.0061,
+      0.0778,
+      0.0198
+    ],
+    "se": [
+      0.0305,
+      0.0014,
+      0.0149,
+      0.052
+    ]
+  },
+  "oldest_untouched": [
+    {
+      "slug": "saadya",
+      "title": "Saadya [Saadiah]",
+      "stale_years": 23.6
+    },
+    {
+      "slug": "bayes-theorem",
+      "title": "Bayes\u2019 Theorem",
+      "stale_years": 23.2
+    },
+    {
+      "slug": "aristotle-mathematics",
+      "title": "Aristotle and Mathematics",
+      "stale_years": 22.7
+    },
+    {
+      "slug": "moore",
+      "title": "George Edward Moore",
+      "stale_years": 22.7
+    },
+    {
+      "slug": "patrizi",
+      "title": "Francesco Patrizi",
+      "stale_years": 22.1
+    },
+    {
+      "slug": "demonstration-medieval",
+      "title": "Medieval Theories of Demonstration",
+      "stale_years": 21.4
+    },
+    {
+      "slug": "william-champeaux",
+      "title": "William of Champeaux",
+      "stale_years": 21.2
+    },
+    {
+      "slug": "types-tokens",
+      "title": "Types and Tokens",
+      "stale_years": 20.7
+    },
+    {
+      "slug": "computing-history",
+      "title": "The Modern History of Computing",
+      "stale_years": 20.5
+    },
+    {
+      "slug": "legal-reas-prec",
+      "title": "Precedent and Analogy in Legal Reasoning",
+      "stale_years": 20.5
+    }
+  ],
+  "longest_capped": [
+    {
+      "slug": "analysis",
+      "title": "Analysis",
+      "words": 122008.0
+    },
+    {
+      "slug": "carnap",
+      "title": "Rudolf Carnap",
+      "words": 98677.0
+    },
+    {
+      "slug": "dynamic-epistemic",
+      "title": "Dynamic Epistemic Logic",
+      "words": 72330.0
+    },
+    {
+      "slug": "weyl",
+      "title": "Hermann Weyl",
+      "words": 64987.0
+    },
+    {
+      "slug": "feminism-femhist",
+      "title": "Feminist History of Philosophy",
+      "words": 62879.0
+    },
+    {
+      "slug": "anomalous-monism",
+      "title": "Anomalous Monism",
+      "words": 58885.0
+    },
+    {
+      "slug": "game-theory",
+      "title": "Game Theory",
+      "words": 54686.0
+    },
+    {
+      "slug": "idealism",
+      "title": "Idealism",
+      "words": 53576.0
+    },
+    {
+      "slug": "aesthetics-18th-german",
+      "title": "18th Century German Aesthetics",
+      "words": 53336.0
+    },
+    {
+      "slug": "trinity",
+      "title": "Trinity",
+      "words": 52909.0
+    }
+  ],
+  "shortest": [
+    {
+      "slug": "leucippus",
+      "title": "Leucippus",
+      "words": 1803.0
+    },
+    {
+      "slug": "david",
+      "title": "David",
+      "words": 2147.0
+    },
+    {
+      "slug": "elias",
+      "title": "Elias",
+      "words": 2188.0
+    },
+    {
+      "slug": "peirce-benjamin",
+      "title": "Benjamin Peirce",
+      "words": 2366.0
+    },
+    {
+      "slug": "evolution",
+      "title": "Evolution",
+      "words": 2705.0
+    },
+    {
+      "slug": "boolalg-math",
+      "title": "The Mathematics of Boolean Algebra",
+      "words": 2939.0
+    },
+    {
+      "slug": "schema",
+      "title": "Schema",
+      "words": 3239.0
+    },
+    {
+      "slug": "penbygull",
+      "title": "William Penbygull",
+      "words": 3670.0
+    },
+    {
+      "slug": "reism",
+      "title": "Reism",
+      "words": 3720.0
+    },
+    {
+      "slug": "holes",
+      "title": "Holes",
+      "words": 3764.0
+    }
+  ],
+  "first_20": [
+    {
+      "slug": "frege",
+      "title": "Gottlob Frege",
+      "orig_date": "1995-09-14"
+    },
+    {
+      "slug": "turing-machine",
+      "title": "Turing Machines",
+      "orig_date": "1995-09-14"
+    },
+    {
+      "slug": "russell",
+      "title": "Bertrand Russell",
+      "orig_date": "1995-12-07"
+    },
+    {
+      "slug": "russell-paradox",
+      "title": "Russell\u2019s Paradox",
+      "orig_date": "1995-12-08"
+    },
+    {
+      "slug": "truth-revision",
+      "title": "The Revision Theory of Truth",
+      "orig_date": "1995-12-15"
+    },
+    {
+      "slug": "peirce-logic",
+      "title": "Peirce\u2019s Deductive Logic",
+      "orig_date": "1995-12-15"
+    },
+    {
+      "slug": "consciousness-animal",
+      "title": "Animal Consciousness",
+      "orig_date": "1995-12-23"
+    },
+    {
+      "slug": "ontological-arguments",
+      "title": "Ontological Arguments",
+      "orig_date": "1996-02-08"
+    },
+    {
+      "slug": "original-position",
+      "title": "Original Position",
+      "orig_date": "1996-02-27"
+    },
+    {
+      "slug": "justification-public",
+      "title": "Public Justification",
+      "orig_date": "1996-02-27"
+    },
+    {
+      "slug": "contractarianism-contemporary",
+      "title": "Contemporary Approaches to the Social Contract",
+      "orig_date": "1996-03-03"
+    },
+    {
+      "slug": "teleology-biology",
+      "title": "Teleological Notions in Biology",
+      "orig_date": "1996-03-20"
+    },
+    {
+      "slug": "truth-identity",
+      "title": "The Identity Theory of Truth",
+      "orig_date": "1996-03-28"
+    },
+    {
+      "slug": "stoicism",
+      "title": "Stoicism",
+      "orig_date": "1996-04-15"
+    },
+    {
+      "slug": "euthanasia-voluntary",
+      "title": "Voluntary Euthanasia",
+      "orig_date": "1996-04-18"
+    },
+    {
+      "slug": "bradley",
+      "title": "Francis Herbert Bradley",
+      "orig_date": "1996-05-09"
+    },
+    {
+      "slug": "whitehead",
+      "title": "Alfred North Whitehead",
+      "orig_date": "1996-05-21"
+    },
+    {
+      "slug": "principia-mathematica",
+      "title": "Principia Mathematica",
+      "orig_date": "1996-05-21"
+    },
+    {
+      "slug": "davidson",
+      "title": "Donald Davidson",
+      "orig_date": "1996-05-29"
+    },
+    {
+      "slug": "pantheism",
+      "title": "Pantheism",
+      "orig_date": "1996-06-04"
+    }
+  ]
+}
