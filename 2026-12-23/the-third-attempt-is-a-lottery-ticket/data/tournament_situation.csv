@@ -1,0 +1,5 @@
+situation,n,success_pct,jump_kg_median,jump_pct_median
+already_ahead,82215,58.3,10.0,4.29
+hopeless_over_20kg,174162,63.0,10.0,5.0
+place_10_20kg,64645,56.1,10.0,4.92
+place_within_10kg,117910,54.7,10.0,4.76

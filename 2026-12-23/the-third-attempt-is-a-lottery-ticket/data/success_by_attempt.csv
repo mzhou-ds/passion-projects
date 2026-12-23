@@ -1,0 +1,10 @@
+lift,attempt,n,success_pct
+Squat,1,891968,88.3
+Squat,2,886109,83.6
+Squat,3,871111,66.2
+Bench,1,889107,91.6
+Bench,2,883439,80.4
+Bench,3,866097,47.5
+Deadlift,1,886301,95.1
+Deadlift,2,876562,88.4
+Deadlift,3,857483,62.1

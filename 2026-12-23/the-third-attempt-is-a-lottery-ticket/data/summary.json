@@ -1,0 +1,139 @@
+{
+  "rows_in_file": 4100791,
+  "duplicate_division_rows_removed": 76363,
+  "entries": 1133839,
+  "lifters": 435593,
+  "attempts_taken": 7908177,
+  "success_by_attempt": [
+    {
+      "lift": "Squat",
+      "attempt": 1,
+      "n": 891968,
+      "success_pct": 88.3
+    },
+    {
+      "lift": "Squat",
+      "attempt": 2,
+      "n": 886109,
+      "success_pct": 83.6
+    },
+    {
+      "lift": "Squat",
+      "attempt": 3,
+      "n": 871111,
+      "success_pct": 66.2
+    },
+    {
+      "lift": "Bench",
+      "attempt": 1,
+      "n": 889107,
+      "success_pct": 91.6
+    },
+    {
+      "lift": "Bench",
+      "attempt": 2,
+      "n": 883439,
+      "success_pct": 80.4
+    },
+    {
+      "lift": "Bench",
+      "attempt": 3,
+      "n": 866097,
+      "success_pct": 47.5
+    },
+    {
+      "lift": "Deadlift",
+      "attempt": 1,
+      "n": 886301,
+      "success_pct": 95.1
+    },
+    {
+      "lift": "Deadlift",
+      "attempt": 2,
+      "n": 876562,
+      "success_pct": 88.4
+    },
+    {
+      "lift": "Deadlift",
+      "attempt": 3,
+      "n": 857483,
+      "success_pct": 62.1
+    }
+  ],
+  "nine_for_nine_pct": 15.6,
+  "median_makes_of_9": 7.0,
+  "bomb_out_pct": {
+    "Squat": 1.36,
+    "Bench": 1.26,
+    "Deadlift": 0.54
+  },
+  "squat_third_jump_pct_median": 4.88,
+  "bench_third_jump_pct_median": 4.76,
+  "deadlift_third_jump_pct_median": 5.0,
+  "squat_third_vs_prior_pr_median_pct": 103.8,
+  "squat_third_is_pr_attempt_pct": 73.9,
+  "bench_third_vs_prior_pr_median_pct": 104.2,
+  "bench_third_is_pr_attempt_pct": 73.0,
+  "deadlift_third_vs_prior_pr_median_pct": 103.5,
+  "deadlift_third_is_pr_attempt_pct": 75.5,
+  "third_success_by_sex": {
+    "Squat": {
+      "F": 65.6,
+      "M": 66.5,
+      "Mx": 74.8
+    },
+    "Bench": {
+      "F": 45.6,
+      "M": 48.5,
+      "Mx": 40.7
+    },
+    "Deadlift": {
+      "F": 67.3,
+      "M": 59.5,
+      "Mx": 75.6
+    }
+  },
+  "tournament": [
+    {
+      "situation": "already_ahead",
+      "n": 82215,
+      "success_pct": 58.3,
+      "jump_kg_median": 10.0,
+      "jump_pct_median": 4.29
+    },
+    {
+      "situation": "hopeless_over_20kg",
+      "n": 174162,
+      "success_pct": 63.0,
+      "jump_kg_median": 10.0,
+      "jump_pct_median": 5.0
+    },
+    {
+      "situation": "place_10_20kg",
+      "n": 64645,
+      "success_pct": 56.1,
+      "jump_kg_median": 10.0,
+      "jump_pct_median": 4.92
+    },
+    {
+      "situation": "place_within_10kg",
+      "n": 117910,
+      "success_pct": 54.7,
+      "jump_kg_median": 10.0,
+      "jump_pct_median": 4.76
+    }
+  ],
+  "tournament_n": 438932,
+  "excess_-5.0kg_n": 14648,
+  "excess_-2.5kg_n": 15889,
+  "excess_+0.0kg_n": 24103,
+  "excess_+2.5kg_n": 26109,
+  "excess_+5.0kg_n": 20892,
+  "excess_exactly_needed_share_pct": 13.3,
+  "model": {
+    "n_third_attempts": 2530827,
+    "gbm_auc": 0.6595,
+    "logit_auc": 0.6279,
+    "base_rate_pct": 58.8
+  }
+}
