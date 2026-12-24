@@ -1,0 +1,6 @@
+Build #106 (nutrition): Same Brand, Different Recipe
+- Brand x category explains 91-97% of nutrient variance across 3,139 cells; country is 0.8-3.0% of within-brand variation, 5.9% for salt.
+- Canada vs US brand-matched: sugar 0.988, salt 0.972, saturated fat 0.992, energy 1.000. Identical names median ratio 1.000.
+- Regulation cliffs: UK soda sugar 0.38, UK cereal sugar 0.74 / salt 0.69, UK bread salt 0.78; >8g soda share UK 11.6% vs US 59.0% vs CA 45.1%.
+- Assortment vs recipe: Canadian soda shelf median sugar ratio 0.47, brand-matched recipe ratio 0.97 (zero-sugar share 43.8% CA vs 25.6% US).
+- Ingredients: corn syrup in sodas US 37.7% / CA 25.4% / UK 2.4%; artificial sweetener UK 48.8%; palm oil biscuits CA 46.9% / FR 10.1%; Pringles saturated fat US 8.9 / CA 9.0 / UK 2.9.

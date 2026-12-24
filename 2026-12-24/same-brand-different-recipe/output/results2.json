@@ -1,0 +1,485 @@
+{
+ "matched_name_products": 6699,
+ "matched_name_groups": 3080,
+ "matched_name_vs_us": {
+  "CA": {
+   "sugar": {
+    "n": 488,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.25,
+    "share_diff_gt20pct": 0.38114754098360654,
+    "median_abs_log_ratio": 0.11383651233878536
+   },
+   "salt": {
+    "n": 391,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.24808184143222506,
+    "share_diff_gt20pct": 0.2915601023017903,
+    "median_abs_log_ratio": 0.087011376989624
+   },
+   "saturated fat": {
+    "n": 340,
+    "median_ratio": 0.9999999999999916,
+    "share_identical_pm2pct": 0.22941176470588234,
+    "share_diff_gt20pct": 0.40588235294117647,
+    "median_abs_log_ratio": 0.13357631733904332
+   },
+   "energy": {
+    "n": 597,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.3333333333333333,
+    "share_diff_gt20pct": 0.19765494137353434,
+    "median_abs_log_ratio": 0.04743972507156162
+   }
+  },
+  "UK": {
+   "sugar": {
+    "n": 206,
+    "median_ratio": 0.9961077879261376,
+    "share_identical_pm2pct": 0.24757281553398058,
+    "share_diff_gt20pct": 0.3640776699029126,
+    "median_abs_log_ratio": 0.13889162013626652
+   },
+   "salt": {
+    "n": 109,
+    "median_ratio": 0.8922465208747579,
+    "share_identical_pm2pct": 0.12844036697247707,
+    "share_diff_gt20pct": 0.5321100917431193,
+    "median_abs_log_ratio": 0.2562957586311101
+   },
+   "saturated fat": {
+    "n": 136,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.21323529411764705,
+    "share_diff_gt20pct": 0.3897058823529412,
+    "median_abs_log_ratio": 0.1276141638010212
+   },
+   "energy": {
+    "n": 241,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.3029045643153527,
+    "share_diff_gt20pct": 0.22406639004149378,
+    "median_abs_log_ratio": 0.04594925316782658
+   }
+  },
+  "FR": {
+   "sugar": {
+    "n": 387,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.25839793281653745,
+    "share_diff_gt20pct": 0.40310077519379844,
+    "median_abs_log_ratio": 0.12915327914137814
+   },
+   "salt": {
+    "n": 211,
+    "median_ratio": 0.9809264305177112,
+    "share_identical_pm2pct": 0.18009478672985782,
+    "share_diff_gt20pct": 0.47393364928909953,
+    "median_abs_log_ratio": 0.1966233415048195
+   },
+   "saturated fat": {
+    "n": 294,
+    "median_ratio": 0.9999999891627922,
+    "share_identical_pm2pct": 0.23129251700680273,
+    "share_diff_gt20pct": 0.4013605442176871,
+    "median_abs_log_ratio": 0.15082288973458366
+   },
+   "energy": {
+    "n": 489,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.3374233128834356,
+    "share_diff_gt20pct": 0.22903885480572597,
+    "median_abs_log_ratio": 0.041088590101083663
+   }
+  },
+  "DE": {
+   "sugar": {
+    "n": 153,
+    "median_ratio": 0.9964830011723321,
+    "share_identical_pm2pct": 0.2875816993464052,
+    "share_diff_gt20pct": 0.3790849673202614,
+    "median_abs_log_ratio": 0.11200361676643464
+   },
+   "salt": {
+    "n": 79,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.2911392405063291,
+    "share_diff_gt20pct": 0.3924050632911392,
+    "median_abs_log_ratio": 0.13789927144460015
+   },
+   "saturated fat": {
+    "n": 116,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.3103448275862069,
+    "share_diff_gt20pct": 0.39655172413793105,
+    "median_abs_log_ratio": 0.07847161544149509
+   },
+   "energy": {
+    "n": 196,
+    "median_ratio": 0.9999999999999958,
+    "share_identical_pm2pct": 0.3673469387755102,
+    "share_diff_gt20pct": 0.20918367346938777,
+    "median_abs_log_ratio": 0.03687011184476205
+   }
+  },
+  "AU": {
+   "sugar": {
+    "n": 95,
+    "median_ratio": 0.9965811965811965,
+    "share_identical_pm2pct": 0.16842105263157894,
+    "share_diff_gt20pct": 0.3368421052631579,
+    "median_abs_log_ratio": 0.12516080962339504
+   },
+   "salt": {
+    "n": 59,
+    "median_ratio": 0.9469090909090911,
+    "share_identical_pm2pct": 0.0847457627118644,
+    "share_diff_gt20pct": 0.5084745762711864,
+    "median_abs_log_ratio": 0.22954040753031088
+   },
+   "saturated fat": {
+    "n": 70,
+    "median_ratio": 0.9856338466324488,
+    "share_identical_pm2pct": 0.15714285714285714,
+    "share_diff_gt20pct": 0.4142857142857143,
+    "median_abs_log_ratio": 0.17575505699287458
+   },
+   "energy": {
+    "n": 113,
+    "median_ratio": 1.0,
+    "share_identical_pm2pct": 0.26548672566371684,
+    "share_diff_gt20pct": 0.22123893805309736,
+    "median_abs_log_ratio": 0.05545985720436355
+   }
+  }
+ },
+ "matched_name_placebo_us": {
+  "sugar": {
+   "n_pairs": 5966,
+   "median_abs_log_ratio": 1.110223024625156e-15
+  },
+  "salt": {
+   "n_pairs": 5004,
+   "median_abs_log_ratio": 0.0005331911616589571
+  },
+  "saturated fat": {
+   "n_pairs": 4770,
+   "median_abs_log_ratio": 0.0
+  },
+  "energy": {
+   "n_pairs": 7499,
+   "median_abs_log_ratio": 7.32747196252606e-15
+  }
+ },
+ "ingredient_mentions": {
+  "biscuits": {
+   "AU": {
+    "n": 226,
+    "corn_syrup": 0.0487,
+    "artificial_sweetener": 0.0,
+    "stevia": 0.0088,
+    "palm_oil": 0.177,
+    "sunflower_oil": 0.0708,
+    "canola_rapeseed": 0.0841
+   },
+   "CA": {
+    "n": 444,
+    "corn_syrup": 0.2185,
+    "artificial_sweetener": 0.0023,
+    "stevia": 0.0113,
+    "palm_oil": 0.4685,
+    "sunflower_oil": 0.0946,
+    "canola_rapeseed": 0.2568
+   },
+   "DE": {
+    "n": 2263,
+    "corn_syrup": 0.0283,
+    "artificial_sweetener": 0.0013,
+    "stevia": 0.0009,
+    "palm_oil": 0.323,
+    "sunflower_oil": 0.1149,
+    "canola_rapeseed": 0.0963
+   },
+   "FR": {
+    "n": 11554,
+    "corn_syrup": 0.0966,
+    "artificial_sweetener": 0.0033,
+    "stevia": 0.0007,
+    "palm_oil": 0.1005,
+    "sunflower_oil": 0.1546,
+    "canola_rapeseed": 0.135
+   },
+   "UK": {
+    "n": 1063,
+    "corn_syrup": 0.1232,
+    "artificial_sweetener": 0.0009,
+    "stevia": 0.0,
+    "palm_oil": 0.3857,
+    "sunflower_oil": 0.0837,
+    "canola_rapeseed": 0.2568
+   },
+   "US": {
+    "n": 7565,
+    "corn_syrup": 0.3289,
+    "artificial_sweetener": 0.0073,
+    "stevia": 0.007,
+    "palm_oil": 0.4572,
+    "sunflower_oil": 0.0697,
+    "canola_rapeseed": 0.2895
+   }
+  },
+  "breakfast cereals": {
+   "AU": {
+    "n": 322,
+    "corn_syrup": 0.0,
+    "artificial_sweetener": 0.0,
+    "stevia": 0.0311,
+    "palm_oil": 0.0062,
+    "sunflower_oil": 0.236,
+    "canola_rapeseed": 0.0155
+   },
+   "CA": {
+    "n": 477,
+    "corn_syrup": 0.1216,
+    "artificial_sweetener": 0.0105,
+    "stevia": 0.021,
+    "palm_oil": 0.0419,
+    "sunflower_oil": 0.2432,
+    "canola_rapeseed": 0.1803
+   },
+   "DE": {
+    "n": 2350,
+    "corn_syrup": 0.0043,
+    "artificial_sweetener": 0.003,
+    "stevia": 0.0038,
+    "palm_oil": 0.1072,
+    "sunflower_oil": 0.2979,
+    "canola_rapeseed": 0.0502
+   },
+   "FR": {
+    "n": 4236,
+    "corn_syrup": 0.0253,
+    "artificial_sweetener": 0.0047,
+    "stevia": 0.0026,
+    "palm_oil": 0.0522,
+    "sunflower_oil": 0.3277,
+    "canola_rapeseed": 0.0652
+   },
+   "UK": {
+    "n": 1096,
+    "corn_syrup": 0.0018,
+    "artificial_sweetener": 0.0055,
+    "stevia": 0.0073,
+    "palm_oil": 0.0538,
+    "sunflower_oil": 0.1533,
+    "canola_rapeseed": 0.1852
+   },
+   "US": {
+    "n": 2569,
+    "corn_syrup": 0.1491,
+    "artificial_sweetener": 0.0097,
+    "stevia": 0.0183,
+    "palm_oil": 0.0245,
+    "sunflower_oil": 0.1612,
+    "canola_rapeseed": 0.2581
+   }
+  },
+  "chocolates": {
+   "AU": {
+    "n": 242,
+    "corn_syrup": 0.0207,
+    "artificial_sweetener": 0.0,
+    "stevia": 0.0083,
+    "palm_oil": 0.0,
+    "sunflower_oil": 0.0165,
+    "canola_rapeseed": 0.0124
+   },
+   "CA": {
+    "n": 435,
+    "corn_syrup": 0.0506,
+    "artificial_sweetener": 0.0023,
+    "stevia": 0.0276,
+    "palm_oil": 0.0966,
+    "sunflower_oil": 0.0414,
+    "canola_rapeseed": 0.0529
+   },
+   "DE": {
+    "n": 2661,
+    "corn_syrup": 0.0071,
+    "artificial_sweetener": 0.0008,
+    "stevia": 0.0015,
+    "palm_oil": 0.0996,
+    "sunflower_oil": 0.0417,
+    "canola_rapeseed": 0.0135
+   },
+   "FR": {
+    "n": 7591,
+    "corn_syrup": 0.0245,
+    "artificial_sweetener": 0.0008,
+    "stevia": 0.0038,
+    "palm_oil": 0.025,
+    "sunflower_oil": 0.0383,
+    "canola_rapeseed": 0.0112
+   },
+   "UK": {
+    "n": 935,
+    "corn_syrup": 0.0353,
+    "artificial_sweetener": 0.0032,
+    "stevia": 0.0021,
+    "palm_oil": 0.0471,
+    "sunflower_oil": 0.0342,
+    "canola_rapeseed": 0.0417
+   },
+   "US": {
+    "n": 1137,
+    "corn_syrup": 0.1566,
+    "artificial_sweetener": 0.0044,
+    "stevia": 0.0229,
+    "palm_oil": 0.1231,
+    "sunflower_oil": 0.0475,
+    "canola_rapeseed": 0.0405
+   }
+  },
+  "colas": {
+   "DE": {
+    "n": 355,
+    "corn_syrup": 0.0056,
+    "artificial_sweetener": 0.0986,
+    "stevia": 0.0254,
+    "palm_oil": 0.0,
+    "sunflower_oil": 0.0,
+    "canola_rapeseed": 0.0
+   },
+   "FR": {
+    "n": 551,
+    "corn_syrup": 0.0091,
+    "artificial_sweetener": 0.4229,
+    "stevia": 0.0417,
+    "palm_oil": 0.0,
+    "sunflower_oil": 0.0,
+    "canola_rapeseed": 0.0
+   },
+   "US": {
+    "n": 315,
+    "corn_syrup": 0.2794,
+    "artificial_sweetener": 0.6444,
+    "stevia": 0.0476,
+    "palm_oil": 0.0,
+    "sunflower_oil": 0.0,
+    "canola_rapeseed": 0.0
+   }
+  },
+  "crisps": {
+   "AU": {
+    "n": 241,
+    "corn_syrup": 0.0041,
+    "artificial_sweetener": 0.0041,
+    "stevia": 0.0,
+    "palm_oil": 0.0373,
+    "sunflower_oil": 0.3444,
+    "canola_rapeseed": 0.3776
+   },
+   "CA": {
+    "n": 475,
+    "corn_syrup": 0.0316,
+    "artificial_sweetener": 0.0147,
+    "stevia": 0.0063,
+    "palm_oil": 0.0232,
+    "sunflower_oil": 0.2442,
+    "canola_rapeseed": 0.2842
+   },
+   "DE": {
+    "n": 1196,
+    "corn_syrup": 0.0008,
+    "artificial_sweetener": 0.0042,
+    "stevia": 0.0025,
+    "palm_oil": 0.0393,
+    "sunflower_oil": 0.5627,
+    "canola_rapeseed": 0.1062
+   },
+   "FR": {
+    "n": 3132,
+    "corn_syrup": 0.0019,
+    "artificial_sweetener": 0.0061,
+    "stevia": 0.0019,
+    "palm_oil": 0.0246,
+    "sunflower_oil": 0.6481,
+    "canola_rapeseed": 0.1149
+   },
+   "UK": {
+    "n": 1247,
+    "corn_syrup": 0.0,
+    "artificial_sweetener": 0.02,
+    "stevia": 0.0,
+    "palm_oil": 0.008,
+    "sunflower_oil": 0.5036,
+    "canola_rapeseed": 0.5204
+   },
+   "US": {
+    "n": 3030,
+    "corn_syrup": 0.0462,
+    "artificial_sweetener": 0.005,
+    "stevia": 0.0096,
+    "palm_oil": 0.0323,
+    "sunflower_oil": 0.3993,
+    "canola_rapeseed": 0.5234
+   }
+  },
+  "sodas": {
+   "AU": {
+    "n": 147,
+    "corn_syrup": 0.034,
+    "artificial_sweetener": 0.0272,
+    "stevia": 0.1156,
+    "palm_oil": 0.0,
+    "sunflower_oil": 0.0,
+    "canola_rapeseed": 0.0
+   },
+   "CA": {
+    "n": 318,
+    "corn_syrup": 0.2453,
+    "artificial_sweetener": 0.2138,
+    "stevia": 0.0912,
+    "palm_oil": 0.0,
+    "sunflower_oil": 0.0,
+    "canola_rapeseed": 0.0094
+   },
+   "DE": {
+    "n": 1793,
+    "corn_syrup": 0.0084,
+    "artificial_sweetener": 0.1255,
+    "stevia": 0.0212,
+    "palm_oil": 0.0,
+    "sunflower_oil": 0.0,
+    "canola_rapeseed": 0.0
+   },
+   "FR": {
+    "n": 2527,
+    "corn_syrup": 0.023,
+    "artificial_sweetener": 0.1844,
+    "stevia": 0.0423,
+    "palm_oil": 0.0004,
+    "sunflower_oil": 0.0,
+    "canola_rapeseed": 0.0004
+   },
+   "UK": {
+    "n": 458,
+    "corn_syrup": 0.024,
+    "artificial_sweetener": 0.4869,
+    "stevia": 0.1179,
+    "palm_oil": 0.0,
+    "sunflower_oil": 0.0,
+    "canola_rapeseed": 0.0066
+   },
+   "US": {
+    "n": 4525,
+    "corn_syrup": 0.3757,
+    "artificial_sweetener": 0.2283,
+    "stevia": 0.0941,
+    "palm_oil": 0.0,
+    "sunflower_oil": 0.0022,
+    "canola_rapeseed": 0.0022
+   }
+  }
+ }
+}

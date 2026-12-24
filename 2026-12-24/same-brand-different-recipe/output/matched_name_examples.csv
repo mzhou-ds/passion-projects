@@ -1,0 +1,61 @@
+country,nutrient,brand,category,name,us,value,ratio
+CA,sugar,bob-s-red-mill,breakfast cereals,quick cooking rolled oats,2.2222222222222,0.0,0.0
+CA,sugar,mother-raw,sauces,italian dressing marinade,3.3333333333333,0.0,0.0
+CA,sugar,litehouse,sauces,chunky blue cheese dressing dip,3.33,0.0,0.0
+CA,sugar,kraft,sauces,creamy caesar dressing,3.5273368606702,23.33333333333333,6.614999999999988
+CA,sugar,marukan,sauces,ponzu premium soy dressing with sudachi citrus,2.0,13.333333333333,6.6666666666665
+CA,sugar,bonne-maman,sweet spreads,blackcurrant jelly,13.0,86.71,6.67
+CA,salt,organic,peanut butter,peanut butter,0.703125,0.0,0.0
+CA,salt,pure-protein,cereal bars,galactic brownie,0.75,0.0,0.0
+CA,salt,crush,sodas,orange soda,18.75,0.05,0.002666666666666667
+CA,salt,kellogg-s,breakfast cereals,special,1.3887195121951001,4.46,3.2115916575192602
+CA,salt,hellmann-s,mayonnaise,real mayonnaise,1.73,5.791666666666665,3.3477842003853557
+CA,salt,marukan,sauces,ponzu premium soy dressing with sudachi citrus,1.1,7.3333333333332,6.666666666666544
+UK,sugar,hilltop,sweet spreads,honey,76.0,0.5,0.006578947368421052
+UK,sugar,huel,cereal bars,complete nutrition bar,54.54545454545455,3.55,0.06508333333333333
+UK,sugar,takis,crisps,smokin bbq,33.3333333333333,3.2,0.0960000000000001
+UK,sugar,heinz,ketchup,organic tomato ketchup,4.0,24.8,6.2
+UK,sugar,skittles,candies,sour,9.8039215686275,73.39449541284404,7.486238532110055
+UK,sugar,philadelphia,cheeses,cream cheese,3.5707,28.15,7.883608256084241
+UK,salt,stockwell,ketchup,tomato ketchup,0.866666666666668,0.0006666666666666,0.0007692307692306911
+UK,salt,batts,mayonnaise,mild peri peri mayo,1.15,0.002925,0.0025434782608695656
+UK,salt,aldi,breakfast cereals,bran flakes,8.20089473684211,0.28,0.0341426160175077
+UK,salt,grace,crisps,green plantain chips,0.55,1.0,1.8181818181818181
+UK,salt,blue-dragon,sauces,chow mein stir fry sauce,1.4583333333333,2.8,1.920000000000044
+UK,salt,st-pierre,breads,brioche burger bun,1.25,3.571428571428572,2.8571428571428577
+FR,sugar,kraft,mayonnaise,real mayo,1.153846153846155,0.0,0.0
+FR,sugar,pepsi,colas,wild cherry,11.8349197761509,0.0,0.0
+FR,sugar,tgi-fridays,crisps,potato skins style snack crisps cheddar bacon,3.5714285714286,0.0,0.0
+FR,sugar,gentilini,biscuits,osvego,2.22222222222222,22.222222222222,9.99999999999991
+FR,sugar,ikea,mustard,senap mild,1.5,15.0,10.0
+FR,sugar,milsani,milks,lait,4.8,48.0,10.0
+FR,salt,lee-kum-kee,sauces,sweet soy sauce,13.5,0.0,0.0
+FR,salt,astro,yogurts,original yogourt balkan,0.65,0.0,0.0
+FR,salt,lea-perrins,sauces,worcestershire sauce,2.136005,0.011907,0.005574425153499173
+FR,salt,lay-s,crisps,lays salt and vinegar,0.55,2.08,3.7818181818181817
+FR,salt,kirkland,cheeses,parmigiano reggiano,1.6071428571428998,8.8,5.4755555555554105
+FR,salt,patak-s,sauces,tikka masala,0.7421875,4.7,6.332631578947368
+DE,sugar,friendly-farms,yogurts,nonfat greek yogurt,8.999999999999986,0.0,0.0
+DE,sugar,cavendish-harvey,candies,wild berry drops,11.0,0.5,0.045454545454545456
+DE,sugar,premier-protein,cereal bars,high bar,11.805,1.1499999761581399,0.0974163469850182
+DE,sugar,baresa,sauces,pesto alla genovese,2.5,6.1,2.44
+DE,sugar,doritos,crisps,nacho cheese,1.0,2.7,2.7
+DE,sugar,the-coca-cola-company,sodas,sprite,2.0,7.9,3.95
+DE,salt,kellogg-s,breakfast cereals,krave,0.85365853658538,0.002275,0.002664999999999956
+DE,salt,kellogg-s,breakfast cereals,special red berries,1.60256,0.45082500000000003,0.28131552016773165
+DE,salt,lenny-larry-s,biscuits,the complete cookie,1.75438596491228,0.5482456140350878,0.31250000000000017
+DE,salt,clever,sauces,pesto alla genovese,2.7525,7.0,2.5431425976385107
+DE,salt,takis,crisps,guacamole,0.75,1.9642857142857144,2.619047619047619
+DE,salt,mevgal,cheeses,feta,2.41,26.0,10.788381742738588
+AU,sugar,maggi,pastas,noodles,1.42857142857143,0.0692105263157895,0.04844736842105261
+AU,sugar,green-black-s,chocolates,milk chocolate,48.57,4.0,0.08235536339304098
+AU,sugar,woolworths,cheeses,extra tasty cheese,4.0,0.5,0.125
+AU,sugar,bundaberg,sodas,ginger beer,10.67,39.8,3.7300843486410495
+AU,sugar,heinz,ketchup,organic tomato ketchup,4.0,26.000000635783,6.50000015894575
+AU,sugar,pearl-river-bridge,sauces,superior dark soy sauce,2.0,25.3,12.65
+AU,salt,oreo,biscuits,original,1.05,0.0,0.0
+AU,salt,maggi,pastas,noodles,2.60714285714286,0.605263157894737,0.23215573179524132
+AU,salt,lenny-larry-s,biscuits,the complete cookie,1.75438596491228,0.4424778761061947,0.2522123893805311
+AU,salt,kraft,cheeses,cheddar cheese,1.52,4.27,2.8092105263157894
+AU,salt,heinz,ketchup,ketchup,2.5,8.60449815,3.44179926
+AU,salt,pearl-river-bridge,sauces,superior dark soy sauce,3.075,21.44,6.972357723577236
