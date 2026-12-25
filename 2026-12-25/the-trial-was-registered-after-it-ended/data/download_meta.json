@@ -1,0 +1,30 @@
+{
+  "downloaded_rows": 5777,
+  "by_cohort": {
+    "pharma": 3235,
+    "supplement": 2542
+  },
+  "by_molecule": {
+    "Rosuvastatin": 896,
+    "Semaglutide": 829,
+    "N-acetylcysteine": 668,
+    "Dapagliflozin": 650,
+    "Empagliflozin": 619,
+    "Curcumin": 367,
+    "Creatine": 362,
+    "Tirzepatide": 241,
+    "Resveratrol": 237,
+    "Collagen peptides": 234,
+    "Berberine": 128,
+    "Nicotinamide riboside": 124,
+    "Quercetin": 112,
+    "Ashwagandha": 89,
+    "Astaxanthin": 67,
+    "NMN": 41,
+    "Urolithin A": 36,
+    "Fisetin": 36,
+    "Spermidine": 24,
+    "Alpha-ketoglutarate": 16,
+    "Tongkat ali": 1
+  }
+}

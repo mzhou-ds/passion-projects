@@ -1,0 +1,212 @@
+Downloaded trials: 5777  cohorts: {'pharma': 3235, 'supplement': 2542}
+Study types: {'INTERVENTIONAL': 5264, 'OBSERVATIONAL': 511, 'EXPANDED_ACCESS': 2}
+Sponsor classes: {'OTHER': 3739, 'INDUSTRY': 1766, 'OTHER_GOV': 140, 'NIH': 56, 'FED': 36, 'NETWORK': 32, 'INDIV': 7, 'UNKNOWN': 1}
+
+Main set (interventional, start>=2018): 3173 {'pharma': 1822, 'supplement': 1351}
+Supplement tiers: {'shelf': 1045, 'core': 306}
+
+### HEADLINE: cohort x sponsor, start>=2018  (n=3173)
+pharma     Academic/other  n= 1037 regAfterStart 374/1037 = 36.1% (95% CI 33.2%-39.0%) | regAfterPC 69/885 = 7.8% (95% CI 6.2%-9.8%) | medianLag    -26d | resultsDue 51/273 = 18.7% (95% CI 14.5%-23.7%) | resultsDue2yr 40/200 = 20.0% (95% CI 15.0%-26.1%) | medEnroll     72 | medMDE 0.66 | FDAreg 31%
+pharma     Government      n=   66 regAfterStart 21/66 = 31.8% (95% CI 21.8%-43.8%) | regAfterPC 9/59 = 15.3% (95% CI 8.2%-26.5%) | medianLag    -36d | resultsDue 2/17 = 11.8% (95% CI 3.3%-34.3%) | resultsDue2yr 2/13 = 15.4% (95% CI 4.3%-42.2%) | medEnroll    100 | medMDE 0.56 | FDAreg 33%
+pharma     Industry        n=  717 regAfterStart 265/717 = 37.0% (95% CI 33.5%-40.6%) | regAfterPC 57/670 = 8.5% (95% CI 6.6%-10.9%) | medianLag     -6d | resultsDue 158/423 = 37.4% (95% CI 32.9%-42.1%) | resultsDue2yr 143/321 = 44.5% (95% CI 39.2%-50.0%) | medEnroll    111 | medMDE 0.53 | FDAreg 56%
+supplement Academic/other  n= 1084 regAfterStart 520/1084 = 48.0% (95% CI 45.0%-50.9%) | regAfterPC 176/967 = 18.2% (95% CI 15.9%-20.8%) | medianLag     -1d | resultsDue 62/418 = 14.8% (95% CI 11.7%-18.6%) | resultsDue2yr 55/345 = 15.9% (95% CI 12.5%-20.2%) | medEnroll     48 | medMDE 0.81 | FDAreg 19%
+supplement Government      n=   42 regAfterStart 16/42 = 38.1% (95% CI 25.0%-53.2%) | regAfterPC 4/39 = 10.3% (95% CI 4.1%-23.6%) | medianLag    -39d | resultsDue 3/13 = 23.1% (95% CI 8.2%-50.3%) | resultsDue2yr 3/10 = 30.0% (95% CI 10.8%-60.3%) | medEnroll     71 | medMDE 0.67 | FDAreg 19%
+supplement Industry        n=  204 regAfterStart 117/204 = 57.4% (95% CI 50.5%-63.9%) | regAfterPC 43/182 = 23.6% (95% CI 18.0%-30.3%) | medianLag      7d | resultsDue 10/126 = 7.9% (95% CI 4.4%-14.0%) | resultsDue2yr 10/98 = 10.2% (95% CI 5.6%-17.8%) | medEnroll     54 | medMDE 0.76 | FDAreg 9%
+supplement Network         n=   21 regAfterStart 13/21 = 61.9% (95% CI 40.9%-79.2%) | regAfterPC 6/21 = 28.6% (95% CI 13.8%-50.0%) | medianLag     39d | resultsDue 0/10 = 0.0% (95% CI -0.0%-27.8%) | resultsDue2yr 0/5 = 0.0% (95% CI -0.0%-43.4%) | medEnroll     51 | medMDE 0.78 | FDAreg 5%
+
+### Sensitivity: core longevity only vs pharma  (n=2128)
+pharma     Academic/other  n= 1037 regAfterStart 374/1037 = 36.1% (95% CI 33.2%-39.0%) | regAfterPC 69/885 = 7.8% (95% CI 6.2%-9.8%) | medianLag    -26d | resultsDue 51/273 = 18.7% (95% CI 14.5%-23.7%) | resultsDue2yr 40/200 = 20.0% (95% CI 15.0%-26.1%) | medEnroll     72 | medMDE 0.66 | FDAreg 31%
+pharma     Government      n=   66 regAfterStart 21/66 = 31.8% (95% CI 21.8%-43.8%) | regAfterPC 9/59 = 15.3% (95% CI 8.2%-26.5%) | medianLag    -36d | resultsDue 2/17 = 11.8% (95% CI 3.3%-34.3%) | resultsDue2yr 2/13 = 15.4% (95% CI 4.3%-42.2%) | medEnroll    100 | medMDE 0.56 | FDAreg 33%
+pharma     Industry        n=  717 regAfterStart 265/717 = 37.0% (95% CI 33.5%-40.6%) | regAfterPC 57/670 = 8.5% (95% CI 6.6%-10.9%) | medianLag     -6d | resultsDue 158/423 = 37.4% (95% CI 32.9%-42.1%) | resultsDue2yr 143/321 = 44.5% (95% CI 39.2%-50.0%) | medEnroll    111 | medMDE 0.53 | FDAreg 56%
+supplement Academic/other  n=  240 regAfterStart 102/240 = 42.5% (95% CI 36.4%-48.8%) | regAfterPC 20/210 = 9.5% (95% CI 6.2%-14.3%) | medianLag     -6d | resultsDue 22/83 = 26.5% (95% CI 18.2%-36.9%) | resultsDue2yr 19/67 = 28.4% (95% CI 19.0%-40.1%) | medEnroll     52 | medMDE 0.78 | FDAreg 29%
+supplement Industry        n=   51 regAfterStart 26/51 = 51.0% (95% CI 37.7%-64.1%) | regAfterPC 7/46 = 15.2% (95% CI 7.6%-28.2%) | medianLag      1d | resultsDue 1/26 = 3.8% (95% CI 0.7%-18.9%) | resultsDue2yr 1/20 = 5.0% (95% CI 0.9%-23.6%) | medEnroll     60 | medMDE 0.72 | FDAreg 6%
+
+### Sensitivity: all years  (n=5264)
+pharma     Academic/other  n= 1468 regAfterStart 409/1468 = 27.9% (95% CI 25.6%-30.2%) | regAfterPC 78/1011 = 7.7% (95% CI 6.2%-9.5%) | medianLag    -29d | resultsDue 72/351 = 20.5% (95% CI 16.6%-25.0%) | resultsDue2yr 61/277 = 22.0% (95% CI 17.5%-27.3%) | medEnroll     70 | medMDE 0.67 | FDAreg 31%
+pharma     Government      n=   91 regAfterStart 24/91 = 26.4% (95% CI 18.4%-36.3%) | regAfterPC 10/66 = 15.2% (95% CI 8.4%-25.7%) | medianLag    -33d | resultsDue 3/20 = 15.0% (95% CI 5.2%-36.0%) | resultsDue2yr 3/16 = 18.8% (95% CI 6.6%-43.0%) | medEnroll    100 | medMDE 0.56 | FDAreg 32%
+pharma     Industry        n= 1273 regAfterStart 331/1273 = 26.0% (95% CI 23.7%-28.5%) | regAfterPC 73/864 = 8.4% (95% CI 6.8%-10.5%) | medianLag     -6d | resultsDue 254/601 = 42.3% (95% CI 38.4%-46.2%) | resultsDue2yr 239/499 = 47.9% (95% CI 43.5%-52.3%) | medEnroll    103 | medMDE 0.55 | FDAreg 55%
+supplement Academic/other  n= 1959 regAfterStart 609/1959 = 31.1% (95% CI 29.1%-33.2%) | regAfterPC 212/1191 = 17.8% (95% CI 15.7%-20.1%) | medianLag     -1d | resultsDue 106/567 = 18.7% (95% CI 15.7%-22.1%) | resultsDue2yr 99/493 = 20.1% (95% CI 16.8%-23.8%) | medEnroll     44 | medMDE 0.84 | FDAreg 21%
+supplement Government      n=  128 regAfterStart 24/128 = 18.8% (95% CI 12.9%-26.4%) | regAfterPC 7/58 = 12.1% (95% CI 6.0%-22.9%) | medianLag    -29d | resultsDue 8/26 = 30.8% (95% CI 16.5%-50.0%) | resultsDue2yr 8/23 = 34.8% (95% CI 18.8%-55.1%) | medEnroll     50 | medMDE 0.80 | FDAreg 27%
+supplement Industry        n=  307 regAfterStart 144/307 = 46.9% (95% CI 41.4%-52.5%) | regAfterPC 60/219 = 27.4% (95% CI 21.9%-33.7%) | medianLag     11d | resultsDue 18/159 = 11.3% (95% CI 7.3%-17.2%) | resultsDue2yr 18/131 = 13.7% (95% CI 8.9%-20.7%) | medEnroll     50 | medMDE 0.79 | FDAreg 10%
+supplement Network         n=   26 regAfterStart 13/26 = 50.0% (95% CI 32.1%-67.9%) | regAfterPC 6/21 = 28.6% (95% CI 13.8%-50.0%) | medianLag     39d | resultsDue 0/10 = 0.0% (95% CI -0.0%-27.8%) | resultsDue2yr 0/5 = 0.0% (95% CI -0.0%-43.4%) | medEnroll     51 | medMDE 0.78 | FDAreg 4%
+
+### Registration lag percentiles (days, first post minus start)
+pharma     Academic/other  p10=-280 p25=-129 p50=-26 p75=26 p90=320  >30d late 24%  >180d 14%  >365d 9%
+pharma     Government      p10=-324 p25=-185 p50=-36 p75=54 p90=321  >30d late 27%  >180d 17%  >365d 8%
+pharma     Industry        p10=-101 p25=-36 p50=-6 p75=7 p90=76  >30d late 13%  >180d 6%  >365d 3%
+supplement Academic/other  p10=-286 p25=-77 p50=-1 p75=123 p90=453  >30d late 35%  >180d 21%  >365d 13%
+supplement Government      p10=-369 p25=-202 p50=-39 p75=40 p90=240  >30d late 29%  >180d 12%  >365d 10%
+supplement Industry        p10=-112 p25=-32 p50=7 p75=146 p90=397  >30d late 40%  >180d 22%  >365d 11%
+supplement Network         p10=-96 p25=-56 p50=39 p75=118 p90=201  >30d late 52%  >180d 14%  >365d 10%
+
+### Era trend: registered after start, by start year
+                        mean  count
+start_year cohort                  
+2018.0     pharma      0.505    101
+           supplement  0.541    122
+2019.0     pharma      0.317    123
+           supplement  0.434    113
+2020.0     pharma      0.308    120
+           supplement  0.471    121
+2021.0     pharma      0.410    161
+           supplement  0.482    137
+2022.0     pharma      0.384    198
+           supplement  0.484    153
+2023.0     pharma      0.441    220
+           supplement  0.514    175
+2024.0     pharma      0.369    271
+           supplement  0.524    189
+2025.0     pharma      0.349    307
+           supplement  0.524    164
+2026.0     pharma      0.274    321
+           supplement  0.446    177
+
+Due completed trials: 1280 {'pharma': 713, 'supplement': 567}
+### Results posted by primary-completion year
+                     mean  count
+pc_year cohort                  
+2018.0  pharma      0.333     15
+        supplement  0.133     15
+2019.0  pharma      0.237     38
+        supplement  0.122     49
+2020.0  pharma      0.344     64
+        supplement  0.113     62
+2021.0  pharma      0.357     84
+        supplement  0.127     63
+2022.0  pharma      0.366     82
+        supplement  0.175     80
+2023.0  pharma      0.397    121
+        supplement  0.195     87
+2024.0  pharma      0.299    137
+        supplement  0.142    106
+2025.0  pharma      0.151    172
+        supplement  0.057    105
+
+### Time from primary completion to results posting (posted trials only)
+pharma     Academic/other  n=51 median 448d p75 554d within12mo 18%
+pharma     Industry        n=158 median 428d p75 673d within12mo 2%
+supplement Academic/other  n=62 median 466d p75 628d within12mo 15%
+supplement Industry        n=10 median 550d p75 624d within12mo 10%
+
+### Enrollment and detectable effect size
+pharma     Academic/other  med 72 p25 38 p75 150 <30 18% <50 32% >=200 20% >=1000 4% totalParticipants 380,470 medMDE 0.66 shareMDE>0.5 70% shareMDE>0.8 32%
+pharma     Government      med 100 p25 50 p75 148 <30 8% <50 20% >=200 12% >=1000 5% totalParticipants 12,926 medMDE 0.56 shareMDE>0.5 68% shareMDE>0.8 20%
+pharma     Industry        med 111 p25 38 p75 354 <30 18% <50 33% >=200 39% >=1000 9% totalParticipants 353,266 medMDE 0.53 shareMDE>0.5 53% shareMDE>0.8 33%
+supplement Academic/other  med 48 p25 26 p75 90 <30 28% <50 52% >=200 7% >=1000 0% totalParticipants 86,881 medMDE 0.81 shareMDE>0.5 87% shareMDE>0.8 51%
+supplement Government      med 71 p25 45 p75 104 <30 14% <50 33% >=200 12% >=1000 2% totalParticipants 5,556 medMDE 0.67 shareMDE>0.5 79% shareMDE>0.8 33%
+supplement Industry        med 54 p25 30 p75 100 <30 23% <50 46% >=200 9% >=1000 0% totalParticipants 18,440 medMDE 0.76 shareMDE>0.5 85% shareMDE>0.8 46%
+supplement Network         med 51 p25 48 p75 60 <30 14% <50 29% >=200 5% >=1000 0% totalParticipants 1,542 medMDE 0.78 shareMDE>0.5 90% shareMDE>0.8 29%
+
+### Design markers (share of main set)
+pharma     Academic/other  randomized 82% masked 51% healthyVol 10% noPhase 17% phase3 22% medLocations 1 USsite 27% medDurationDays 670 medPrimaryOutcomes 1
+pharma     Government      randomized 82% masked 52% healthyVol 20% noPhase 20% phase3 21% medLocations 1 USsite 36% medDurationDays 731 medPrimaryOutcomes 1
+pharma     Industry        randomized 79% masked 46% healthyVol 40% noPhase 2% phase3 32% medLocations 1 USsite 47% medDurationDays 365 medPrimaryOutcomes 2
+supplement Academic/other  randomized 82% masked 68% healthyVol 37% noPhase 51% phase3 17% medLocations 1 USsite 32% medDurationDays 377 medPrimaryOutcomes 1
+supplement Government      randomized 86% masked 74% healthyVol 21% noPhase 43% phase3 12% medLocations 1 USsite 32% medDurationDays 406 medPrimaryOutcomes 1
+supplement Industry        randomized 80% masked 65% healthyVol 65% noPhase 73% phase3 25% medLocations 1 USsite 39% medDurationDays 180 medPrimaryOutcomes 2
+supplement Network         randomized 95% masked 90% healthyVol 86% noPhase 86% phase3 0% medLocations 1 USsite 52% medDurationDays 112 medPrimaryOutcomes 1
+
+### Status mix and zombie trials
+pharma: {'COMPLETED': 0.455, 'RECRUITING': 0.244, 'UNKNOWN': 0.113, 'ACTIVE_NOT_RECRUITING': 0.076, 'NOT_YET_RECRUITING': 0.061, 'TERMINATED': 0.024, 'WITHDRAWN': 0.018, 'ENROLLING_BY_INVITATION': 0.009, 'SUSPENDED': 0.001}
+  past-PC but still open: 30 (2%); UNKNOWN status 206; terminated/withdrawn/suspended 76 (4%), of which results posted 16%
+supplement: {'COMPLETED': 0.482, 'UNKNOWN': 0.184, 'RECRUITING': 0.161, 'ACTIVE_NOT_RECRUITING': 0.058, 'NOT_YET_RECRUITING': 0.05, 'TERMINATED': 0.036, 'WITHDRAWN': 0.016, 'ENROLLING_BY_INVITATION': 0.01, 'SUSPENDED': 0.003}
+  past-PC but still open: 39 (3%); UNKNOWN status 249; terminated/withdrawn/suspended 75 (6%), of which results posted 20%
+
+### Primary endpoint taxonomy (multi-label share of trials)
+pharma     Academic/other  safety/tolerability 5%  biomarker/lab 30%  hard clinical 10%  functional/performance 13%  subjective/scale 6%
+pharma     Government      safety/tolerability 9%  biomarker/lab 27%  hard clinical 8%  functional/performance 26%  subjective/scale 8%
+pharma     Industry        safety/tolerability 12%  biomarker/lab 55%  hard clinical 5%  functional/performance 16%  subjective/scale 3%
+supplement Academic/other  safety/tolerability 6%  biomarker/lab 27%  hard clinical 6%  functional/performance 13%  subjective/scale 21%
+supplement Government      safety/tolerability 2%  biomarker/lab 24%  hard clinical 12%  functional/performance 14%  subjective/scale 7%
+supplement Industry        safety/tolerability 14%  biomarker/lab 36%  hard clinical 2%  functional/performance 12%  subjective/scale 21%
+supplement Network         safety/tolerability 0%  biomarker/lab 29%  hard clinical 5%  functional/performance 19%  subjective/scale 24%
+
+### Per molecule (main set)
+    cohort              molecule   n  industry_share  reg_after_start  reg_after_pc  median_lag  median_enrollment  due_n  results_rate  industry_n  industry_reg_after_pc
+    pharma           Semaglutide 538           0.461            0.346         0.037       -13.0              104.0    197         0.406         248                  0.024
+    pharma         Dapagliflozin 401           0.242            0.372         0.080       -14.0               80.0    154         0.234          97                  0.113
+    pharma         Empagliflozin 364           0.225            0.407         0.148       -20.0               64.0    141         0.177          82                  0.293
+    pharma          Rosuvastatin 330           0.588            0.436         0.088        -4.0               60.0    174         0.184         194                  0.082
+    pharma           Tirzepatide 189           0.508            0.180         0.005       -32.0              114.0     47         0.809          96                  0.000
+supplement      N-acetylcysteine 287           0.091            0.401         0.143       -13.0               60.0    107         0.243          26                  0.115
+supplement              Curcumin 199           0.111            0.452         0.166        -4.0               42.0     85         0.094          22                  0.227
+supplement              Creatine 163           0.086            0.571         0.172         7.0               36.0     71         0.056          14                  0.071
+supplement     Collagen peptides 133           0.278            0.602         0.211        14.0               46.0     59         0.051          37                  0.243
+supplement Nicotinamide riboside  97           0.062            0.289         0.031       -43.0               50.0     36         0.361           6                  0.000
+supplement           Resveratrol  93           0.140            0.602         0.194        13.0               55.0     40         0.175          13                  0.231
+supplement             Berberine  72           0.181            0.556         0.236        33.5               80.0     38         0.000          13                  0.385
+supplement           Ashwagandha  68           0.250            0.691         0.324        39.5               50.5     34         0.059          17                  0.353
+supplement             Quercetin  65           0.169            0.508         0.185         1.0               46.0     31         0.161          11                  0.182
+supplement           Astaxanthin  48           0.229            0.604         0.312        13.0               56.0     24         0.083          11                  0.364
+supplement                   NMN  37           0.351            0.405         0.108        -6.0               60.0     14         0.071          13                  0.154
+supplement           Urolithin A  31           0.452            0.387         0.032       -17.0               59.0     12         0.000          14                  0.000
+supplement               Fisetin  29           0.000            0.241         0.034       -64.0               60.0      6         0.667           0                    NaN
+supplement            Spermidine  19           0.263            0.737         0.158       103.0               42.0      7         0.000           5                  0.400
+supplement   Alpha-ketoglutarate   9           0.111            0.667         0.222        28.0               80.0      2         0.000           1                  0.000
+supplement           Tongkat ali   1           1.000            1.000         1.000       959.0              197.0      1         0.000           1                  1.000
+
+### Top industry sponsors, supplement cohort (main set)
+                                              n  reg_after_pc  results  med_enroll
+sponsor_name                                                                      
+Amazentis SA                                 14         0.000    0.000        55.0
+Rousselot BVBA                                9         0.111    0.000        30.0
+Vedic Lifesciences Pvt. Ltd.                  6         0.000    0.000        90.5
+Applied Science & Performance Institute       5         0.000    0.000        50.0
+ESM Technologies, LLC                         4         0.250    0.000        42.5
+ScandiBio Therapeutics AB                     4         0.000    0.000       218.0
+Shenzhen HighTide Biopharmaceutical Ltd.      4         0.250    0.000       387.5
+Axcella Health, Inc                           3         0.000    0.333       112.0
+TCI Co., Ltd.                                 3         0.000    0.000        60.0
+Nutraceutical Wellness Inc.                   3         0.000    0.000       110.0
+Seneque SA                                    3         0.000    0.000        24.0
+Factors Group of Nutritional Companies Inc.   3         1.000    0.000        10.0
+ChromaDex, Inc.                               3         0.000    0.000        40.0
+Bionos Biotech S.L.                           3         0.333    0.000        67.0
+Société des Produits Nestlé (SPN)             2         0.500    0.000        98.0
+Distinct industry supplement sponsors: 132 for 204 trials
+
+### FDA-regulated-drug flag by cohort x sponsor (main set)
+                               mean  count
+cohort     sponsor_group                  
+pharma     Academic/other  0.307618   1037
+           Government      0.333333     66
+           Industry        0.562064    717
+           Network              0.0      2
+supplement Academic/other  0.190959   1084
+           Government      0.190476     42
+           Industry        0.093137    204
+           Network         0.047619     21
+Results posting among due, by FDA flag:
+                                mean  count
+cohort     fda_regulated_drug              
+pharma     False               0.087    391
+           True                0.550    322
+supplement False               0.046    482
+           True                0.624     85
+
+### Logistic: results posted among due completed trials
+  intercept                  beta -2.569  OR 0.077  p 0.0000
+  supplement                 beta +0.193  OR 1.212  p 0.4532
+  industry                   beta +0.424  OR 1.528  p 0.0773
+  supplement_x_industry      beta -0.504  OR 0.604  p 0.2954
+  log_enrollment             beta +0.264  OR 1.302  p 0.0012
+  fda_regulated              beta +2.768  OR 15.925  p 0.0000
+  registered_after_start     beta -1.187  OR 0.305  p 0.0000
+  start_year_c               beta -0.340  OR 0.712  p 0.0000
+  randomized                 beta +0.099  OR 1.104  p 0.6834
+
+### Logistic: registered after start (main set)
+  intercept                  beta +0.315  OR 1.371  p 0.0627
+  supplement                 beta +0.335  OR 1.397  p 0.0002
+  industry                   beta +0.336  OR 1.399  p 0.0017
+  supplement_x_industry      beta -0.042  OR 0.959  p 0.8255
+  log_enrollment             beta -0.062  OR 0.940  p 0.0411
+  fda_regulated              beta -1.122  OR 0.326  p 0.0000
+  start_year_c               beta -0.037  OR 0.964  p 0.0152
+  randomized                 beta -0.164  OR 0.849  p 0.1039
+
+### Counterfactual participant accounting (due trials)
+industry supplement: 126 due trials, 10,019 enrolled (as listed); results posted for 10 trials covering 1,718 enrolled (17% of participants)
+academic supplement: 418 due trials, 30,092 enrolled (as listed); results posted for 62 trials covering 3,104 enrolled (10% of participants)
+industry pharma: 423 due trials, 168,740 enrolled (as listed); results posted for 158 trials covering 130,530 enrolled (77% of participants)
+At the pharma-industry posting rate, industry supplement would have ~37 more posted result sets than it does.

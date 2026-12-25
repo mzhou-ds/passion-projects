@@ -1,0 +1,16 @@
+{
+  "main_n": 3173,
+  "due_n": 1280,
+  "industry_supplement_due": [
+    10,
+    126
+  ],
+  "industry_pharma_due": [
+    158,
+    423
+  ],
+  "academic_supplement_due": [
+    62,
+    418
+  ]
+}
