@@ -1,0 +1,292 @@
+{
+ "n_attempted": 2000,
+ "n_top_readable": 758,
+ "n_tail_readable": 683,
+ "bots": {
+  "gptbot": {
+   "operator": "OpenAI",
+   "purpose": "training",
+   "since": 2023.6,
+   "top_full_block": 0.1847,
+   "tail_full_block": 0.1654,
+   "top_absent": 0.7427,
+   "top_explicit_allow": 0.0198
+  },
+  "oai-searchbot": {
+   "operator": "OpenAI",
+   "purpose": "search",
+   "since": 2024.6,
+   "top_full_block": 0.0752,
+   "tail_full_block": 0.0307,
+   "top_absent": 0.8562,
+   "top_explicit_allow": 0.0158
+  },
+  "chatgpt-user": {
+   "operator": "OpenAI",
+   "purpose": "user-fetch",
+   "since": 2023.2,
+   "top_full_block": 0.0976,
+   "tail_full_block": 0.063,
+   "top_absent": 0.8351,
+   "top_explicit_allow": 0.0224
+  },
+  "claudebot": {
+   "operator": "Anthropic",
+   "purpose": "training",
+   "since": 2023.9,
+   "top_full_block": 0.1807,
+   "tail_full_block": 0.1611,
+   "top_absent": 0.7612,
+   "top_explicit_allow": 0.0092
+  },
+  "claude-searchbot": {
+   "operator": "Anthropic",
+   "purpose": "search",
+   "since": 2026.1,
+   "top_full_block": 0.0792,
+   "tail_full_block": 0.0337,
+   "top_absent": 0.876,
+   "top_explicit_allow": 0.0079
+  },
+  "claude-user": {
+   "operator": "Anthropic",
+   "purpose": "user-fetch",
+   "since": 2026.1,
+   "top_full_block": 0.0818,
+   "tail_full_block": 0.0454,
+   "top_absent": 0.8813,
+   "top_explicit_allow": 0.0092
+  },
+  "perplexitybot": {
+   "operator": "Perplexity",
+   "purpose": "search",
+   "since": 2024.0,
+   "top_full_block": 0.1359,
+   "tail_full_block": 0.0703,
+   "top_absent": 0.8061,
+   "top_explicit_allow": 0.0185
+  },
+  "perplexity-user": {
+   "operator": "Perplexity",
+   "purpose": "user-fetch",
+   "since": 2025.0,
+   "top_full_block": 0.0778,
+   "tail_full_block": 0.0425,
+   "top_absent": 0.8892,
+   "top_explicit_allow": 0.0092
+  },
+  "ccbot": {
+   "operator": "Common Crawl",
+   "purpose": "training",
+   "since": 2013.0,
+   "top_full_block": 0.1953,
+   "tail_full_block": 0.1786,
+   "top_absent": 0.7546,
+   "top_explicit_allow": 0.0145
+  },
+  "bytespider": {
+   "operator": "ByteDance",
+   "purpose": "training",
+   "since": 2023.5,
+   "top_full_block": 0.1873,
+   "tail_full_block": 0.1654,
+   "top_absent": 0.7784,
+   "top_explicit_allow": 0.0026
+  },
+  "google-extended": {
+   "operator": "Google",
+   "purpose": "training token",
+   "since": 2023.7,
+   "top_full_block": 0.1398,
+   "tail_full_block": 0.1391,
+   "top_absent": 0.7916,
+   "top_explicit_allow": 0.0158
+  },
+  "applebot-extended": {
+   "operator": "Apple",
+   "purpose": "training token",
+   "since": 2024.4,
+   "top_full_block": 0.153,
+   "tail_full_block": 0.1449,
+   "top_absent": 0.8061,
+   "top_explicit_allow": 0.0026
+  },
+  "meta-externalagent": {
+   "operator": "Meta",
+   "purpose": "training",
+   "since": 2024.5,
+   "top_full_block": 0.153,
+   "tail_full_block": 0.1508,
+   "top_absent": 0.81,
+   "top_explicit_allow": 0.0
+  },
+  "meta-externalfetcher": {
+   "operator": "Meta",
+   "purpose": "user-fetch",
+   "since": 2025.5,
+   "top_full_block": 0.0792,
+   "tail_full_block": 0.0425,
+   "top_absent": 0.909,
+   "top_explicit_allow": 0.0013
+  },
+  "amazonbot": {
+   "operator": "Amazon",
+   "purpose": "training/search",
+   "since": 2024.3,
+   "top_full_block": 0.1266,
+   "tail_full_block": 0.1245,
+   "top_absent": 0.8351,
+   "top_explicit_allow": 0.0066
+  },
+  "cohere-ai": {
+   "operator": "Cohere",
+   "purpose": "training",
+   "since": 2024.2,
+   "top_full_block": 0.1319,
+   "tail_full_block": 0.1303,
+   "top_absent": 0.8575,
+   "top_explicit_allow": 0.0026
+  },
+  "diffbot": {
+   "operator": "Diffbot",
+   "purpose": "extraction",
+   "since": 2020.0,
+   "top_full_block": 0.1398,
+   "tail_full_block": 0.1259,
+   "top_absent": 0.8364,
+   "top_explicit_allow": 0.0013
+  },
+  "ai2bot": {
+   "operator": "AI2",
+   "purpose": "training",
+   "since": 2024.5,
+   "top_full_block": 0.0805,
+   "tail_full_block": 0.0395,
+   "top_absent": 0.8984,
+   "top_explicit_allow": 0.0
+  },
+  "youbot": {
+   "operator": "You.com",
+   "purpose": "search",
+   "since": 2024.0,
+   "top_full_block": 0.0963,
+   "tail_full_block": 0.0586,
+   "top_absent": 0.8905,
+   "top_explicit_allow": 0.0013
+  },
+  "timpibot": {
+   "operator": "Timpi",
+   "purpose": "training",
+   "since": 2024.5,
+   "top_full_block": 0.0963,
+   "tail_full_block": 0.0556,
+   "top_absent": 0.8839,
+   "top_explicit_allow": 0.0
+  },
+  "omgili": {
+   "operator": "Webz.io",
+   "purpose": "training",
+   "since": 2020.0,
+   "top_full_block": 0.1425,
+   "tail_full_block": 0.1186,
+   "top_absent": 0.8391,
+   "top_explicit_allow": 0.0
+  },
+  "anthropic-ai": {
+   "operator": "Anthropic",
+   "purpose": "RETIRED 2024",
+   "since": 2023.0,
+   "top_full_block": 0.1398,
+   "tail_full_block": 0.1318,
+   "top_absent": 0.8404,
+   "top_explicit_allow": 0.0079
+  },
+  "claude-web": {
+   "operator": "Anthropic",
+   "purpose": "RETIRED 2024",
+   "since": 2023.0,
+   "top_full_block": 0.1187,
+   "tail_full_block": 0.104,
+   "top_absent": 0.8707,
+   "top_explicit_allow": 0.004
+  }
+ },
+ "top_no_ai_mention": 0.6544,
+ "top_any_ai_full_block": 0.2665,
+ "tail_any_ai_full_block": 0.2416,
+ "top_wildcard_full_block": 0.0792,
+ "top_usage_ai_training": 32,
+ "top_llms_real": 96,
+ "trios": {
+  "OpenAI": {
+   "training_blockers": 140,
+   "search_also_full_blocked": 56,
+   "search_never_named": 64,
+   "search_explicitly_allowed": 4
+  },
+  "Anthropic": {
+   "training_blockers": 137,
+   "search_also_full_blocked": 59,
+   "search_never_named": 62,
+   "search_explicitly_allowed": 4
+  }
+ },
+ "top_retired_blockers": 115,
+ "top_retired_gap": 9,
+ "top_retired_gap_domains": [
+  "trustpilot.com",
+  "chatgpt.com",
+  "ovh.com",
+  "oreilly.com",
+  "science.org",
+  "sciencemag.org",
+  "espn.com",
+  "abcnews.com",
+  "thesun.co.uk"
+ ],
+ "tail_retired_blockers": 92,
+ "tail_retired_gap": 8,
+ "tail_retired_gap_domains": [
+  "onlamp.com",
+  "bleacherreport.com",
+  "menshealth.com",
+  "index.hu",
+  "afnor.org",
+  "waikato.ac.nz",
+  "flathub.org",
+  "bicycling.com"
+ ],
+ "top_block_set_sizes": {
+  "0": 556,
+  "1": 22,
+  "2": 11,
+  "3": 3,
+  "4": 14,
+  "5": 9,
+  "6": 13,
+  "7": 9,
+  "8": 8,
+  "9": 5,
+  "10": 4,
+  "11": 10,
+  "12": 5,
+  "13": 12,
+  "14": 11,
+  "15": 3,
+  "16": 8,
+  "17": 9,
+  "18": 4,
+  "19": 12,
+  "20": 10,
+  "21": 5,
+  "22": 7,
+  "23": 8
+ },
+ "llms": {
+  "n": 96,
+  "any_ai_block_with": 0.1771,
+  "any_ai_block_without": 0.2795,
+  "gptbot_block_with": 0.0729,
+  "gptbot_block_without": 0.2009
+ }
+}
