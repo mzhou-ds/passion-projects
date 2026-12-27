@@ -1,0 +1,1125 @@
+{
+ "weeks": 286,
+ "week_min": "2021-07-04",
+ "week_max": "2026-12-20",
+ "countries": 94,
+ "rows": 532660,
+ "overall": {
+  "CA": {
+   "nearest": "IS",
+   "nearest_overlap": 5.664335664335664,
+   "top5": [
+    [
+     "IS",
+     5.66
+    ],
+    [
+     "AU",
+     5.54
+    ],
+    [
+     "US",
+     5.48
+    ],
+    [
+     "GB",
+     5.34
+    ],
+    [
+     "EE",
+     5.33
+    ]
+   ],
+   "US_overlap": 5.4825174825174825,
+   "US_rank": 3,
+   "US_of": 92,
+   "weighted_nearest": "IS",
+   "weighted_US_rank": 2
+  },
+  "US": {
+   "nearest": "CA",
+   "nearest_overlap": 5.4825174825174825,
+   "top5": [
+    [
+     "CA",
+     5.48
+    ],
+    [
+     "AU",
+     4.83
+    ],
+    [
+     "IS",
+     4.76
+    ],
+    [
+     "GB",
+     4.69
+    ],
+    [
+     "NZ",
+     4.63
+    ]
+   ],
+   "CA_overlap": 5.4825174825174825,
+   "CA_rank": 1,
+   "CA_of": 92,
+   "weighted_nearest": "CA",
+   "weighted_CA_rank": 1
+  },
+  "point_at_us": [],
+  "point_at_ca": [
+   "US"
+  ],
+  "mutual_nn_pairs": [
+   [
+    "AE",
+    "QA"
+   ],
+   [
+    "AR",
+    "UY"
+   ],
+   [
+    "AT",
+    "DE"
+   ],
+   [
+    "AU",
+    "NZ"
+   ],
+   [
+    "BD",
+    "PK"
+   ],
+   [
+    "BG",
+    "SI"
+   ],
+   [
+    "CH",
+    "LU"
+   ],
+   [
+    "CY",
+    "GR"
+   ],
+   [
+    "CZ",
+    "SK"
+   ],
+   [
+    "EG",
+    "JO"
+   ],
+   [
+    "GB",
+    "IE"
+   ],
+   [
+    "GP",
+    "MQ"
+   ],
+   [
+    "HK",
+    "TW"
+   ],
+   [
+    "HN",
+    "NI"
+   ],
+   [
+    "HR",
+    "RS"
+   ],
+   [
+    "JM",
+    "TT"
+   ],
+   [
+    "KE",
+    "ZA"
+   ],
+   [
+    "LK",
+    "MV"
+   ],
+   [
+    "LT",
+    "LV"
+   ],
+   [
+    "MY",
+    "SG"
+   ],
+   [
+    "NO",
+    "SE"
+   ],
+   [
+    "PA",
+    "PY"
+   ]
+  ],
+  "nn_counts_top": [
+   [
+    "PY",
+    5
+   ],
+   [
+    "LU",
+    4
+   ],
+   [
+    "HK",
+    4
+   ],
+   [
+    "NO",
+    3
+   ],
+   [
+    "HN",
+    3
+   ]
+  ]
+ },
+ "films": {
+  "CA": {
+   "nearest": "IS",
+   "nearest_overlap": 4.433566433566433,
+   "top5": [
+    [
+     "IS",
+     4.43
+    ],
+    [
+     "EE",
+     4.43
+    ],
+    [
+     "MT",
+     4.33
+    ],
+    [
+     "SE",
+     4.3
+    ],
+    [
+     "NO",
+     4.29
+    ]
+   ],
+   "US_overlap": 3.730769230769231,
+   "US_rank": 32,
+   "US_of": 92,
+   "weighted_nearest": "IS",
+   "weighted_US_rank": 27
+  },
+  "US": {
+   "nearest": "CA",
+   "nearest_overlap": 3.730769230769231,
+   "top5": [
+    [
+     "CA",
+     3.73
+    ],
+    [
+     "LU",
+     3.6
+    ],
+    [
+     "BE",
+     3.55
+    ],
+    [
+     "EE",
+     3.52
+    ],
+    [
+     "PT",
+     3.51
+    ]
+   ],
+   "CA_overlap": 3.730769230769231,
+   "CA_rank": 1,
+   "CA_of": 92,
+   "weighted_nearest": "CA",
+   "weighted_CA_rank": 1
+  },
+  "point_at_us": [],
+  "point_at_ca": [
+   "US"
+  ],
+  "mutual_nn_pairs": [
+   [
+    "AE",
+    "QA"
+   ],
+   [
+    "AR",
+    "UY"
+   ],
+   [
+    "AT",
+    "DE"
+   ],
+   [
+    "AU",
+    "NZ"
+   ],
+   [
+    "BD",
+    "PK"
+   ],
+   [
+    "BG",
+    "SI"
+   ],
+   [
+    "CH",
+    "LU"
+   ],
+   [
+    "CL",
+    "CR"
+   ],
+   [
+    "CY",
+    "GR"
+   ],
+   [
+    "CZ",
+    "SK"
+   ],
+   [
+    "EG",
+    "JO"
+   ],
+   [
+    "GB",
+    "IE"
+   ],
+   [
+    "GP",
+    "MQ"
+   ],
+   [
+    "HK",
+    "TW"
+   ],
+   [
+    "HN",
+    "NI"
+   ],
+   [
+    "HR",
+    "RS"
+   ],
+   [
+    "JM",
+    "TT"
+   ],
+   [
+    "KE",
+    "ZA"
+   ],
+   [
+    "LT",
+    "LV"
+   ],
+   [
+    "MY",
+    "SG"
+   ],
+   [
+    "NO",
+    "SE"
+   ],
+   [
+    "PA",
+    "PY"
+   ]
+  ],
+  "nn_counts_top": [
+   [
+    "HK",
+    6
+   ],
+   [
+    "RS",
+    5
+   ],
+   [
+    "LU",
+    3
+   ],
+   [
+    "PY",
+    3
+   ],
+   [
+    "NO",
+    3
+   ]
+  ]
+ },
+ "tv": {
+  "CA": {
+   "nearest": "US",
+   "nearest_overlap": 7.234265734265734,
+   "top5": [
+    [
+     "US",
+     7.23
+    ],
+    [
+     "AU",
+     6.98
+    ],
+    [
+     "IS",
+     6.9
+    ],
+    [
+     "NZ",
+     6.76
+    ],
+    [
+     "GB",
+     6.63
+    ]
+   ],
+   "US_overlap": 7.234265734265734,
+   "US_rank": 1,
+   "US_of": 92,
+   "weighted_nearest": "US",
+   "weighted_US_rank": 1
+  },
+  "US": {
+   "nearest": "CA",
+   "nearest_overlap": 7.234265734265734,
+   "top5": [
+    [
+     "CA",
+     7.23
+    ],
+    [
+     "AU",
+     6.23
+    ],
+    [
+     "NZ",
+     6.09
+    ],
+    [
+     "GB",
+     6.08
+    ],
+    [
+     "IS",
+     6.01
+    ]
+   ],
+   "CA_overlap": 7.234265734265734,
+   "CA_rank": 1,
+   "CA_of": 92,
+   "weighted_nearest": "CA",
+   "weighted_CA_rank": 1
+  },
+  "point_at_us": [
+   "CA"
+  ],
+  "point_at_ca": [
+   "US"
+  ],
+  "mutual_nn_pairs": [
+   [
+    "AE",
+    "QA"
+   ],
+   [
+    "AR",
+    "UY"
+   ],
+   [
+    "AT",
+    "DE"
+   ],
+   [
+    "AU",
+    "NZ"
+   ],
+   [
+    "BD",
+    "IN"
+   ],
+   [
+    "BG",
+    "SI"
+   ],
+   [
+    "BS",
+    "TT"
+   ],
+   [
+    "CA",
+    "US"
+   ],
+   [
+    "CH",
+    "LU"
+   ],
+   [
+    "CL",
+    "PY"
+   ],
+   [
+    "CR",
+    "PA"
+   ],
+   [
+    "CY",
+    "GR"
+   ],
+   [
+    "CZ",
+    "SK"
+   ],
+   [
+    "EG",
+    "JO"
+   ],
+   [
+    "GB",
+    "IE"
+   ],
+   [
+    "GP",
+    "MQ"
+   ],
+   [
+    "HN",
+    "SV"
+   ],
+   [
+    "ID",
+    "MY"
+   ],
+   [
+    "KE",
+    "ZA"
+   ],
+   [
+    "LK",
+    "MV"
+   ],
+   [
+    "LT",
+    "LV"
+   ],
+   [
+    "NO",
+    "SE"
+   ]
+  ],
+  "nn_counts_top": [
+   [
+    "SV",
+    5
+   ],
+   [
+    "PY",
+    4
+   ],
+   [
+    "LU",
+    3
+   ],
+   [
+    "SE",
+    3
+   ],
+   [
+    "CY",
+    3
+   ]
+  ]
+ },
+ "ca_us_pair_rank": 730,
+ "n_pairs": 4278,
+ "top_pairs": [
+  [
+   [
+    "GP",
+    "MQ"
+   ],
+   9.45
+  ],
+  [
+   [
+    "AT",
+    "DE"
+   ],
+   8.98
+  ],
+  [
+   [
+    "HN",
+    "NI"
+   ],
+   8.96
+  ],
+  [
+   [
+    "AE",
+    "QA"
+   ],
+   8.92
+  ],
+  [
+   [
+    "HN",
+    "SV"
+   ],
+   8.92
+  ],
+  [
+   [
+    "GT",
+    "SV"
+   ],
+   8.85
+  ],
+  [
+   [
+    "NI",
+    "SV"
+   ],
+   8.8
+  ],
+  [
+   [
+    "AR",
+    "UY"
+   ],
+   8.78
+  ],
+  [
+   [
+    "GT",
+    "HN"
+   ],
+   8.75
+  ],
+  [
+   [
+    "AE",
+    "BH"
+   ],
+   8.71
+  ]
+ ],
+ "ca_nearest_2021_2023": [
+  [
+   "IS",
+   5.63
+  ],
+  [
+   "US",
+   5.6
+  ],
+  [
+   "AU",
+   5.4
+  ]
+ ],
+ "ca_nearest_2024_2026": [
+  [
+   "IS",
+   5.7
+  ],
+  [
+   "AU",
+   5.66
+  ],
+  [
+   "EE",
+   5.61
+  ]
+ ],
+ "weekly": {
+  "Films": {
+   "mean_overlap": 3.730769230769231,
+   "same_no1_rate": 0.541958041958042,
+   "mean_top3_overlap": 1.4685314685314685
+  },
+  "TV": {
+   "mean_overlap": 7.234265734265734,
+   "same_no1_rate": 0.7972027972027972,
+   "mean_top3_overlap": 2.2762237762237763
+  }
+ },
+ "weekly_by_year": {
+  "2021_Films": 4.230769230769231,
+  "2021_TV": 6.0,
+  "2022_Films": 4.25,
+  "2022_TV": 7.769230769230769,
+  "2023_Films": 3.3773584905660377,
+  "2023_TV": 7.471698113207547,
+  "2024_Films": 3.25,
+  "2024_TV": 7.4423076923076925,
+  "2025_Films": 3.6538461538461537,
+  "2025_TV": 7.153846153846154,
+  "2026_Films": 3.8823529411764706,
+  "2026_TV": 6.9411764705882355
+ },
+ "breadth": {
+  "Films": {
+   "lowest_median": [
+    [
+     "KR",
+     1.0
+    ],
+    [
+     "JP",
+     1.0
+    ],
+    [
+     "US",
+     2.0
+    ],
+    [
+     "IN",
+     6.0
+    ],
+    [
+     "ID",
+     6.0
+    ]
+   ],
+   "ca": {
+    "country_iso2": "CA",
+    "country_name": "Canada",
+    "category": "Films",
+    "median_breadth": 14.0,
+    "mean_breadth": 33.06118881118881,
+    "narrow_share": 0.4461538461538462
+   },
+   "us": {
+    "country_iso2": "US",
+    "country_name": "United States",
+    "category": "Films",
+    "median_breadth": 2.0,
+    "mean_breadth": 27.832867132867133,
+    "narrow_share": 0.5793706293706293
+   }
+  },
+  "TV": {
+   "lowest_median": [
+    [
+     "JP",
+     2.0
+    ],
+    [
+     "KR",
+     4.0
+    ],
+    [
+     "TW",
+     7.0
+    ],
+    [
+     "TH",
+     11.0
+    ],
+    [
+     "VN",
+     12.0
+    ]
+   ],
+   "ca": {
+    "country_iso2": "CA",
+    "country_name": "Canada",
+    "category": "TV",
+    "median_breadth": 40.0,
+    "mean_breadth": 42.81398601398601,
+    "narrow_share": 0.16258741258741258
+   },
+   "us": {
+    "country_iso2": "US",
+    "country_name": "United States",
+    "category": "TV",
+    "median_breadth": 32.5,
+    "mean_breadth": 39.455244755244756,
+    "narrow_share": 0.2465034965034965
+   }
+  }
+ },
+ "reweight": {
+  "Films_rates_x_Films_mix": 0.37307692307692303,
+  "Films_rates_x_TV_mix": 0.5031408536435054,
+  "TV_rates_x_Films_mix": 0.5644265020336114,
+  "TV_rates_x_TV_mix": 0.7234265734265735
+ },
+ "model": {
+  "n_title_weeks": 8304,
+  "share_both": 0.37764932562620424,
+  "auc": 0.9396133042032603,
+  "coefficients": {
+   "intercept": -2.003388278144903,
+   "log1p(breadth_other)": 1.2154439126015353,
+   "is_tv": 3.049687120043348,
+   "log_breadth_x_tv": -0.47464597467103203,
+   "best_rank": -0.45946552010623437
+  },
+  "odds_ratios": {
+   "intercept": 0.13487750563107273,
+   "log1p(breadth_other)": 3.3717905124491554,
+   "is_tv": 21.10873888791658,
+   "log_breadth_x_tv": 0.6221052585029649,
+   "best_rank": 0.6316211441077862
+  },
+  "predicted": {
+   "Films_breadth0": 0.013377466003965019,
+   "Films_breadth5": 0.10688778012052816,
+   "Films_breadth40": 0.553030472740559,
+   "TV_breadth0": 0.2225221065851064,
+   "TV_breadth5": 0.519066490606044,
+   "TV_breadth40": 0.8175711607547003
+  }
+ },
+ "language": {
+  "CA_Films": {
+   "coverage": 0.7311188811188811,
+   "non_english_share_known": 0.1133428981348637,
+   "non_english_share_broad": 0.16195569136745608
+  },
+  "CA_TV": {
+   "coverage": 0.8744755244755245,
+   "non_english_share_known": 0.11435425829668133,
+   "non_english_share_broad": 0.14843320505772403
+  },
+  "US_Films": {
+   "coverage": 0.8314685314685315,
+   "non_english_share_known": 0.06602186711522287,
+   "non_english_share_broad": 0.14542020774315392
+  },
+  "US_TV": {
+   "coverage": 0.9,
+   "non_english_share_known": 0.08896658896658896,
+   "non_english_share_broad": 0.1286231884057971
+  },
+  "GB_Films": {
+   "coverage": 0.7031468531468531,
+   "non_english_share_known": 0.07359522625559423,
+   "non_english_share_broad": 0.10604870384917518
+  },
+  "GB_TV": {
+   "coverage": 0.8181818181818182,
+   "non_english_share_known": 0.0764957264957265,
+   "non_english_share_broad": 0.09931506849315068
+  },
+  "AU_Films": {
+   "coverage": 0.7024475524475524,
+   "non_english_share_known": 0.08312593330014932,
+   "non_english_share_broad": 0.10494752623688156
+  },
+  "AU_TV": {
+   "coverage": 0.8611888111888112,
+   "non_english_share_known": 0.1120584652862363,
+   "non_english_share_broad": 0.13624408206207259
+  },
+  "IS_Films": {
+   "coverage": 0.8129370629370629,
+   "non_english_share_known": 0.11870967741935484,
+   "non_english_share_broad": 0.15735735735735737
+  },
+  "IS_TV": {
+   "coverage": 0.8765734265734266,
+   "non_english_share_known": 0.1336258476266454,
+   "non_english_share_broad": 0.1404320987654321
+  }
+ },
+ "ca_skew_top": [
+  [
+   "TV",
+   "WWE SmackDown",
+   59.0,
+   0.0,
+   59.0
+  ],
+  [
+   "Films",
+   "How the Grinch Stole Christmas",
+   28.0,
+   0.0,
+   28.0
+  ],
+  [
+   "Films",
+   "Dr. Seuss' The Grinch",
+   28.0,
+   3.0,
+   25.0
+  ],
+  [
+   "TV",
+   "Blindspot",
+   21.0,
+   3.0,
+   18.0
+  ],
+  [
+   "TV",
+   "Formula 1: Drive to Survive",
+   9.0,
+   0.0,
+   9.0
+  ],
+  [
+   "TV",
+   "Love Is Blind: UK",
+   10.0,
+   2.0,
+   8.0
+  ],
+  [
+   "Films",
+   "Despicable Me 3",
+   12.0,
+   5.0,
+   7.0
+  ],
+  [
+   "TV",
+   "This Is Us",
+   7.0,
+   0.0,
+   7.0
+  ],
+  [
+   "TV",
+   "Young Sheldon",
+   26.0,
+   19.0,
+   7.0
+  ],
+  [
+   "TV",
+   "Grey's Anatomy",
+   8.0,
+   1.0,
+   7.0
+  ]
+ ],
+ "us_skew_top": [
+  [
+   "TV",
+   "Ms. Rachel",
+   26.0,
+   84.0,
+   -58.0
+  ],
+  [
+   "TV",
+   "CoComelon Lane: Let's Sing",
+   0.0,
+   58.0,
+   -58.0
+  ],
+  [
+   "TV",
+   "Suits",
+   0.0,
+   29.0,
+   -29.0
+  ],
+  [
+   "Films",
+   "Sing 2",
+   5.0,
+   32.0,
+   -27.0
+  ],
+  [
+   "TV",
+   "All American",
+   0.0,
+   24.0,
+   -24.0
+  ],
+  [
+   "Films",
+   "Shrek",
+   2.0,
+   24.0,
+   -22.0
+  ],
+  [
+   "TV",
+   "Stranger Things",
+   54.0,
+   76.0,
+   -22.0
+  ],
+  [
+   "TV",
+   "New Amsterdam",
+   0.0,
+   18.0,
+   -18.0
+  ],
+  [
+   "TV",
+   "The Great British Baking Show",
+   0.0,
+   18.0,
+   -18.0
+  ],
+  [
+   "Films",
+   "Despicable Me 2",
+   6.0,
+   24.0,
+   -18.0
+  ]
+ ],
+ "film_clusters": {
+  "1": [
+   "AR",
+   "BO",
+   "BR",
+   "BS",
+   "CL",
+   "CO",
+   "CR",
+   "DO",
+   "EC",
+   "GT",
+   "HN",
+   "JM",
+   "MX",
+   "NI",
+   "PA",
+   "PE",
+   "PY",
+   "SV",
+   "TT",
+   "UY",
+   "VE"
+  ],
+  "2": [
+   "FR",
+   "GP",
+   "MQ",
+   "NC",
+   "RE"
+  ],
+  "3": [
+   "KE",
+   "NG",
+   "ZA"
+  ],
+  "4": [
+   "AT",
+   "BE",
+   "BG",
+   "CH",
+   "CY",
+   "CZ",
+   "DE",
+   "EE",
+   "ES",
+   "GR",
+   "HR",
+   "HU",
+   "IL",
+   "IT",
+   "LT",
+   "LU",
+   "LV",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "RS",
+   "SI",
+   "SK",
+   "TR",
+   "UA"
+  ],
+  "5": [
+   "AU",
+   "CA",
+   "DK",
+   "FI",
+   "GB",
+   "IE",
+   "IS",
+   "NO",
+   "NZ",
+   "SE",
+   "US"
+  ],
+  "6": [
+   "HK",
+   "ID",
+   "JP",
+   "KR",
+   "MY",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
+   "VN"
+  ],
+  "7": [
+   "AE",
+   "BH",
+   "EG",
+   "JO",
+   "KW",
+   "LB",
+   "MA",
+   "OM",
+   "QA",
+   "SA"
+  ],
+  "8": [
+   "BD",
+   "IN",
+   "LK",
+   "MU",
+   "MV",
+   "PK"
+  ]
+ },
+ "ca_film_cluster": [
+  "AU",
+  "CA",
+  "DK",
+  "FI",
+  "GB",
+  "IE",
+  "IS",
+  "NO",
+  "NZ",
+  "SE",
+  "US"
+ ],
+ "us_film_cluster": [
+  "AU",
+  "CA",
+  "DK",
+  "FI",
+  "GB",
+  "IE",
+  "IS",
+  "NO",
+  "NZ",
+  "SE",
+  "US"
+ ]
+}
