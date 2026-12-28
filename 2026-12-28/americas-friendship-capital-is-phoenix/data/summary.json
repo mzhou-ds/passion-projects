@@ -1,0 +1,1514 @@
+{
+ "n_counties": 3144,
+ "sci_pairs_directed": 9728161,
+ "n_suppressed_counties": 25,
+ "friend_distance_quantiles_mi": {
+  "0.25": 0.0,
+  "0.5": 22.3,
+  "0.75": 248.6,
+  "0.9": 1016.6
+ },
+ "share_friendships_same_county": 0.4579,
+ "share_friendships_same_state": 0.6904,
+ "friendship_mass_by_distance": {
+  "0-25": 0.0599,
+  "25-50": 0.094,
+  "50-100": 0.0593,
+  "100-250": 0.0795,
+  "250-500": 0.0606,
+  "500-1000": 0.0863,
+  "1000-99999": 0.1025
+ },
+ "hub_top10": [
+  {
+   "name": "Maricopa County, AZ",
+   "pop": 4673096.0,
+   "top1_counties": 14,
+   "top5_counties": 126,
+   "top10_counties": 495,
+   "top20_counties": 1434
+  },
+  {
+   "name": "Los Angeles County, CA",
+   "pop": 9757179.0,
+   "top1_counties": 15,
+   "top5_counties": 138,
+   "top10_counties": 404,
+   "top20_counties": 1126
+  },
+  {
+   "name": "Harris County, TX",
+   "pop": 5009302.0,
+   "top1_counties": 25,
+   "top5_counties": 146,
+   "top10_counties": 326,
+   "top20_counties": 815
+  },
+  {
+   "name": "Cook County, IL",
+   "pop": 5182617.0,
+   "top1_counties": 19,
+   "top5_counties": 82,
+   "top10_counties": 266,
+   "top20_counties": 767
+  },
+  {
+   "name": "Tarrant County, TX",
+   "pop": 2230708.0,
+   "top1_counties": 15,
+   "top5_counties": 96,
+   "top10_counties": 261,
+   "top20_counties": 503
+  },
+  {
+   "name": "Dallas County, TX",
+   "pop": 2656028.0,
+   "top1_counties": 10,
+   "top5_counties": 81,
+   "top10_counties": 220,
+   "top20_counties": 486
+  },
+  {
+   "name": "Hennepin County, MN",
+   "pop": 1273334.0,
+   "top1_counties": 18,
+   "top5_counties": 90,
+   "top10_counties": 147,
+   "top20_counties": 300
+  },
+  {
+   "name": "Johnson County, KS",
+   "pop": 632276.0,
+   "top1_counties": 7,
+   "top5_counties": 76,
+   "top10_counties": 141,
+   "top20_counties": 222
+  },
+  {
+   "name": "Bexar County, TX",
+   "pop": 2127737.0,
+   "top1_counties": 21,
+   "top5_counties": 74,
+   "top10_counties": 138,
+   "top20_counties": 274
+  },
+  {
+   "name": "Mecklenburg County, NC",
+   "pop": 1206285.0,
+   "top1_counties": 5,
+   "top5_counties": 38,
+   "top10_counties": 122,
+   "top20_counties": 236
+  }
+ ],
+ "nyc_boroughs_any_top10": 87,
+ "maricopa_top10_by_state": {
+  "CO": 49,
+  "MT": 44,
+  "ND": 37,
+  "ID": 33,
+  "NM": 32,
+  "WA": 29,
+  "UT": 25,
+  "WY": 22,
+  "AK": 22,
+  "CA": 21,
+  "OR": 21,
+  "SD": 19
+ },
+ "maricopa_top10_counties_pop_m": 91.3,
+ "distance_decay": [
+  {
+   "lo": 0,
+   "hi": 10,
+   "n_pairs": 56,
+   "median_sci": 3137260.0
+  },
+  {
+   "lo": 10,
+   "hi": 25,
+   "n_pairs": 3247,
+   "median_sci": 3940255.0
+  },
+  {
+   "lo": 25,
+   "hi": 50,
+   "n_pairs": 14030,
+   "median_sci": 861787.0
+  },
+  {
+   "lo": 50,
+   "hi": 75,
+   "n_pairs": 22514,
+   "median_sci": 202793.5
+  },
+  {
+   "lo": 75,
+   "hi": 100,
+   "n_pairs": 30408,
+   "median_sci": 86111.0
+  },
+  {
+   "lo": 100,
+   "hi": 150,
+   "n_pairs": 82885,
+   "median_sci": 35778.0
+  },
+  {
+   "lo": 150,
+   "hi": 200,
+   "n_pairs": 109408,
+   "median_sci": 15605.5
+  },
+  {
+   "lo": 200,
+   "hi": 300,
+   "n_pairs": 285942,
+   "median_sci": 7341.0
+  },
+  {
+   "lo": 300,
+   "hi": 500,
+   "n_pairs": 755653,
+   "median_sci": 3548.0
+  },
+  {
+   "lo": 500,
+   "hi": 750,
+   "n_pairs": 1037255,
+   "median_sci": 2197.0
+  },
+  {
+   "lo": 750,
+   "hi": 1000,
+   "n_pairs": 896707,
+   "median_sci": 1695.0
+  },
+  {
+   "lo": 1000,
+   "hi": 1500,
+   "n_pairs": 999152,
+   "median_sci": 1554.0
+  },
+  {
+   "lo": 1500,
+   "hi": 2000,
+   "n_pairs": 380871,
+   "median_sci": 1528.0
+  },
+  {
+   "lo": 2000,
+   "hi": 3000,
+   "n_pairs": 195487,
+   "median_sci": 1515.0
+  },
+  {
+   "lo": 3000,
+   "hi": 6000,
+   "n_pairs": 48906,
+   "median_sci": 2093.0
+  }
+ ],
+ "border_tax_by_band": [
+  {
+   "lo": 5,
+   "hi": 50,
+   "n_pairs": 17319,
+   "same_state_multiplier": 2.61
+  },
+  {
+   "lo": 50,
+   "hi": 100,
+   "n_pairs": 52922,
+   "same_state_multiplier": 3.13
+  },
+  {
+   "lo": 100,
+   "hi": 200,
+   "n_pairs": 192293,
+   "same_state_multiplier": 4.51
+  },
+  {
+   "lo": 200,
+   "hi": 400,
+   "n_pairs": 640316,
+   "same_state_multiplier": 6.37
+  },
+  {
+   "lo": 400,
+   "hi": 1000,
+   "n_pairs": 2335241,
+   "same_state_multiplier": 7.76
+  }
+ ],
+ "elasticity": {
+  "10-100": {
+   "elasticity": -2.28,
+   "same_state_multiplier": 2.93
+  },
+  "25-250": {
+   "elasticity": -1.8,
+   "same_state_multiplier": 4.13
+  },
+  "100-1000": {
+   "elasticity": -1.27,
+   "same_state_multiplier": 5.66
+  },
+  "500-3000": {
+   "elasticity": -0.45,
+   "same_state_multiplier": 8.92
+  }
+ },
+ "state_line_distance_multiplier": 1.6,
+ "radius_model": {
+  "n": 1819,
+  "r2": 0.661,
+  "std_coefs": {
+   "exp_over500": 0.0436,
+   "logpop": 0.0137,
+   "logdens": -0.0088,
+   "income": 0.0202,
+   "somecollege": 0.0041,
+   "rural": -0.0205,
+   "over65": 0.0219,
+   "growth2020_24": 0.0141,
+   "intmig_rate": 0.0146
+  },
+  "resid_top": [
+   {
+    "name": "Summit County",
+    "state": "CO",
+    "pop": 30882.0,
+    "over500": 0.7,
+    "pred_over500": 0.308,
+    "resid_over500": 0.391
+   },
+   {
+    "name": "Teton County",
+    "state": "WY",
+    "pop": 23272.0,
+    "over500": 0.665,
+    "pred_over500": 0.347,
+    "resid_over500": 0.318
+   },
+   {
+    "name": "Geary County",
+    "state": "KS",
+    "pop": 35459.0,
+    "over500": 0.489,
+    "pred_over500": 0.178,
+    "resid_over500": 0.312
+   },
+   {
+    "name": "Eagle County",
+    "state": "CO",
+    "pop": 54330.0,
+    "over500": 0.615,
+    "pred_over500": 0.311,
+    "resid_over500": 0.304
+   },
+   {
+    "name": "Teller County",
+    "state": "CO",
+    "pop": 24862.0,
+    "over500": 0.596,
+    "pred_over500": 0.297,
+    "resid_over500": 0.299
+   },
+   {
+    "name": "Pulaski County",
+    "state": "MO",
+    "pop": 53964.0,
+    "over500": 0.42,
+    "pred_over500": 0.128,
+    "resid_over500": 0.292
+   },
+   {
+    "name": "Routt County",
+    "state": "CO",
+    "pop": 25243.0,
+    "over500": 0.608,
+    "pred_over500": 0.329,
+    "resid_over500": 0.279
+   },
+   {
+    "name": "El Paso County",
+    "state": "CO",
+    "pop": 752772.0,
+    "over500": 0.581,
+    "pred_over500": 0.311,
+    "resid_over500": 0.27
+   },
+   {
+    "name": "Gallatin County",
+    "state": "MT",
+    "pop": 126984.0,
+    "over500": 0.573,
+    "pred_over500": 0.306,
+    "resid_over500": 0.268
+   },
+   {
+    "name": "Williams County",
+    "state": "ND",
+    "pop": 40763.0,
+    "over500": 0.529,
+    "pred_over500": 0.279,
+    "resid_over500": 0.25
+   },
+   {
+    "name": "Monroe County",
+    "state": "FL",
+    "pop": 80908.0,
+    "over500": 0.594,
+    "pred_over500": 0.345,
+    "resid_over500": 0.249
+   },
+   {
+    "name": "Chaffee County",
+    "state": "CO",
+    "pop": 20780.0,
+    "over500": 0.555,
+    "pred_over500": 0.306,
+    "resid_over500": 0.248
+   },
+   {
+    "name": "Denver County",
+    "state": "CO",
+    "pop": 729019.0,
+    "over500": 0.565,
+    "pred_over500": 0.318,
+    "resid_over500": 0.247
+   },
+   {
+    "name": "Boulder County",
+    "state": "CO",
+    "pop": 330262.0,
+    "over500": 0.576,
+    "pred_over500": 0.335,
+    "resid_over500": 0.24
+   },
+   {
+    "name": "Onslow County",
+    "state": "NC",
+    "pop": 212954.0,
+    "over500": 0.369,
+    "pred_over500": 0.133,
+    "resid_over500": 0.236
+   }
+  ],
+  "resid_bottom": [
+   {
+    "name": "Adams County",
+    "state": "MS",
+    "pop": 28674.0,
+    "over500": 0.097,
+    "pred_over500": 0.244,
+    "resid_over500": -0.146
+   },
+   {
+    "name": "Plymouth County",
+    "state": "MA",
+    "pop": 542090.0,
+    "over500": 0.171,
+    "pred_over500": 0.297,
+    "resid_over500": -0.126
+   },
+   {
+    "name": "Webb County",
+    "state": "TX",
+    "pop": 272823.0,
+    "over500": 0.128,
+    "pred_over500": 0.246,
+    "resid_over500": -0.119
+   },
+   {
+    "name": "Ascension Parish",
+    "state": "LA",
+    "pop": 133534.0,
+    "over500": 0.127,
+    "pred_over500": 0.244,
+    "resid_over500": -0.117
+   },
+   {
+    "name": "Norfolk County",
+    "state": "MA",
+    "pop": 740754.0,
+    "over500": 0.219,
+    "pred_over500": 0.335,
+    "resid_over500": -0.116
+   },
+   {
+    "name": "Chambers County",
+    "state": "TX",
+    "pop": 56179.0,
+    "over500": 0.171,
+    "pred_over500": 0.284,
+    "resid_over500": -0.113
+   },
+   {
+    "name": "Sussex County",
+    "state": "DE",
+    "pop": 271134.0,
+    "over500": 0.163,
+    "pred_over500": 0.275,
+    "resid_over500": -0.112
+   },
+   {
+    "name": "Essex County",
+    "state": "MA",
+    "pop": 823938.0,
+    "over500": 0.193,
+    "pred_over500": 0.304,
+    "resid_over500": -0.111
+   },
+   {
+    "name": "Douglas County",
+    "state": "MN",
+    "pop": 39933.0,
+    "over500": 0.161,
+    "pred_over500": 0.271,
+    "resid_over500": -0.11
+   },
+   {
+    "name": "Middlesex County",
+    "state": "MA",
+    "pop": 1668956.0,
+    "over500": 0.247,
+    "pred_over500": 0.356,
+    "resid_over500": -0.108
+   },
+   {
+    "name": "Barnstable County",
+    "state": "MA",
+    "pop": 232570.0,
+    "over500": 0.234,
+    "pred_over500": 0.342,
+    "resid_over500": -0.108
+   },
+   {
+    "name": "Lincoln County",
+    "state": "SD",
+    "pop": 75244.0,
+    "over500": 0.194,
+    "pred_over500": 0.301,
+    "resid_over500": -0.108
+   },
+   {
+    "name": "Santa Clara County",
+    "state": "CA",
+    "pop": 1926325.0,
+    "over500": 0.325,
+    "pred_over500": 0.432,
+    "resid_over500": -0.107
+   },
+   {
+    "name": "Lafayette Parish",
+    "state": "LA",
+    "pop": 254241.0,
+    "over500": 0.134,
+    "pred_over500": 0.24,
+    "resid_over500": -0.106
+   },
+   {
+    "name": "Madison County",
+    "state": "MS",
+    "pop": 114247.0,
+    "over500": 0.128,
+    "pred_over500": 0.23,
+    "resid_over500": -0.102
+   }
+  ]
+ },
+ "state_instate_top": [
+  {
+   "state": "MI",
+   "instate_share": 0.707,
+   "best_external_state": "FL",
+   "best_external_share": 0.029,
+   "pop": 10140459.0
+  },
+  {
+   "state": "OH",
+   "instate_share": 0.692,
+   "best_external_state": "FL",
+   "best_external_share": 0.03,
+   "pop": 11883304.0
+  },
+  {
+   "state": "LA",
+   "instate_share": 0.69,
+   "best_external_state": "TX",
+   "best_external_share": 0.095,
+   "pop": 4597740.0
+  },
+  {
+   "state": "AL",
+   "instate_share": 0.68,
+   "best_external_state": "GA",
+   "best_external_share": 0.056,
+   "pop": 5157699.0
+  },
+  {
+   "state": "TX",
+   "instate_share": 0.667,
+   "best_external_state": "CA",
+   "best_external_share": 0.039,
+   "pop": 31290831.0
+  },
+  {
+   "state": "MS",
+   "instate_share": 0.657,
+   "best_external_state": "TN",
+   "best_external_share": 0.051,
+   "pop": 2943045.0
+  }
+ ],
+ "state_instate_bottom": [
+  {
+   "state": "DC",
+   "instate_share": 0.125,
+   "best_external_state": "MD",
+   "best_external_share": 0.207,
+   "pop": 702250.0
+  },
+  {
+   "state": "NV",
+   "instate_share": 0.37,
+   "best_external_state": "CA",
+   "best_external_share": 0.188,
+   "pop": 3267467.0
+  },
+  {
+   "state": "DE",
+   "instate_share": 0.419,
+   "best_external_state": "PA",
+   "best_external_share": 0.137,
+   "pop": 1051917.0
+  },
+  {
+   "state": "NH",
+   "instate_share": 0.431,
+   "best_external_state": "MA",
+   "best_external_share": 0.177,
+   "pop": 1409032.0
+  },
+  {
+   "state": "WY",
+   "instate_share": 0.432,
+   "best_external_state": "CO",
+   "best_external_share": 0.072,
+   "pop": 587618.0
+  },
+  {
+   "state": "CO",
+   "instate_share": 0.442,
+   "best_external_state": "CA",
+   "best_external_share": 0.064,
+   "pop": 5957493.0
+  },
+  {
+   "state": "HI",
+   "instate_share": 0.451,
+   "best_external_state": "CA",
+   "best_external_share": 0.119,
+   "pop": 1446146.0
+  },
+  {
+   "state": "AK",
+   "instate_share": 0.456,
+   "best_external_state": "WA",
+   "best_external_share": 0.053,
+   "pop": 740133.0
+  }
+ ],
+ "long_corridors_top": [
+  {
+   "a": "Nevada County, CA",
+   "b": "Hawaii County, HI",
+   "dist_mi": 2470,
+   "sci": 48403,
+   "x_distance_median": 32.4
+  },
+  {
+   "a": "Nevada County, CA",
+   "b": "Maui County, HI",
+   "dist_mi": 2468,
+   "sci": 48383,
+   "x_distance_median": 32.4
+  },
+  {
+   "a": "Cumberland County, NC",
+   "b": "Bell County, TX",
+   "dist_mi": 1113,
+   "sci": 40340,
+   "x_distance_median": 26.0
+  },
+  {
+   "a": "Matanuska-Susitna Borough, AK",
+   "b": "Flathead County, MT",
+   "dist_mi": 1663,
+   "sci": 37897,
+   "x_distance_median": 25.4
+  },
+  {
+   "a": "Matanuska-Susitna Borough, AK",
+   "b": "Kootenai County, ID",
+   "dist_mi": 1616,
+   "sci": 35081,
+   "x_distance_median": 23.5
+  },
+  {
+   "a": "Marin County, CA",
+   "b": "Maui County, HI",
+   "dist_mi": 2338,
+   "sci": 34659,
+   "x_distance_median": 23.2
+  },
+  {
+   "a": "Santa Cruz County, CA",
+   "b": "Maui County, HI",
+   "dist_mi": 2352,
+   "sci": 33519,
+   "x_distance_median": 22.5
+  },
+  {
+   "a": "San Francisco County, CA",
+   "b": "District of Columbia, DC",
+   "dist_mi": 2469,
+   "sci": 32762,
+   "x_distance_median": 21.9
+  },
+  {
+   "a": "Muscogee County, GA",
+   "b": "Bell County, TX",
+   "dist_mi": 746,
+   "sci": 37235,
+   "x_distance_median": 21.5
+  },
+  {
+   "a": "Gallatin County, MT",
+   "b": "Chittenden County, VT",
+   "dist_mi": 1845,
+   "sci": 32008,
+   "x_distance_median": 21.4
+  },
+  {
+   "a": "Cumberland County, NC",
+   "b": "Comanche County, OK",
+   "dist_mi": 1112,
+   "sci": 33102,
+   "x_distance_median": 21.3
+  },
+  {
+   "a": "Jefferson County, NY",
+   "b": "Montgomery County, TN",
+   "dist_mi": 789,
+   "sci": 36715,
+   "x_distance_median": 21.2
+  }
+ ],
+ "strongest_long_pairs": [
+  {
+   "a": "San Francisco County, CA",
+   "b": "New York County, NY",
+   "dist_mi": 2599,
+   "sci": 44891
+  },
+  {
+   "a": "Cumberland County, NC",
+   "b": "Bell County, TX",
+   "dist_mi": 1113,
+   "sci": 40340
+  },
+  {
+   "a": "Honolulu County, HI",
+   "b": "Clark County, NV",
+   "dist_mi": 2778,
+   "sci": 34152
+  },
+  {
+   "a": "San Francisco County, CA",
+   "b": "District of Columbia, DC",
+   "dist_mi": 2469,
+   "sci": 32762
+  },
+  {
+   "a": "Anchorage Municipality, AK",
+   "b": "Honolulu County, HI",
+   "dist_mi": 2777,
+   "sci": 30059
+  },
+  {
+   "a": "Marin County, CA",
+   "b": "Boulder County, CO",
+   "dist_mi": 939,
+   "sci": 29227
+  },
+  {
+   "a": "Honolulu County, HI",
+   "b": "Utah County, UT",
+   "dist_mi": 3005,
+   "sci": 28727
+  },
+  {
+   "a": "San Francisco County, CA",
+   "b": "Kings County, NY",
+   "dist_mi": 2602,
+   "sci": 27070
+  },
+  {
+   "a": "Anchorage Municipality, AK",
+   "b": "Pierce County, WA",
+   "dist_mi": 1450,
+   "sci": 27060
+  },
+  {
+   "a": "Palm Beach County, FL",
+   "b": "Nassau County, NY",
+   "dist_mi": 1048,
+   "sci": 26810
+  }
+ ],
+ "n_friendship_regions": 138,
+ "region_state_purity_popweighted": 0.856,
+ "regions_top": [
+  {
+   "friendship_region": 9,
+   "n_counties": 58,
+   "pop_m": 38.48,
+   "anchor": "Los Angeles County, CA",
+   "top_states": "CA 67%, AZ 20%, NV 8%",
+   "modal_state_pop_share": 0.67
+  },
+  {
+   "friendship_region": 76,
+   "n_counties": 35,
+   "pop_m": 22.5,
+   "anchor": "Kings County, NY",
+   "top_states": "NY 62%, NJ 34%, CT 3%",
+   "modal_state_pop_share": 0.62
+  },
+  {
+   "friendship_region": 111,
+   "n_counties": 99,
+   "pop_m": 17.91,
+   "anchor": "Harris County, TX",
+   "top_states": "TX 100%",
+   "modal_state_pop_share": 1.0
+  },
+  {
+   "friendship_region": 26,
+   "n_counties": 89,
+   "pop_m": 15.41,
+   "anchor": "Cook County, IL",
+   "top_states": "IL 70%, WI 24%, IN 6%",
+   "modal_state_pop_share": 0.7
+  },
+  {
+   "friendship_region": 8,
+   "n_counties": 40,
+   "pop_m": 13.47,
+   "anchor": "Santa Clara County, CA",
+   "top_states": "CA 100%",
+   "modal_state_pop_share": 1.0
+  },
+  {
+   "friendship_region": 113,
+   "n_counties": 136,
+   "pop_m": 12.27,
+   "anchor": "Dallas County, TX",
+   "top_states": "TX 98%, NM 1%, OK 1%",
+   "modal_state_pop_share": 0.98
+  },
+  {
+   "friendship_region": 54,
+   "n_counties": 78,
+   "pop_m": 10.03,
+   "anchor": "Wayne County, MI",
+   "top_states": "MI 100%",
+   "modal_state_pop_share": 1.0
+  },
+  {
+   "friendship_region": 95,
+   "n_counties": 24,
+   "pop_m": 9.41,
+   "anchor": "Philadelphia County, PA",
+   "top_states": "PA 67%, NJ 20%, DE 11%",
+   "modal_state_pop_share": 0.67
+  },
+  {
+   "friendship_region": 53,
+   "n_counties": 29,
+   "pop_m": 9.04,
+   "anchor": "Middlesex County, MA",
+   "top_states": "MA 70%, NH 16%, RI 12%",
+   "modal_state_pop_share": 0.7
+  },
+  {
+   "friendship_region": 16,
+   "n_counties": 16,
+   "pop_m": 9.03,
+   "anchor": "Miami-Dade County, FL",
+   "top_states": "FL 100%",
+   "modal_state_pop_share": 1.0
+  },
+  {
+   "friendship_region": 52,
+   "n_counties": 41,
+   "pop_m": 8.46,
+   "anchor": "Fairfax County, VA",
+   "top_states": "MD 48%, VA 41%, DC 8%",
+   "modal_state_pop_share": 0.48
+  },
+  {
+   "friendship_region": 22,
+   "n_counties": 65,
+   "pop_m": 7.9,
+   "anchor": "Fulton County, GA",
+   "top_states": "GA 99%, NC 1%",
+   "modal_state_pop_share": 0.99
+  }
+ ],
+ "region_of": {
+  "Maricopa County, AZ": {
+   "region": 9,
+   "anchor": "Los Angeles County, CA",
+   "pop_m": 38.5,
+   "top_states": "CA 67%, AZ 20%, NV 8%"
+  },
+  "San Francisco County, CA": {
+   "region": 8,
+   "anchor": "Santa Clara County, CA",
+   "pop_m": 13.5,
+   "top_states": "CA 100%"
+  },
+  "Los Angeles County, CA": {
+   "region": 9,
+   "anchor": "Los Angeles County, CA",
+   "pop_m": 38.5,
+   "top_states": "CA 67%, AZ 20%, NV 8%"
+  },
+  "Santa Clara County, CA": {
+   "region": 8,
+   "anchor": "Santa Clara County, CA",
+   "pop_m": 13.5,
+   "top_states": "CA 100%"
+  },
+  "Cook County, IL": {
+   "region": 26,
+   "anchor": "Cook County, IL",
+   "pop_m": 15.4,
+   "top_states": "IL 70%, WI 24%, IN 6%"
+  },
+  "Harris County, TX": {
+   "region": 111,
+   "anchor": "Harris County, TX",
+   "pop_m": 17.9,
+   "top_states": "TX 100%"
+  },
+  "New York County, NY": {
+   "region": 76,
+   "anchor": "Kings County, NY",
+   "pop_m": 22.5,
+   "top_states": "NY 62%, NJ 34%, CT 3%"
+  }
+ },
+ "spot_counties": {
+  "San Francisco County, CA": {
+   "pop": 827526.0,
+   "self_share": 0.14,
+   "instate_share": 0.544,
+   "over500": 0.441,
+   "med_friend_dist": 406.438,
+   "growth2020_24": -0.058,
+   "netmig_rate": -0.052,
+   "over65": 0.184,
+   "income": 125456.0
+  },
+  "Alameda County, CA": {
+   "pop": 1649060.0,
+   "self_share": 0.245,
+   "instate_share": 0.649,
+   "over500": 0.33,
+   "med_friend_dist": 63.513,
+   "growth2020_24": -0.02,
+   "netmig_rate": -0.031,
+   "over65": 0.161,
+   "income": 119230.0
+  },
+  "Santa Clara County, CA": {
+   "pop": 1926325.0,
+   "self_share": 0.298,
+   "instate_share": 0.658,
+   "over500": 0.325,
+   "med_friend_dist": 86.949,
+   "growth2020_24": -0.005,
+   "netmig_rate": -0.013,
+   "over65": 0.154,
+   "income": 154573.0
+  },
+  "New York County, NY": {
+   "pop": 1660664.0,
+   "self_share": 0.102,
+   "instate_share": 0.382,
+   "over500": 0.361,
+   "med_friend_dist": 135.667,
+   "growth2020_24": -0.02,
+   "netmig_rate": -0.013,
+   "over65": 0.188,
+   "income": 100869.0
+  },
+  "Cook County, IL": {
+   "pop": 5182617.0,
+   "self_share": 0.468,
+   "instate_share": 0.597,
+   "over500": 0.26,
+   "med_friend_dist": 22.855,
+   "growth2020_24": -0.018,
+   "netmig_rate": -0.022,
+   "over65": 0.166,
+   "income": 80547.0
+  },
+  "Harris County, TX": {
+   "pop": 5009302.0,
+   "self_share": 0.381,
+   "instate_share": 0.646,
+   "over500": 0.296,
+   "med_friend_dist": 52.686,
+   "growth2020_24": 0.059,
+   "netmig_rate": 0.031,
+   "over65": 0.121,
+   "income": 72348.0
+  },
+  "Maricopa County, AZ": {
+   "pop": 4673096.0,
+   "self_share": 0.371,
+   "instate_share": 0.437,
+   "over500": 0.455,
+   "med_friend_dist": 336.133,
+   "growth2020_24": 0.056,
+   "netmig_rate": 0.043,
+   "over65": 0.166,
+   "income": 86973.0
+  },
+  "Los Angeles County, CA": {
+   "pop": 9757179.0,
+   "self_share": 0.41,
+   "instate_share": 0.616,
+   "over500": 0.347,
+   "med_friend_dist": 126.899,
+   "growth2020_24": -0.026,
+   "netmig_rate": -0.031,
+   "over65": 0.157,
+   "income": 86499.0
+  },
+  "Denver County, CO": {
+   "pop": 729019.0,
+   "self_share": 0.117,
+   "instate_share": 0.396,
+   "over500": 0.565,
+   "med_friend_dist": 646.436,
+   "growth2020_24": 0.019,
+   "netmig_rate": -0.002,
+   "over65": 0.128,
+   "income": 93572.0
+  },
+  "Miami-Dade County, FL": {
+   "pop": 2838461.0,
+   "self_share": 0.384,
+   "instate_share": 0.62,
+   "over500": 0.374,
+   "med_friend_dist": 71.465,
+   "growth2020_24": 0.051,
+   "netmig_rate": 0.045,
+   "over65": 0.174,
+   "income": 72030.0
+  }
+ },
+ "canada_provinces": [
+  {
+   "province": "Alberta",
+   "self_sci": 301610,
+   "top_provinces": [
+    [
+     "Northwest Territories",
+     104253
+    ],
+    [
+     "Saskatchewan",
+     64298
+    ],
+    [
+     "Yukon",
+     59218
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Montana",
+     2545
+    ],
+    [
+     "Utah",
+     1953
+    ],
+    [
+     "Hawaii",
+     1950
+    ]
+   ]
+  },
+  {
+   "province": "British Columbia",
+   "self_sci": 300191,
+   "top_provinces": [
+    [
+     "Yukon",
+     94609
+    ],
+    [
+     "Northwest Territories",
+     44594
+    ],
+    [
+     "Alberta",
+     40318
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Washington",
+     3004
+    ],
+    [
+     "Hawaii",
+     2488
+    ],
+    [
+     "California",
+     1489
+    ]
+   ]
+  },
+  {
+   "province": "Manitoba",
+   "self_sci": 1191257,
+   "top_provinces": [
+    [
+     "Saskatchewan",
+     58196
+    ],
+    [
+     "Nunavut",
+     33688
+    ],
+    [
+     "Northwest Territories",
+     32985
+    ]
+   ],
+   "top_us_states": [
+    [
+     "North Dakota",
+     4582
+    ],
+    [
+     "South Dakota",
+     1756
+    ],
+    [
+     "Minnesota",
+     1452
+    ]
+   ]
+  },
+  {
+   "province": "New Brunswick",
+   "self_sci": 2507426,
+   "top_provinces": [
+    [
+     "Prince Edward Island",
+     168053
+    ],
+    [
+     "Nova Scotia",
+     131282
+    ],
+    [
+     "Newfoundland and Labrador",
+     51992
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Maine",
+     8552
+    ],
+    [
+     "New Hampshire",
+     1487
+    ],
+    [
+     "Massachusetts",
+     1042
+    ]
+   ]
+  },
+  {
+   "province": "Newfoundland and Labrador",
+   "self_sci": 4772547,
+   "top_provinces": [
+    [
+     "Northwest Territories",
+     127369
+    ],
+    [
+     "Nova Scotia",
+     114878
+    ],
+    [
+     "Nunavut",
+     94276
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Maine",
+     841
+    ],
+    [
+     "Alaska",
+     696
+    ],
+    [
+     "Vermont",
+     612
+    ]
+   ]
+  },
+  {
+   "province": "Northwest Territories",
+   "self_sci": 30903666,
+   "top_provinces": [
+    [
+     "Yukon",
+     1237840
+    ],
+    [
+     "Nunavut",
+     741178
+    ],
+    [
+     "Newfoundland and Labrador",
+     127369
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Alaska",
+     9979
+    ],
+    [
+     "Hawaii",
+     1472
+    ],
+    [
+     "Montana",
+     924
+    ]
+   ]
+  },
+  {
+   "province": "Nova Scotia",
+   "self_sci": 1810009,
+   "top_provinces": [
+    [
+     "Prince Edward Island",
+     201978
+    ],
+    [
+     "New Brunswick",
+     131282
+    ],
+    [
+     "Newfoundland and Labrador",
+     114878
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Maine",
+     2399
+    ],
+    [
+     "Vermont",
+     1341
+    ],
+    [
+     "New Hampshire",
+     1300
+    ]
+   ]
+  },
+  {
+   "province": "Nunavut",
+   "self_sci": 29859389,
+   "top_provinces": [
+    [
+     "Northwest Territories",
+     741178
+    ],
+    [
+     "Yukon",
+     139642
+    ],
+    [
+     "Newfoundland and Labrador",
+     94276
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Alaska",
+     2559
+    ],
+    [
+     "District of Columbia",
+     454
+    ],
+    [
+     "Hawaii",
+     451
+    ]
+   ]
+  },
+  {
+   "province": "Ontario",
+   "self_sci": 118409,
+   "top_provinces": [
+    [
+     "Yukon",
+     22208
+    ],
+    [
+     "Nova Scotia",
+     19805
+    ],
+    [
+     "Prince Edward Island",
+     19037
+    ]
+   ],
+   "top_us_states": [
+    [
+     "New York",
+     1545
+    ],
+    [
+     "District of Columbia",
+     1490
+    ],
+    [
+     "Hawaii",
+     1221
+    ]
+   ]
+  },
+  {
+   "province": "Prince Edward Island",
+   "self_sci": 12280124,
+   "top_provinces": [
+    [
+     "Nova Scotia",
+     201978
+    ],
+    [
+     "New Brunswick",
+     168053
+    ],
+    [
+     "Newfoundland and Labrador",
+     77778
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Maine",
+     2507
+    ],
+    [
+     "New Hampshire",
+     1567
+    ],
+    [
+     "Vermont",
+     1371
+    ]
+   ]
+  },
+  {
+   "province": "Quebec",
+   "self_sci": 252417,
+   "top_provinces": [
+    [
+     "New Brunswick",
+     14716
+    ],
+    [
+     "Nunavut",
+     14410
+    ],
+    [
+     "Yukon",
+     11777
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Vermont",
+     1351
+    ],
+    [
+     "Massachusetts",
+     945
+    ],
+    [
+     "Florida",
+     868
+    ]
+   ]
+  },
+  {
+   "province": "Saskatchewan",
+   "self_sci": 1481549,
+   "top_provinces": [
+    [
+     "Alberta",
+     64298
+    ],
+    [
+     "Manitoba",
+     58196
+    ],
+    [
+     "Northwest Territories",
+     55072
+    ]
+   ],
+   "top_us_states": [
+    [
+     "North Dakota",
+     4323
+    ],
+    [
+     "Montana",
+     3075
+    ],
+    [
+     "South Dakota",
+     2239
+    ]
+   ]
+  },
+  {
+   "province": "Yukon",
+   "self_sci": 26727987,
+   "top_provinces": [
+    [
+     "Northwest Territories",
+     1237840
+    ],
+    [
+     "Nunavut",
+     139642
+    ],
+    [
+     "British Columbia",
+     94609
+    ]
+   ],
+   "top_us_states": [
+    [
+     "Alaska",
+     27682
+    ],
+    [
+     "Hawaii",
+     2199
+    ],
+    [
+     "Montana",
+     1722
+    ]
+   ]
+  }
+ ],
+ "canada_border_pairs": {
+  "Alberta-Montana": 2545,
+  "Alberta-British Columbia": 40318,
+  "Alberta-Saskatchewan": 64298,
+  "BC-Washington": 3004,
+  "Ontario-New York": 1545,
+  "Ontario-Quebec": 6518,
+  "Ontario-Manitoba": 10599,
+  "Manitoba-North Dakota": 4582,
+  "Saskatchewan-North Dakota": 4323,
+  "New Brunswick-Maine": 8552,
+  "New Brunswick-Nova Scotia": 131282,
+  "Quebec-Vermont": 1351,
+  "Quebec-Ontario": 6518
+ },
+ "us_country_partners_top": [
+  {
+   "friend_country": "US",
+   "scaled_sci": 279241
+  },
+  {
+   "friend_country": "FM",
+   "scaled_sci": 115392
+  },
+  {
+   "friend_country": "JM",
+   "scaled_sci": 90443
+  },
+  {
+   "friend_country": "BS",
+   "scaled_sci": 76964
+  },
+  {
+   "friend_country": "GD",
+   "scaled_sci": 67096
+  },
+  {
+   "friend_country": "HN",
+   "scaled_sci": 55580
+  },
+  {
+   "friend_country": "DO",
+   "scaled_sci": 51686
+  },
+  {
+   "friend_country": "LC",
+   "scaled_sci": 49060
+  },
+  {
+   "friend_country": "BZ",
+   "scaled_sci": 45003
+  },
+  {
+   "friend_country": "CV",
+   "scaled_sci": 44634
+  },
+  {
+   "friend_country": "GY",
+   "scaled_sci": 44618
+  },
+  {
+   "friend_country": "SV",
+   "scaled_sci": 43670
+  }
+ ],
+ "us_canada_sci": 14761,
+ "us_mexico_sci": 18783,
+ "us_internal_sci": 279241
+}

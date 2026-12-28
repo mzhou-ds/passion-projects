@@ -1,0 +1,139 @@
+friendship_region,n_counties,pop_m,anchor,top_states,modal_state_pop_share
+9,58,38.480993,"Los Angeles County, CA","CA 67%, AZ 20%, NV 8%",0.6746378140501728
+76,35,22.497429,"Kings County, NY","NY 62%, NJ 34%, CT 3%",0.6243599213047856
+111,99,17.905666,"Harris County, TX",TX 100%,1.0
+26,89,15.414691,"Cook County, IL","IL 70%, WI 24%, IN 6%",0.6953454986544978
+8,40,13.47053,"Santa Clara County, CA",CA 100%,1.0
+113,136,12.270544,"Dallas County, TX","TX 98%, NM 1%, OK 1%",0.9786721762295135
+54,78,10.028801,"Wayne County, MI",MI 100%,1.0
+95,24,9.409109,"Philadelphia County, PA","PA 67%, NJ 20%, DE 11%",0.6712115886849648
+53,29,9.035426,"Middlesex County, MA","MA 70%, NH 16%, RI 12%",0.6980328320988961
+16,16,9.030906,"Miami-Dade County, FL",FL 100%,1.0
+52,41,8.461889,"Fairfax County, VA","MD 48%, VA 41%, DC 8%",0.4802853121802945
+22,65,7.901458,"Fulton County, GA","GA 99%, NC 1%",0.99463200335938
+128,41,7.668774,"King County, WA","WA 95%, ID 4%, OR 1%",0.9457603001470639
+81,65,7.136383,"Wake County, NC","NC 97%, VA 3%, SC 0%",0.9662467667444419
+56,91,6.41141,"Hennepin County, MN","MN 86%, WI 14%",0.8639342983836629
+10,76,6.193436,"El Paso County, CO","CO 96%, WY 3%, NE 1%",0.9617837336173329
+17,10,5.774952,"Orange County, FL",FL 100%,1.0
+91,38,4.83004,"Multnomah County, OR","OR 86%, WA 14%",0.8586274647829003
+2,60,4.813313,"Jefferson County, AL",AL 100%,1.0
+15,7,4.52969,"Hillsborough County, FL",FL 100%,1.0
+92,33,4.084837,"Allegheny County, PA","PA 97%, OH 2%, WV 1%",0.9722782084083159
+114,46,4.056813,"Salt Lake County, UT","UT 86%, ID 11%, WY 3%",0.8634011476496452
+90,67,3.856565,"Oklahoma County, OK",OK 100%,1.0
+11,11,3.769502,"Capitol Planning Region, CT","CT 78%, MA 22%",0.7800380527719577
+79,25,3.758904,"Mecklenburg County, NC","NC 87%, SC 13%",0.8692533781123434
+84,17,3.726456,"Cuyahoga County, OH",OH 100%,1.0
+31,42,3.566938,"Marion County, IN",IN 100%,1.0
+67,68,3.479373,"Jackson County, MO","MO 50%, KS 50%",0.502104545847772
+74,26,3.405911,"Erie County, NY","NY 95%, PA 5%",0.9542360325915739
+70,36,3.29872,"St. Louis County, MO","MO 75%, IL 25%",0.7538042028423146
+39,79,3.256219,"Jefferson County, KY","KY 89%, IN 11%",0.8876758596396618
+85,30,3.143694,"Franklin County, OH","OH 99%, WV 1%",0.9921207343971773
+107,35,2.974709,"Davidson County, TN","TN 97%, KY 3%",0.9669473551866754
+35,80,2.506022,"Polk County, IA","IA 99%, IL 1%, MO 0%",0.9881569275928145
+12,18,2.475663,"Duval County, FL","FL 97%, GA 3%",0.970868409795679
+86,21,2.466927,"Hamilton County, OH","OH 76%, KY 20%, IN 5%",0.7559404879025605
+72,91,2.314697,"Douglas County, NE","NE 84%, IA 15%, SD 1%",0.8388251248435541
+5,49,1.708844,"Pulaski County, AR",AR 100%,1.0
+51,3,1.68621,"Baltimore County, MD",MD 100%,1.0
+100,12,1.65781,"Greenville County, SC","SC 99%, NC 1%",0.9877428655877332
+57,25,1.65111,"Shelby County, TN","TN 62%, MS 36%, AR 3%",0.6160661615519257
+117,34,1.624688,"Chesterfield County, VA",VA 100%,1.0
+45,12,1.526027,"Jefferson Parish, LA","LA 93%, MS 7%",0.9308518132379047
+104,20,1.427841,"Knox County, TN","TN 98%, KY 2%",0.9838560455961133
+75,12,1.425297,"Onondaga County, NY",NY 100%,1.0
+50,16,1.405012,"Cumberland County, ME",ME 100%,1.0
+121,15,1.368466,"Virginia Beach city, VA","VA 88%, NC 12%",0.8825597420761642
+93,7,1.368252,"York County, PA",PA 100%,1.0
+110,9,1.360894,"El Paso County, TX","TX 65%, NM 35%",0.6461869917862817
+73,16,1.278109,"Bernalillo County, NM",NM 100%,1.0
+87,18,1.255514,"Lucas County, OH",OH 100%,1.0
+37,70,1.244711,"Sedgwick County, KS","KS 98%, OK 2%",0.9794313700127981
+25,21,1.197376,"Ada County, ID","ID 97%, OR 3%",0.9730118191779358
+101,14,1.185205,"Richland County, SC",SC 100%,1.0
+77,11,1.182454,"Albany County, NY","NY 97%, VT 3%",0.9686761599182717
+13,10,1.174308,"Escambia County, FL",FL 100%,1.0
+98,7,1.164764,"Charleston County, SC",SC 100%,1.0
+136,19,1.139275,"Brown County, WI","WI 91%, MI 9%",0.9144710451822431
+89,8,1.135847,"Montgomery County, OH",OH 100%,1.0
+71,53,1.135058,"Yellowstone County, MT",MT 100%,1.0
+62,28,1.043684,"Hinds County, MS","MS 98%, LA 2%",0.9829479037716397
+102,74,1.030697,"Minnehaha County, SD","SD 88%, IA 7%, MN 5%",0.8802460859010941
+130,28,0.96615,"Kanawha County, WV","WV 86%, KY 9%, OH 6%",0.8562552398695855
+103,12,0.916906,"Hamilton County, TN","TN 67%, GA 33%",0.6720121800926159
+47,11,0.898725,"East Baton Rouge Parish, LA","LA 99%, MS 1%",0.9912987843889955
+66,19,0.83758,"Greene County, MO",MO 100%,1.0
+19,18,0.807142,"Chatham County, GA",GA 100%,1.0
+108,18,0.806434,"Sullivan County, TN","TN 66%, VA 34%",0.6558825644752081
+99,7,0.76571,"Horry County, SC",SC 100%,1.0
+3,28,0.738559,"Anchorage Municipality, AK",AK 100%,1.0
+34,19,0.709517,"Vanderburgh County, IN","IN 56%, KY 41%, IL 2%",0.5638878279167377
+29,9,0.704631,"Allen County, IN",IN 100%,1.0
+7,7,0.704299,"Benton County, AR","AR 97%, MO 3%",0.9658468917320626
+94,5,0.663528,"Luzerne County, PA",PA 100%,1.0
+20,10,0.659935,"Richmond County, GA","GA 68%, SC 32%",0.6837567336177047
+18,22,0.651415,"Houston County, GA",GA 100%,1.0
+46,8,0.646657,"Lafayette Parish, LA",LA 100%,1.0
+32,5,0.628317,"St. Joseph County, IN",IN 100%,1.0
+55,33,0.602219,"Cass County, ND","ND 67%, MN 33%",0.6680410282638044
+14,15,0.598691,"Leon County, FL","FL 77%, GA 23%",0.7663652869343284
+78,7,0.553507,"Buncombe County, NC",NC 100%,1.0
+123,8,0.552499,"Newport News city, VA",VA 100%,1.0
+64,16,0.548922,"Boone County, MO",MO 100%,1.0
+105,19,0.535237,"Madison County, TN","TN 99%, KY 1%",0.9882631432430867
+118,13,0.532076,"Montgomery County, VA",VA 100%,1.0
+88,3,0.525909,"Mahoning County, OH",OH 100%,1.0
+42,9,0.509368,"Caddo Parish, LA",LA 100%,1.0
+115,10,0.502093,"Chittenden County, VT",VT 100%,1.0
+27,10,0.501213,"Peoria County, IL",IL 100%,1.0
+112,22,0.40918,"Randall County, TX","TX 99%, NM 1%, OK 1%",0.9851923358912947
+59,4,0.406181,"Harrison County, MS",MS 100%,1.0
+23,16,0.40351,"Lowndes County, GA",GA 100%,1.0
+82,32,0.394261,"Burleigh County, ND",ND 100%,1.0
+135,7,0.38259,"Marathon County, WI",WI 100%,1.0
+36,4,0.381801,"Scott County, IA","IL 54%, IA 46%",0.5400719222841218
+48,15,0.378931,"Ouachita Parish, LA",LA 100%,1.0
+131,11,0.376185,"Monongalia County, WV",WV 100%,1.0
+96,7,0.375103,"Lycoming County, PA",PA 100%,1.0
+43,6,0.34799,"Calcasieu Parish, LA",LA 100%,1.0
+97,8,0.336952,"Wicomico County, MD","MD 87%, VA 13%",0.8652181913150835
+6,7,0.331582,"Sebastian County, AR","AR 73%, OK 27%",0.7273404467069986
+41,10,0.331229,"Warren County, KY",KY 100%,1.0
+60,11,0.330291,"Lee County, MS",MS 100%,1.0
+1,8,0.326658,"Muscogee County, GA","GA 82%, AL 18%",0.8198819560518953
+58,10,0.324717,"Forrest County, MS",MS 100%,1.0
+28,15,0.32067,"Williamson County, IL",IL 100%,1.0
+4,9,0.310648,"Craighead County, AR",AR 100%,1.0
+65,13,0.302336,"Cape Girardeau County, MO","MO 98%, IL 2%",0.9848049851820491
+137,12,0.293718,"Natrona County, WY",WY 100%,1.0
+0,7,0.287872,"Houston County, AL","AL 99%, GA 1%",0.9919304413072476
+125,6,0.281198,"Bedford County, VA",VA 100%,1.0
+106,9,0.255327,"Putnam County, TN",TN 100%,1.0
+38,12,0.244989,"McCracken County, KY","KY 94%, IL 6%",0.9443770944817931
+69,4,0.218848,"Jasper County, MO","MO 91%, KS 9%",0.912574023980114
+120,4,0.21257,"Albemarle County, VA",VA 100%,1.0
+49,2,0.199206,"Terrebonne Parish, LA",LA 100%,1.0
+109,6,0.192803,"Bowie County, TX","AR 52%, TX 48%",0.5228704947537124
+44,3,0.186381,"Rapides Parish, LA",LA 100%,1.0
+33,5,0.185382,"Vigo County, IN",IN 100%,1.0
+83,6,0.169796,"Belmont County, OH","WV 54%, OH 46%",0.5421388018563452
+124,3,0.162524,"Rockingham County, VA",VA 100%,1.0
+133,5,0.161541,"Wood County, WV","WV 64%, OH 36%",0.6389028172414434
+61,6,0.155343,"Lowndes County, MS",MS 100%,1.0
+21,7,0.149974,"Dougherty County, GA",GA 100%,1.0
+40,4,0.149835,"Laurel County, KY",KY 100%,1.0
+126,4,0.130829,"Augusta County, VA",VA 100%,1.0
+68,5,0.127143,"Adams County, IL","IL 62%, MO 38%",0.6163689703719434
+132,3,0.122268,"Allegany County, MD","MD 78%, WV 22%",0.7809893021886348
+80,4,0.106122,"Jackson County, NC",NC 100%,1.0
+127,5,0.096161,"Nez Perce County, ID","ID 77%, WA 23%",0.7657782260999781
+30,4,0.094634,"Knox County, IN","IN 84%, IL 16%",0.84359743855274
+24,3,0.075686,"Ware County, GA",GA 100%,1.0
+116,3,0.051246,"Carroll County, VA",VA 100%,1.0
+63,6,0.048456,"Adair County, MO",MO 100%,1.0
+119,3,0.036751,"Rockbridge County, VA",VA 100%,1.0
+129,3,0.03125,"Hardy County, WV",WV 100%,1.0
+122,3,0.024366,"Alleghany County, VA",VA 100%,1.0
+134,2,0.020452,"Gogebic County, MI","MI 70%, WI 30%",0.6951398396244866
