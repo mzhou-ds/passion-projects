@@ -1,0 +1,151 @@
+year,rank_col,artist,rank,country
+1997,rank1,Carl Cox,1,United Kingdom
+1997,rank2,Paul Oakenfold,2,United Kingdom
+1997,rank3,Sasha,3,United Kingdom
+1997,rank4,Judge Jules,4,United Kingdom
+1997,rank5,Tony De Vit,5,United Kingdom
+1998,rank1,Paul Oakenfold,1,United Kingdom
+1998,rank2,Carl Cox,2,United Kingdom
+1998,rank3,Judge Jules,3,United Kingdom
+1998,rank4,Pete Tong,4,United Kingdom
+1998,rank5,Sasha,5,United Kingdom
+1999,rank1,Paul Oakenfold,1,United Kingdom
+1999,rank2,Carl Cox,2,United Kingdom
+1999,rank3,Sasha,3,United Kingdom
+1999,rank4,Judge Jules,4,United Kingdom
+1999,rank5,Paul van Dyk,5,Germany
+2000,rank1,Sasha,1,United Kingdom
+2000,rank2,Paul Oakenfold,2,United Kingdom
+2000,rank3,John Digweed,3,United Kingdom
+2000,rank4,Paul van Dyk,4,Germany
+2000,rank5,Carl Cox,5,United Kingdom
+2001,rank1,John Digweed,1,United Kingdom
+2001,rank2,Sasha,2,United Kingdom
+2001,rank3,Danny Tenaglia,3,United States
+2001,rank4,Paul van Dyk,4,Germany
+2001,rank5,Paul Oakenfold,5,United Kingdom
+2002,rank1,Tiësto,1,Netherlands
+2002,rank2,Sasha,2,United Kingdom
+2002,rank3,John Digweed,3,United Kingdom
+2002,rank4,Paul van Dyk,4,Germany
+2002,rank5,Armin van Buuren,5,Netherlands
+2003,rank1,Tiësto,1,Netherlands
+2003,rank2,Paul van Dyk,2,Germany
+2003,rank3,Armin van Buuren,3,Netherlands
+2003,rank4,Sasha,4,United Kingdom
+2003,rank5,John Digweed,5,United Kingdom
+2004,rank1,Tiësto,1,Netherlands
+2004,rank2,Paul van Dyk,2,Germany
+2004,rank3,Armin van Buuren,3,Netherlands
+2004,rank4,Sasha,4,United Kingdom
+2004,rank5,Ferry Corsten,5,Netherlands
+2005,rank1,Paul van Dyk,1,Germany
+2005,rank2,Tiësto,2,Netherlands
+2005,rank3,Armin van Buuren,3,Netherlands
+2005,rank4,Sasha,4,United Kingdom
+2005,rank5,Ferry Corsten,5,Netherlands
+2006,rank1,Paul van Dyk,1,Germany
+2006,rank2,Armin van Buuren,2,Netherlands
+2006,rank3,Tiësto,3,Netherlands
+2006,rank4,Christopher Lawrence,4,United States
+2006,rank5,DJ Dan,5,United States
+2007,rank1,Armin van Buuren,1,Netherlands
+2007,rank2,Tiësto,2,Netherlands
+2007,rank3,John Digweed,3,United Kingdom
+2007,rank4,Paul van Dyk,4,Germany
+2007,rank5,Sasha,5,United Kingdom
+2008,rank1,Armin van Buuren,1,Netherlands
+2008,rank2,Tiësto,2,Netherlands
+2008,rank3,Paul van Dyk,3,Germany
+2008,rank4,Above & Beyond,4,United Kingdom
+2008,rank5,David Guetta,5,France
+2009,rank1,Armin van Buuren,1,Netherlands
+2009,rank2,Tiësto,2,Netherlands
+2009,rank3,David Guetta,3,France
+2009,rank4,Above & Beyond,4,United Kingdom
+2009,rank5,Paul van Dyk,5,Germany
+2010,rank1,Armin van Buuren,1,Netherlands
+2010,rank2,David Guetta,2,France
+2010,rank3,Tiësto,3,Netherlands
+2010,rank4,deadmau5,4,Canada
+2010,rank5,Above & Beyond,5,United Kingdom
+2011,rank1,David Guetta,1,France
+2011,rank2,Armin van Buuren,2,Netherlands
+2011,rank3,Tiësto,3,Netherlands
+2011,rank4,deadmau5,4,Canada
+2011,rank5,Above & Beyond,5,United Kingdom
+2012,rank1,Armin van Buuren,1,Netherlands
+2012,rank2,Tiësto,2,Netherlands
+2012,rank3,Avicii,3,Sweden
+2012,rank4,David Guetta,4,France
+2012,rank5,deadmau5,5,Canada
+2013,rank1,Hardwell,1,Netherlands
+2013,rank2,Armin van Buuren,2,Netherlands
+2013,rank3,Avicii,3,Sweden
+2013,rank4,Tiësto,4,Netherlands
+2013,rank5,David Guetta,5,France
+2014,rank1,Hardwell,1,Netherlands
+2014,rank2,Dimitri Vegas & Like Mike,2,Belgium
+2014,rank3,Armin van Buuren,3,Netherlands
+2014,rank4,Martin Garrix,4,Netherlands
+2014,rank5,Tiësto,5,Netherlands
+2015,rank1,Dimitri Vegas & Like Mike,1,Belgium
+2015,rank2,Hardwell,2,Netherlands
+2015,rank3,Martin Garrix,3,Netherlands
+2015,rank4,Armin van Buuren,4,Netherlands
+2015,rank5,Tiësto,5,Netherlands
+2016,rank1,Martin Garrix,1,Netherlands
+2016,rank2,Dimitri Vegas & Like Mike,2,Belgium
+2016,rank3,Hardwell,3,Netherlands
+2016,rank4,Armin van Buuren,4,Netherlands
+2016,rank5,Tiësto,5,Netherlands
+2017,rank1,Martin Garrix,1,Netherlands
+2017,rank2,Dimitri Vegas & Like Mike,2,Belgium
+2017,rank3,Armin van Buuren,3,Netherlands
+2017,rank4,Hardwell,4,Netherlands
+2017,rank5,Tiësto,5,Netherlands
+2018,rank1,Martin Garrix,1,Netherlands
+2018,rank2,Dimitri Vegas & Like Mike,2,Belgium
+2018,rank3,Hardwell,3,Netherlands
+2018,rank4,Armin van Buuren,4,Netherlands
+2018,rank5,David Guetta,5,France
+2019,rank1,Dimitri Vegas & Like Mike,1,Belgium
+2019,rank2,Martin Garrix,2,Netherlands
+2019,rank3,David Guetta,3,France
+2019,rank4,Armin van Buuren,4,Netherlands
+2019,rank5,Marshmello,5,United States
+2020,rank1,David Guetta,1,France
+2020,rank2,Dimitri Vegas & Like Mike,2,Belgium
+2020,rank3,Martin Garrix,3,Netherlands
+2020,rank4,Armin van Buuren,4,Netherlands
+2020,rank5,Alok,5,Brazil
+2021,rank1,David Guetta,1,France
+2021,rank2,Martin Garrix,2,Netherlands
+2021,rank3,Armin van Buuren,3,Netherlands
+2021,rank4,Alok,4,Brazil
+2021,rank5,Dimitri Vegas & Like Mike,5,Belgium
+2022,rank1,Martin Garrix,1,Netherlands
+2022,rank2,David Guetta,2,France
+2022,rank3,Dimitri Vegas & Like Mike,3,Belgium
+2022,rank4,Alok,4,Brazil
+2022,rank5,Armin van Buuren,5,Netherlands
+2023,rank1,David Guetta,1,France
+2023,rank2,Dimitri Vegas & Like Mike,2,Belgium
+2023,rank3,Martin Garrix,3,Netherlands
+2023,rank4,Alok,4,Brazil
+2023,rank5,Armin van Buuren,5,Netherlands
+2024,rank1,Martin Garrix,1,Netherlands
+2024,rank2,David Guetta,2,France
+2024,rank3,Dimitri Vegas & Like Mike,3,Belgium
+2024,rank4,Alok,4,Brazil
+2024,rank5,Timmy Trumpet,5,Australia
+2025,rank1,David Guetta,1,France
+2025,rank2,Martin Garrix,2,Netherlands
+2025,rank3,Alok,3,Brazil
+2025,rank4,Dimitri Vegas & Like Mike,4,Belgium
+2025,rank5,Armin van Buuren,5,Netherlands
+2026,rank1,David Guetta,1,France
+2026,rank2,Martin Garrix,2,Netherlands
+2026,rank3,Anyma,3,Italy
+2026,rank4,Alok,4,Brazil
+2026,rank5,Dimitri Vegas & Like Mike,5,Belgium

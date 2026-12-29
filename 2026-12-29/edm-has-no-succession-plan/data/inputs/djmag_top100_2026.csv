@@ -1,0 +1,101 @@
+rank_2026,artist,rank_2025_raw,change_raw,move,status,rank_2025,dutch
+1,David Guetta,1,no change,0.0,returning,1.0,False
+2,Martin Garrix,2,no change,0.0,returning,2.0,True
+3,Anyma,10,+7,7.0,returning,10.0,False
+4,Alok,3,-1,-1.0,returning,3.0,False
+5,Dimitri Vegas & Like Mike,4,-1,-1.0,returning,4.0,False
+6,Charlotte de Witte,9,+3,3.0,returning,9.0,False
+7,Armin Van Buuren,5,-2,-2.0,returning,5.0,True
+8,Timmy Trumpet,6,-2,-2.0,returning,6.0,False
+9,FISHER,7,-2,-2.0,returning,7.0,False
+10,Vintage Culture,11,+1,1.0,returning,11.0,False
+11,Calvin Harris,16,+5,5.0,returning,16.0,False
+12,Don Diablo,13,+1,1.0,returning,13.0,True
+13,Peggy Gou,12,-1,-1.0,returning,12.0,False
+14,Black Coffee,17,+3,3.0,returning,17.0,False
+15,Afrojack,8,-7,-7.0,returning,8.0,True
+16,Fred again..,33,+17,17.0,returning,33.0,False
+17,Lost Frequencies,19,+2,2.0,returning,19.0,False
+18,Steve Aoki,14,-4,-4.0,returning,14.0,False
+19,KSHMR,23,+4,4.0,returning,23.0,False
+20,W&W,18,-2,-2.0,returning,18.0,True
+21,Reinier Zonneveld,22,+1,1.0,returning,22.0,False
+22,Tiësto,21,-1,-1.0,returning,21.0,True
+23,Carl Cox,25,+2,2.0,returning,25.0,False
+24,John Summit,46,+22,22.0,returning,46.0,False
+25,Skrillex,31,+6,6.0,returning,31.0,False
+26,Indira Paganotto,36,+10,10.0,returning,36.0,False
+27,Nicky Romero,29,+2,2.0,returning,29.0,True
+28,The Martinez Brothers,43,+15,15.0,returning,43.0,False
+29,Hardwell,15,-14,-14.0,returning,15.0,True
+30,Illenium,–,re-entry,,re-entry,,False
+31,Keinemusik,20,-11,-11.0,returning,20.0,False
+32,Alan Walker,24,-8,-8.0,returning,24.0,False
+33,Jamie Jones,27,-6,-6.0,returning,27.0,False
+34,Swedish House Mafia,34,no change,0.0,returning,34.0,False
+35,Paul van Dyk,39,+4,4.0,returning,39.0,False
+36,Korolova,50,+14,14.0,returning,50.0,False
+37,Michael Bibi,48,+11,11.0,returning,48.0,False
+38,Dom Dolla,41,+3,3.0,returning,41.0,False
+39,Oliver Heldens,26,-13,-13.0,returning,26.0,True
+40,Josh Baker,–,new entry,,new entry,,False
+41,Solomun,55,+14,14.0,returning,55.0,False
+42,Mahmut Orhan,–,new entry,,new entry,,False
+43,Claptone,30,-13,-13.0,returning,30.0,False
+44,Joel Corry,35,-9,-9.0,returning,35.0,False
+45,R3hab,28,-17,-17.0,returning,28.0,True
+46,Mochakk,56,+10,10.0,returning,56.0,False
+47,Amelie Lens,38,-9,-9.0,returning,38.0,False
+48,HUGEL,54,+6,6.0,returning,54.0,False
+49,Lilly Palmer,57,+8,8.0,returning,57.0,False
+50,GORDO,68,+18,18.0,returning,68.0,False
+51,James Hype,52,+1,1.0,returning,52.0,False
+52,Maddix,53,+1,1.0,returning,53.0,True
+53,Marshmello,42,-11,-11.0,returning,42.0,False
+54,Zedd,44,-10,-10.0,returning,44.0,False
+55,Mau P,77,+22,22.0,returning,77.0,False
+56,Alesso,51,-5,-5.0,returning,51.0,False
+57,Boris Brejcha,49,-8,-8.0,returning,49.0,False
+58,Bassjackers,45,-13,-13.0,returning,45.0,True
+59,CHRIS STASSY,81,+22,22.0,returning,81.0,False
+60,DJ Snake,40,-20,-20.0,returning,40.0,False
+61,Miss Monique,75,+14,14.0,returning,75.0,False
+62,Eric Prydz,37,-25,-25.0,returning,37.0,False
+63,ATB,59,-4,-4.0,returning,59.0,False
+64,Sara Landry,62,-2,-2.0,returning,62.0,False
+65,Kölsch,65,no change,0.0,returning,65.0,False
+66,Ben Nicky,–,new entry,,new entry,,False
+67,Sub Zero Project,64,-3,-3.0,returning,64.0,False
+68,Joseph Capriati,–,new entry,,new entry,,False
+69,Liu,71,+2,2.0,returning,71.0,False
+70,ARTBAT,73,+3,3.0,returning,73.0,False
+71,Vini Vici,32,-39,-39.0,returning,32.0,False
+72,Wade,–,new entry,,new entry,,False
+73,Nora En Pure,58,-15,-15.0,returning,58.0,False
+74,B Jones,88,+14,14.0,returning,88.0,False
+75,Shimza,–,new entry,,new entry,,False
+76,Quintino,47,-29,-29.0,returning,47.0,True
+77,Lucas & Steve,66,-11,-11.0,returning,66.0,True
+78,Giuseppe Ottaviani,89,+11,11.0,returning,89.0,False
+79,Padre Guilherme,–,new entry,,new entry,,False
+80,Sonny Fodera,–,new entry,,new entry,,False
+81,Deborah De Luca,60,-21,-21.0,returning,60.0,False
+82,Nico Moreno,67,-15,-15.0,returning,67.0,False
+83,Ferry Corsten,85,+2,2.0,returning,85.0,True
+84,Cloonee,–,new entry,,new entry,,False
+85,Mosimann,–,re-entry,,re-entry,,False
+86,PAWSA,69,-17,-17.0,returning,69.0,False
+87,Above & Beyond,61,-26,-26.0,returning,61.0,False
+88,Marnik,80,-8,-8.0,returning,80.0,False
+89,The Chainsmokers,70,-19,-19.0,returning,70.0,False
+90,Plastik Funk,86,-4,-4.0,returning,86.0,False
+91,Deadmau5,82,-9,-9.0,returning,82.0,False
+92,MATTN,–,re-entry,,re-entry,,False
+93,Nils van Zandt,98,+5,5.0,returning,98.0,True
+94,Prospa,–,new entry,,new entry,,False
+95,¥ØU$UK€ ¥UK1MAT$U,–,new entry,,new entry,,False
+96,Cuebrick,90,-6,-6.0,returning,90.0,False
+97,Marlon Hoffstadt,100,+3,3.0,returning,100.0,False
+98,Honey Dijon,97,-1,-1.0,returning,97.0,False
+99,DubVision,87,-12,-12.0,returning,87.0,True
+100,KI/KI,–,new entry,,new entry,,False

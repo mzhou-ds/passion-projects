@@ -1,0 +1,329 @@
+genre,cohort,roster_name,in_top3000,artist,streams_m,daily_m,lead_m,solo_m,feature_m,artist_page,listeners_rank,monthly_listeners,peak_rank,peak_listeners
+dance,pioneer,Tiësto,True,Tiësto,18851.2,4.232,14343.6,3612.9,4507.6,/spotify/artist/2o5jDhtHVPhrJdv3cEQ99Z_songs.html,224,31262428.0,38,53621311.0
+dance,pioneer,David Guetta,True,David Guetta,46070.5,15.531,34166.9,567.6,11903.7,/spotify/artist/1Cs0zKBU1kc0i8ypK3B9ai_songs.html,18,77656603.0,4,89315609.0
+dance,pioneer,Calvin Harris,True,Calvin Harris,36129.0,12.181,33762.6,6438.3,2366.4,/spotify/artist/7CajNmpbOovFoOoasH2HaY_songs.html,34,68079227.0,13,81341228.0
+dance,pioneer,Armin van Buuren,True,Armin van Buuren,6358.8,1.701,5684.6,1145.1,674.2,/spotify/artist/0SfsnGyD8FpIN4U4WCkBZ5_songs.html,792,14862037.0,440,16859283.0
+dance,pioneer,deadmau5,True,deadmau5,2633.5,0.63,2204.1,938.2,429.4,/spotify/artist/2CIMQHirSU0MQqyYHq0eOx_songs.html,,,,
+dance,pioneer,Steve Aoki,True,Steve Aoki,7168.1,1.391,3628.7,45.1,3539.4,/spotify/artist/77AiFEVeAVj2ORpC85QVJs_songs.html,709,15909486.0,216,21606912.0
+dance,pioneer,Skrillex,True,Skrillex,11374.3,2.518,5504.6,994.0,5869.7,/spotify/artist/5he5w2lnU9x7JFhnwcekXX_songs.html,487,20001066.0,175,31002761.0
+dance,pioneer,Diplo,True,Diplo,21354.1,4.706,5539.1,33.9,15815.0,/spotify/artist/5fMUXHkw8R8eOP2RNVYEZX_songs.html,122,40858005.0,88,46090364.0
+dance,pioneer,Afrojack,True,AFROJACK,6852.2,2.13,1772.7,95.5,5079.5,/spotify/artist/4D75GcNG95ebPtNvoNVXhz_songs.html,370,23934852.0,210,29092089.0
+dance,pioneer,Hardwell,True,Hardwell,2997.0,0.545,2144.3,239.9,852.7,/spotify/artist/6BrvowZBreEkXzJQMpL174_songs.html,,,,
+dance,pioneer,Zedd,True,Zedd,11973.9,3.192,8575.4,239.4,3398.5,/spotify/artist/2qxJFvFYMEDqd7ui6kSAcq_songs.html,453,20857998.0,317,21545329.0
+dance,pioneer,Bob Sinclar,True,Bob Sinclar,2974.0,1.978,2884.6,561.9,89.4,/spotify/artist/5YFS41yoX0YuFY39fq21oN_songs.html,523,19017988.0,377,22282065.0
+dance,pioneer,Dimitri Vegas & Like Mike,True,Dimitri Vegas & Like Mike,4548.9,1.354,3931.1,47.7,617.8,/spotify/artist/73jBynjsVtofjRpdpRAJGk_songs.html,920,13362170.0,357,19897730.0
+dance,pioneer,Major Lazer,True,Major Lazer,13621.1,2.71,11977.9,45.8,1643.2,/spotify/artist/738wLrAtLtCtFOLvQBXOXp_songs.html,259,29214402.0,132,38150336.0
+dance,pioneer,Swedish House Mafia,True,Swedish House Mafia,6997.5,3.523,6634.8,949.7,362.8,/spotify/artist/1h6Cn3P4NGzXbaXidqURXs_songs.html,289,27843170.0,187,29516869.0
+dance,pioneer,Above & Beyond,False,,,,,,,,,,,
+dance,pioneer,Paul van Dyk,False,,,,,,,,,,,
+dance,peak-edm,Martin Garrix,True,Martin Garrix,13891.0,2.712,12592.9,1257.2,1298.2,/spotify/artist/60d24wfXkVzDSfLS6hyCjZ_songs.html,424,22021278.0,175,25465756.0
+dance,peak-edm,Marshmello,True,Marshmello,24538.7,5.79,18229.3,1740.4,6309.4,/spotify/artist/64KEffDW9EtZ1y2vBYgq8T_songs.html,71,51651001.0,11,68947085.0
+dance,peak-edm,The Chainsmokers,True,The Chainsmokers,24789.2,5.869,23484.5,4220.9,1304.7,/spotify/artist/69GGBxA162lTqCwzJG5jLp_songs.html,81,48909917.0,44,53455555.0
+dance,peak-edm,Kygo,True,Kygo,20155.4,3.054,18346.4,255.4,1809.0,/spotify/artist/23fqKkggKUBHNkbKtXEls4_songs.html,367,24029295.0,95,37407823.0
+dance,peak-edm,Alan Walker,True,Alan Walker,17396.9,4.933,14411.3,5534.2,2985.7,/spotify/artist/7vk5e3vY1uw9plTHJAMwjN_songs.html,257,29316489.0,100,33218914.0
+dance,peak-edm,DJ Snake,True,DJ Snake,16603.2,4.606,12537.1,539.6,4066.1,/spotify/artist/540vIaP2JwjQb9dm3aArA4_songs.html,99,44855952.0,42,59038890.0
+dance,peak-edm,Don Diablo,True,Don Diablo,2924.9,0.465,1874.0,610.6,1050.9,/spotify/artist/1l2ekx5skC4gJH8djERwh1_songs.html,,,,
+dance,peak-edm,Oliver Heldens,True,Oliver Heldens,2228.9,0.336,985.2,75.6,1243.7,/spotify/artist/5nki7yRhxgM509M5ADlN1p_songs.html,,,,
+dance,peak-edm,R3HAB,True,R3HAB,5536.2,0.778,3247.7,89.4,2288.5,/spotify/artist/6cEuCEZu7PAE9ZSzLLc2oQ_songs.html,1299,10137262.0,210,23584295.0
+dance,peak-edm,Nicky Romero,True,Nicky Romero,1796.2,0.293,743.4,242.2,1052.8,/spotify/artist/5ChF3i92IPZHduM7jN3dpg_songs.html,,,,
+dance,peak-edm,W&W,True,W&W,2580.9,1.023,1224.7,254.3,1356.2,/spotify/artist/2rTo8KIkBTFjQS7VvaKYQ4_songs.html,1154,11083209.0,440,17304881.0
+dance,peak-edm,Timmy Trumpet,True,Timmy Trumpet,2832.9,0.89,1759.7,186.8,1073.3,/spotify/artist/0CbeG1224FS58EUx4tPevZ_songs.html,1436,9500402.0,648,12643509.0
+dance,peak-edm,KSHMR,True,KSHMR,1502.9,0.258,596.0,62.2,906.9,/spotify/artist/2wX6xSig4Rig5kZU6ePlWe_songs.html,,,,
+dance,peak-edm,Alesso,True,Alesso,8026.6,1.596,4594.8,794.9,3431.9,/spotify/artist/4AVFqumd2ogHFlRbKIjp1t_songs.html,735,15568631.0,259,21319973.0
+dance,peak-edm,Galantis,True,Galantis,5817.7,0.946,5042.2,3221.7,775.5,/spotify/artist/4sTQVOfp9vEMCemLw50sbu_songs.html,1032,12191966.0,338,18896883.0
+dance,peak-edm,Jonas Blue,True,Jonas Blue,9609.1,1.658,8014.8,39.5,1594.4,/spotify/artist/1HBjj22wzbscIZ9sEb5dyf_songs.html,573,18101692.0,226,23902000.0
+dance,peak-edm,Robin Schulz,True,Robin Schulz,12335.5,2.184,7209.3,382.8,5126.2,/spotify/artist/3t5xRXzsuZmMDkQzgOX35S_songs.html,422,22099573.0,76,35869334.0
+dance,peak-edm,Felix Jaehn,True,felix jaehn,8323.6,1.251,3522.9,51.6,4800.6,/spotify/artist/4bL2B6hmLlMWnUEZnorEtG_songs.html,630,16997530.0,194,24535929.0
+dance,peak-edm,Disclosure,True,Disclosure,8089.7,1.927,6268.4,830.8,1821.3,/spotify/artist/6nS5roXSAGhTGr34W6n7Et_songs.html,504,19566166.0,239,25932319.0
+dance,peak-edm,Flume,True,Flume,6105.4,1.392,4793.5,706.6,1311.9,/spotify/artist/6nxWCVXbOlEVRexSbLsTer_songs.html,1014,12344154.0,571,13480342.0
+dance,peak-edm,ODESZA,True,ODESZA,3799.3,0.613,3462.9,1333.7,336.4,/spotify/artist/21mKp7DqtSNHhCAU2ugvUw_songs.html,,,,
+dance,peak-edm,Rudimental,True,Rudimental,4714.6,0.954,3982.6,42.3,732.0,/spotify/artist/4WN5naL3ofxrVBgFpguzKo_songs.html,1144,11200020.0,439,17290320.0
+dance,peak-edm,Chase & Status,True,Chase & Status,2151.5,0.83,1906.5,161.1,245.0,/spotify/artist/3jNkaOXasoc7RsxdchvEVq_songs.html,,,,
+dance,peak-edm,Illenium,True,ILLENIUM,5479.4,1.125,3967.0,185.1,1512.4,/spotify/artist/45eNHdiiabvmbp4erw26rg_songs.html,1474,9296598.0,570,12528350.0
+dance,peak-edm,Gryffin,True,Gryffin,3750.7,0.893,2683.5,5.0,1067.2,/spotify/artist/2ZRQcIgzPCVaT9XKhXZIzh_songs.html,1586,8805304.0,654,10529526.0
+dance,peak-edm,Louis The Child,True,Louis The Child,1572.3,0.135,1338.4,66.6,233.9,/spotify/artist/7wg1qvie3KqDNQbAkTdbX0_songs.html,,,,
+dance,peak-edm,Whethan,True,Whethan,1853.3,0.386,1078.8,21.4,774.5,/spotify/artist/0vqJkZ0RpLZixt3lTmD8vP_songs.html,,,,
+dance,peak-edm,Jax Jones,True,Jax Jones,5566.5,0.833,4129.5,12.5,1437.0,/spotify/artist/4Q6nIcaBED8qUel8bBx6Cr_songs.html,1670,8519615.0,354,17202952.0
+dance,peak-edm,Sigala,True,Sigala,4739.6,0.345,3996.4,618.7,743.2,/spotify/artist/1IueXOQyABrMOprrzwQJWN_songs.html,,,,
+dance,peak-edm,MK,True,MK,2385.5,0.888,1375.4,291.4,1010.2,/spotify/artist/1yqxFtPHKcGcv6SXZNdyT9_songs.html,1518,9085207.0,726,13599192.0
+dance,new-wave,Fred again..,True,Fred again..,6179.6,5.114,5316.6,1006.3,862.9,/spotify/artist/4oLeXFyACqeem2VImYeBFe_songs.html,270,28870263.0,249,29179515.0
+dance,new-wave,John Summit,True,John Summit,2834.4,2.577,2259.4,346.1,575.1,/spotify/artist/7kNqXtgeIwFtelmRjWv205_songs.html,895,13626425.0,732,14612255.0
+dance,new-wave,FISHER,True,FISHER,3971.0,2.187,2513.5,1661.6,1457.5,/spotify/artist/1VJ0briNOlXRtJUAzoUJdt_songs.html,618,17186353.0,382,20608410.0
+dance,new-wave,Dom Dolla,True,Dom Dolla,1563.7,0.71,1202.4,572.6,361.3,/spotify/artist/205i7E8fNVfojowcQSfK9m_songs.html,2302,6531357.0,977,10582599.0
+dance,new-wave,Chris Lake,True,Chris Lake,1752.2,0.696,905.3,25.6,846.9,/spotify/artist/5Igpc9iLZ3YGtKeYfSrrOE_songs.html,2031,7246691.0,815,11248545.0
+dance,new-wave,Sonny Fodera,True,Sonny Fodera,1701.4,0.758,1276.4,18.6,425.0,/spotify/artist/39B7ChWwrWDs7zXlsu3MoP_songs.html,2295,6553913.0,1077,10297368.0
+dance,new-wave,James Hype,True,James Hype,2505.6,1.111,2236.8,325.6,268.8,/spotify/artist/43BxCL6t4c73BQnIJtry5v_songs.html,1304,10126217.0,460,13541656.0
+dance,new-wave,HUGEL,True,HUGEL,5496.5,5.561,4101.7,263.5,1394.7,/spotify/artist/5PlfkPxwCpRRWQJBxCa0By_songs.html,189,34483028.0,109,42242586.0
+dance,new-wave,Meduza,True,MEDUZA,5769.9,1.057,5266.6,23.5,503.3,/spotify/artist/0xRXCcSX89eobfrshSVdyu_songs.html,1156,11060885.0,222,22148251.0
+dance,new-wave,Lost Frequencies,True,Lost Frequencies,8996.5,2.228,8688.6,2005.1,307.9,/spotify/artist/7f5Zgnp2spUuuzKplmRkt7_songs.html,552,18467242.0,105,36503461.0
+dance,new-wave,Topic,True,Topic,5527.9,1.695,2390.6,31.0,3137.2,/spotify/artist/0u6GtibW46tFX7koQ6uNJZ_songs.html,676,16426448.0,317,22576619.0
+dance,new-wave,Purple Disco Machine,True,Purple Disco Machine,3246.0,0.79,2494.8,225.8,751.2,/spotify/artist/2WBJQGf1bT1kxuoqziH5g4_songs.html,2010,7318153.0,451,14934992.0
+dance,new-wave,Regard,True,Regard,3262.2,0.379,2998.4,1651.3,263.8,/spotify/artist/4ofCBoyEiGSePFAG500xev_songs.html,,,,
+dance,new-wave,Joel Corry,True,Joel Corry,4410.9,0.596,3925.5,232.7,485.5,/spotify/artist/6DgP9otnZw5z6daOntINxp_songs.html,2168,6849252.0,301,18601830.0
+dance,new-wave,Kungs,True,Kungs,3481.1,0.647,2959.1,726.2,522.0,/spotify/artist/7keGfmQR4X5w0two1xKZ7d_songs.html,1958,7498431.0,401,16546336.0
+dance,new-wave,Ofenbach,True,Ofenbach,3366.5,0.73,3030.8,636.6,335.7,/spotify/artist/4AKwRarlmsUlLjIwt38NLw_songs.html,1726,8249042.0,392,18344823.0
+dance,new-wave,Becky Hill,True,Becky Hill,5703.3,0.942,2217.9,445.6,3485.4,/spotify/artist/4EPJlUEBy49EX1wuFOvtjK_songs.html,1293,10148243.0,257,20058164.0
+dance,new-wave,RÜFÜS DU SOL,True,RÜFÜS DU SOL,4708.4,2.636,4650.9,4052.7,57.5,/spotify/artist/5Pb27ujIyYb33zBqVysBkj_songs.html,971,12859403.0,872,13408202.0
+dance,new-wave,Peggy Gou,False,,,,,,,,,,,
+dance,new-wave,Anyma,False,,,,,,,,,,,
+dance,new-wave,Porter Robinson,False,,,,,,,,,,,
+dance,new-wave,Excision,False,,,,,,,,,,,
+dance,new-wave,Black Coffee,False,,,,,,,,,,,
+dance,new-wave,Charlotte de Witte,False,,,,,,,,,,,
+dance,new-wave,Amelie Lens,False,,,,,,,,,,,
+dance,new-wave,Cloonee,False,,,,,,,,,,,
+dance,new-wave,Mau P,False,,,,,,,,,,,
+dance,new-wave,ACRAZE,False,,,,,,,,,,,
+pop,,Taylor Swift,True,Taylor Swift,134870.9,39.702,130853.7,119819.7,4017.2,/spotify/artist/06HL4z0CvFAxyc27GXpf02_songs.html,6,99665816.0,1,116229071.0
+pop,,Justin Bieber,True,Justin Bieber,83126.9,36.499,52218.7,31941.3,30908.2,/spotify/artist/1uNFoZAHBGtllmzznpCI3s_songs.html,1,126830552.0,1,146972758.0
+pop,,Bruno Mars,True,Bruno Mars,61440.6,29.699,44088.8,36600.8,17351.8,/spotify/artist/0du5cEVh5yTK9QJze8zA0C_songs.html,2,122116601.0,1,151079821.0
+pop,,Ed Sheeran,True,Ed Sheeran,66735.7,15.835,59588.8,48109.8,7146.9,/spotify/artist/6eUKZXaKkcviH0Ku9w2n3V_songs.html,10,92439885.0,2,102809026.0
+pop,,Ariana Grande,True,Ariana Grande,73673.0,42.366,62051.7,45429.7,11621.3,/spotify/artist/66CXWjxzNUsdJxJ2JdwvnR_songs.html,3,120473574.0,1,126970279.0
+pop,,Billie Eilish,True,Billie Eilish,60698.9,15.745,59755.6,53986.3,943.3,/spotify/artist/6qqNVTkY8uBg9cP3Jd7DAH_songs.html,20,76889868.0,1,108297865.0
+pop,,Dua Lipa,True,Dua Lipa,44122.7,13.909,29861.0,24543.0,14261.7,/spotify/artist/6M2wZ9GZgrQXHCFfjv46we_songs.html,25,73724847.0,3,78673675.0
+pop,,Harry Styles,True,Harry Styles,31352.1,11.769,31352.1,31352.1,0.0,/spotify/artist/6KImCVD70vtIoJWnq6nGn3_songs.html,37,64993386.0,13,72497079.0
+pop,,Olivia Rodrigo,True,Olivia Rodrigo,33584.2,32.298,33582.0,31174.8,2.2,/spotify/artist/1McMsnEElThX1knmY4oliG_songs.html,16,80203512.0,16,80203512.0
+pop,,Sabrina Carpenter,True,Sabrina Carpenter,26924.3,14.116,24667.3,24432.7,2257.0,/spotify/artist/74KM79TiuVKeVCqs8QtB0B_songs.html,41,61100065.0,4,90844193.0
+pop,,Miley Cyrus,True,Miley Cyrus,25073.8,7.298,21761.7,19411.4,3312.1,/spotify/artist/5YGY8feqx7naU7z4HrwZM6_songs.html,58,55717858.0,2,84140935.0
+pop,,Selena Gomez,True,Selena Gomez,27945.3,6.402,16590.9,11280.3,11354.5,/spotify/artist/0C8ZW7ezQVs4URX5aX7Kqx_songs.html,136,39597404.0,22,58879269.0
+pop,,Shawn Mendes,True,Shawn Mendes,30823.8,8.519,30109.9,23168.0,714.0,/spotify/artist/7n2wHs1TKAczGzO7Dd2rGr_songs.html,59,55116562.0,40,58793957.0
+pop,,Camila Cabello,True,Camila Cabello,22314.2,5.321,12796.8,6651.6,9517.4,/spotify/artist/4nDoRrQiYLoBzwC5BhVJzF_songs.html,85,47485240.0,57,49559592.0
+pop,,Halsey,True,Halsey,26710.7,6.891,14408.2,12840.5,12302.5,/spotify/artist/26VFTg2z8YR0cCuwLzESi2_songs.html,63,53574543.0,45,55640002.0
+pop,,Lana Del Rey,True,Lana Del Rey,45680.1,24.279,41421.5,37265.9,4258.6,/spotify/artist/00FQb4jTyendYWaN8pK0wa_songs.html,24,74434715.0,18,75843388.0
+pop,,Adele,True,Adele,30163.4,10.094,30163.4,30007.0,0.0,/spotify/artist/4dpARuHxo51G3z768sgnrY_songs.html,45,59891643.0,23,62764213.0
+pop,,Beyoncé,True,Beyoncé,36840.4,11.965,31235.1,22977.5,5605.3,/spotify/artist/6vWDO969PvNqNYHIOW5v0m_songs.html,42,60828459.0,6,78122541.0
+pop,,Rihanna,True,Rihanna,65228.6,30.362,48397.4,32796.3,16831.3,/spotify/artist/5pKCCKE2ajJHZ9KAiaK11H_songs.html,5,113973841.0,2,118147555.0
+pop,,Lady Gaga,True,Lady Gaga,39888.0,15.994,39296.5,25137.4,591.5,/spotify/artist/1HY2Jd0NmPuamShAr6KMms_songs.html,8,93798962.0,2,124637761.0
+pop,,Katy Perry,True,Katy Perry,30695.4,15.596,27586.3,21605.4,3109.1,/spotify/artist/6jJ0s89eD6GaHleKKya26X_songs.html,14,87852533.0,11,91425279.0
+pop,,Charlie Puth,True,Charlie Puth,19252.2,6.104,15417.8,9061.9,3834.4,/spotify/artist/6VuMaDnrHyPL1p4EHjYLi7_songs.html,86,47451242.0,58,50093170.0
+pop,,Sia,True,Sia,33214.5,16.502,22088.2,16557.2,11126.2,/spotify/artist/5WUlDfRSoLAfcVSX1WnrxN_songs.html,11,91611859.0,8,100120416.0
+pop,,Zara Larsson,True,Zara Larsson,15453.8,7.038,10174.6,7836.0,5279.2,/spotify/artist/1Xylc3o4UrD53lo9CvFvVg_songs.html,67,52491655.0,23,71288935.0
+pop,,Tate McRae,True,Tate McRae,20645.3,13.685,18690.5,16891.5,1954.8,/spotify/artist/45dkTj5sMRSjrmBSBeiHym_songs.html,73,51149305.0,26,59945963.0
+pop,,Gracie Abrams,True,Gracie Abrams,11186.2,8.174,10577.5,10242.6,608.7,/spotify/artist/4tuJ0bMpJh08umKkEXKUI5_songs.html,156,37523122.0,43,51497815.0
+pop,,Chappell Roan,True,Chappell Roan,9233.9,5.315,9109.5,9106.9,124.4,/spotify/artist/7GlBOeep6PqTfFi59PTUUN_songs.html,197,33791369.0,59,47355595.0
+pop,,Charli xcx,True,Charli xcx,15740.5,7.143,11106.7,7483.9,4633.8,/spotify/artist/25uiPmTg16RbhZWAqwLBy5_songs.html,293,27636206.0,56,46491335.0
+pop,,Lorde,True,Lorde,12329.9,3.555,11594.8,11155.9,735.1,/spotify/artist/163tK9Wjr9P9DmM0AVK7lm_songs.html,340,25360725.0,123,35073097.0
+pop,,Sam Smith,True,Sam Smith,30187.1,7.367,24833.8,18590.9,5353.3,/spotify/artist/2wY79sveU1sp5g7SokKOiI_songs.html,57,55775770.0,7,73972799.0
+pop,,Lewis Capaldi,True,Lewis Capaldi,14599.5,3.329,14599.5,14112.2,0.0,/spotify/artist/4GNC7GD6oZMSxPGyXy4MNB_songs.html,365,24167400.0,66,37776153.0
+pop,,Benson Boone,True,Benson Boone,10798.1,4.769,10798.1,10755.8,0.0,/spotify/artist/22wbnEMDvgVIAGdFeek6ET_songs.html,181,35080246.0,31,60310612.0
+pop,,Teddy Swims,True,Teddy Swims,10338.6,7.676,8944.3,8149.8,1394.2,/spotify/artist/33qOK5uJ8AR2xuQQAhHump_songs.html,114,42216439.0,44,51616484.0
+pop,,The Weeknd,True,The Weeknd,101713.4,42.732,81992.3,54009.2,19721.1,/spotify/artist/1Xyo4u8uXC1ZmMpatF05PJ_songs.html,4,120121667.0,1,126192069.0
+pop,,Imagine Dragons,True,Imagine Dragons,41794.8,9.805,39440.4,35115.7,2354.4,/spotify/artist/53XhwfbYqKCa1cC15pYq2q_songs.html,70,51866853.0,18,62801774.0
+pop,,Maroon 5,True,Maroon 5,37744.3,12.415,37519.5,24701.0,224.7,/spotify/artist/04gDigrS5kc9YWfZHwBETP_songs.html,21,76012887.0,14,81502388.0
+pop,,OneRepublic,True,OneRepublic,22132.3,6.237,20364.5,18323.9,1767.8,/spotify/artist/5Pwc4xIPtQLFEnJriah9YJ_songs.html,92,46061049.0,23,64167172.0
+pop,,Coldplay,True,Coldplay,49246.1,14.771,45157.6,40710.6,4088.5,/spotify/artist/4gzpq5DPGxSnKTe4SA8HAU_songs.html,13,88995886.0,4,101505654.0
+pop,,Ellie Goulding,True,Ellie Goulding,17600.7,6.393,12054.1,9186.4,5546.6,/spotify/artist/0X2BH1fck6amBIoJhDVmmJ_songs.html,75,50467649.0,45,56078971.0
+pop,,SZA,True,SZA,41352.5,20.33,26684.8,20963.5,14667.7,/spotify/artist/7tYKF4w9nC0nq9CsPZTHyP_songs.html,15,86495128.0,6,97852020.0
+pop,,Frank Ocean,True,Frank Ocean,26410.6,11.229,21798.8,20080.9,4611.7,/spotify/artist/2h93pZq0e7k5yf4dywlkpM_songs.html,141,39269581.0,96,40820285.0
+pop,,Post Malone,True,Post Malone,56986.2,11.897,50511.8,26166.6,6474.3,/spotify/artist/246dkjvS1zLTtiykXe5h60_songs.html,43,60575035.0,3,98466468.0
+pop,,Doja Cat,True,Doja Cat,32713.7,12.588,27105.9,20006.3,5607.8,/spotify/artist/5cj0lLjcoR7YOSnhnX0Po5_songs.html,51,57533618.0,5,76357864.0
+pop,,Demi Lovato,True,Demi Lovato,18083.8,4.474,12159.9,10137.1,5923.9,/spotify/artist/6S2OmqARrzebs0tKUEyXyp_songs.html,177,35397822.0,98,39144950.0
+pop,,Nick Jonas,True,Nick Jonas,3494.3,0.787,3249.2,1844.2,245.1,/spotify/artist/4Rxn7Im3LGfyRkY2FlHhWi_songs.html,1605,8722177.0,844,9784277.0
+pop,,One Direction,True,One Direction,30163.5,7.89,30163.5,30075.4,0.0,/spotify/artist/4AK6F7OLvEQ5QYCBNiQWHq_songs.html,110,42685063.0,26,61154815.0
+pop,,Little Mix,True,Little Mix,11228.2,1.822,9732.2,7101.0,1496.0,/spotify/artist/3e7awlrlDSwF3iM0WBjGMp_songs.html,753,15315123.0,287,19963380.0
+pop,,Jessie J,True,Jessie J,6219.4,2.251,6089.3,3075.5,130.1,/spotify/artist/2gsggkzM5R49q6jpPvazou_songs.html,413,22411587.0,304,23379270.0
+pop,,Bebe Rexha,True,Bebe Rexha,18192.0,4.952,6206.7,2857.3,11985.3,/spotify/artist/64M6ah0SkkRsnPGtGiRAbb_songs.html,118,41281359.0,37,49496274.0
+pop,,Anne-Marie,True,Anne-Marie,12986.8,2.839,5050.6,3823.4,7936.2,/spotify/artist/1zNqDE7qDGCsyzJwohVaoX_songs.html,227,30845712.0,61,41501481.0
+pop,,Rita Ora,True,Rita Ora,7754.2,1.246,3633.2,2859.5,4121.0,/spotify/artist/5CCwRZC6euC8Odo6y9X8jr_songs.html,1371,9808151.0,350,15748850.0
+pop,,Jason Derulo,True,Jason Derulo,18577.4,5.249,14153.4,8741.9,4424.0,/spotify/artist/07YZf4WDAMNwqr4jfgOZ8y_songs.html,149,38269809.0,77,43432503.0
+pop,,Pitbull,True,Pitbull,27795.8,12.699,19678.8,2532.7,8116.9,/spotify/artist/0TnOYISbd1XYRBk9myaseg_songs.html,28,72628851.0,13,89612836.0
+hip-hop,,Drake,True,Drake,146170.7,61.427,101114.5,57102.6,45056.3,/spotify/artist/3TVXtAsR1Inumwj472S9r4_songs.html,7,96131560.0,3,100057064.0
+hip-hop,,Eminem,True,Eminem,67260.8,18.196,56680.6,34237.9,10580.2,/spotify/artist/7dGJo4pcD2V6oG8kP0tJRR_songs.html,26,72905584.0,5,86389533.0
+hip-hop,,Kanye West,True,Kanye West,68584.7,24.08,49286.8,29893.8,19297.9,/spotify/artist/5K4W6rqBFWDnAN6FQUkS6x_songs.html,30,71806509.0,6,78581428.0
+hip-hop,,Kendrick Lamar,True,Kendrick Lamar,58819.2,16.477,42612.2,24299.4,16207.0,/spotify/artist/2YZyLoL8N0Wb9xBt1NhZWg_songs.html,31,69512314.0,4,112091210.0
+hip-hop,,Travis Scott,True,Travis Scott,68195.7,20.831,36920.6,26334.1,31275.1,/spotify/artist/0Y5tJX1MQlPlqiwlOH1tJY_songs.html,32,68803486.0,6,75557671.0
+hip-hop,,Juice WRLD,True,Juice WRLD,47963.0,11.69,35382.9,27597.5,12580.1,/spotify/artist/4MCBfE4596Uoi2O4DtmEMz_songs.html,250,29742818.0,92,39483073.0
+hip-hop,,XXXTENTACION,True,XXXTENTACION,41522.8,7.176,35343.7,28834.4,6179.1,/spotify/artist/15UsOTVnJzReFVN1VCnxy4_songs.html,229,30762232.0,67,42898057.0
+hip-hop,,Lil Uzi Vert,True,Lil Uzi Vert,33513.3,8.84,22086.1,17600.4,11427.2,/spotify/artist/4O15NlyKLIASxsJ0PrXPfz_songs.html,251,29698955.0,67,39580515.0
+hip-hop,,Future,True,Future,56666.6,19.032,29333.8,13450.0,27332.8,/spotify/artist/1RyvyyTE3xzB2ZywiAwp0i_songs.html,68,52446926.0,22,65628348.0
+hip-hop,,Young Thug,True,Young Thug,32181.2,9.433,10997.5,2988.6,21183.7,/spotify/artist/50co4Is1HCEo8bhOyUWKpn_songs.html,236,30290700.0,97,33656406.0
+hip-hop,,21 Savage,True,21 Savage,40312.1,9.349,16374.7,8119.1,23937.5,/spotify/artist/1URnnhqYAYcrqrcwql10ft_songs.html,117,41935536.0,17,66771445.0
+hip-hop,,Cardi B,True,Cardi B,23354.3,5.949,11348.0,4653.1,12006.3,/spotify/artist/4kYSro6naA4h99UJvo89HB_songs.html,200,33426255.0,84,38247799.0
+hip-hop,,Nicki Minaj,True,Nicki Minaj,45168.1,12.249,16898.6,10006.1,28269.5,/spotify/artist/0hCNtLu0JehylgoiP8L4Gh_songs.html,103,44095423.0,18,65680733.0
+hip-hop,,Megan Thee Stallion,True,Megan Thee Stallion,13706.5,5.221,8345.7,4999.2,5360.7,/spotify/artist/181bsRPaVXVlUKXrxwZfHK_songs.html,339,25515071.0,108,35834865.0
+hip-hop,,"Tyler, The Creator",True,"Tyler, The Creator",28389.1,8.025,25059.2,12124.4,3329.9,/spotify/artist/4V8LLVI7PbaPR0K2TGSxFF_songs.html,147,38633171.0,43,52930766.0
+hip-hop,,J. Cole,True,J. Cole,33529.8,11.139,25445.0,19795.6,8084.8,/spotify/artist/6l3HvQ5sa6mXTsMTB19rO5_songs.html,130,40031911.0,45,48760887.0
+hip-hop,,Lil Baby,True,Lil Baby,37579.0,10.76,19827.9,9540.4,17751.0,/spotify/artist/5f7VJjfbwm532GiveGC0ZK_songs.html,204,33199113.0,76,41194598.0
+hip-hop,,Gunna,True,Gunna,29726.0,10.206,13445.7,8584.1,16280.3,/spotify/artist/2hlmm7s2ICUX0LVIhVFlZQ_songs.html,187,34517459.0,65,43236433.0
+hip-hop,,Playboi Carti,True,Playboi Carti,27125.8,9.921,16227.8,10656.9,10897.9,/spotify/artist/699OTQXzgjhIYAHMy9RyPD_songs.html,108,43432879.0,27,62424456.0
+hip-hop,,Don Toliver,True,Don Toliver,22494.5,28.034,14354.2,9641.0,8140.3,/spotify/artist/4Gso3d4CscCijv0lmajZWs_songs.html,69,52386294.0,65,52386294.0
+hip-hop,,Metro Boomin,True,Metro Boomin,30129.0,8.794,14647.6,123.8,15481.3,/spotify/artist/0iEtIxbK0KxaSlF7G42ZOp_songs.html,102,44214759.0,17,64728517.0
+hip-hop,,Jack Harlow,True,Jack Harlow,13300.2,3.377,8806.4,5897.7,4493.7,/spotify/artist/2LIk90788K0zvyj2JJVwkJ_songs.html,383,23468741.0,29,59210566.0
+hip-hop,,Lil Nas X,True,Lil Nas X,13326.7,1.81,13268.5,7571.0,58.1,/spotify/artist/7jVv8c5Fj3E9VhNjxT4snq_songs.html,619,17184588.0,61,37597256.0
+hip-hop,,Central Cee,True,Central Cee,10679.6,3.813,6939.1,5280.1,3740.5,/spotify/artist/5H4yInM5zmHqpKIoMNAx4r_songs.html,446,21043515.0,78,40321501.0
+hip-hop,,A$AP Rocky,True,A$AP Rocky,25599.6,9.1,15755.7,6758.1,9843.9,/spotify/artist/13ubrt8QOOCPljQ2FL1Kca_songs.html,145,38826763.0,69,47505466.0
+hip-hop,,Childish Gambino,True,Childish Gambino,13873.2,5.171,12839.0,11746.6,1034.2,/spotify/artist/73sIBHcqh3Z3NyqHKZ7FOL_songs.html,208,32570335.0,151,33775066.0
+hip-hop,,Logic,True,Logic,13094.2,1.408,10635.9,5665.0,2458.3,/spotify/artist/4xRYI6VqpkE3UwrDrAZL8L_songs.html,1556,8956056.0,431,13970820.0
+hip-hop,,NF,True,NF,14271.2,2.963,14208.7,12700.4,62.5,/spotify/artist/6fOMl44jA4Sp5b9PpYCkzz_songs.html,1062,11910977.0,275,19447227.0
+hip-hop,,Flo Rida,True,Flo Rida,17372.4,6.823,12735.1,4605.5,4637.3,/spotify/artist/0jnsk9HBra6NMjO2oANoPY_songs.html,127,40404759.0,88,46025547.0
+hip-hop,,Black Eyed Peas,True,Black Eyed Peas,16994.2,8.18,16430.6,12670.7,563.6,/spotify/artist/1yxSLGMDHlW21z4YXirZDS_songs.html,40,61153598.0,26,67671780.0
+hip-hop,,Sean Paul,True,Sean Paul,19608.8,9.227,10564.8,4845.6,9044.0,/spotify/artist/3Isy6kedDrgPYoTS1dazA9_songs.html,55,56495375.0,31,64638835.0
+hip-hop,,Ice Spice,True,Ice Spice,4132.3,0.968,2167.8,1274.1,1964.4,/spotify/artist/3LZZPxNDGDFVSIPqf4JuEf_songs.html,1222,10608652.0,49,47203544.0
+hip-hop,,Sexyy Red,True,Sexyy Red,4274.7,2.132,1657.4,1129.8,2617.3,/spotify/artist/3DbwFQlvLxRSi2uX8mf81A_songs.html,585,17861848.0,105,36995746.0
+hip-hop,,GloRilla,True,GloRilla,3881.5,2.285,2184.7,982.9,1696.8,/spotify/artist/2qoQgPAilErOKCwE2Y8wOG_songs.html,764,15220240.0,166,28822517.0
+hip-hop,,Yeat,True,Yeat,11075.2,6.491,9952.5,8301.6,1122.8,/spotify/artist/3qiHUAX7zY4Qnjx8TNUzVx_songs.html,587,17844730.0,149,28149740.0
+hip-hop,,Ken Carson,True,Ken Carson,5244.7,2.872,4736.7,4222.3,508.0,/spotify/artist/3gBZUcNeVumkeeJ19CY2sX_songs.html,2193,6783764.0,882,10775792.0
+hip-hop,,Destroy Lonely,True,Destroy Lonely,2659.1,1.285,2134.7,1960.7,524.4,/spotify/artist/1HPW4jeRjXBFRoUnSvBzoD_songs.html,,,,
+hip-hop,,Lil Durk,True,Lil Durk,16130.2,5.205,7272.3,3126.1,8858.0,/spotify/artist/3hcs9uc56yIGFCSy9leWe7_songs.html,562,18306873.0,92,34773282.0
+hip-hop,,Kodak Black,True,Kodak Black,18703.3,8.796,12510.6,8301.4,6192.7,/spotify/artist/46SHBwWsqBkxI7EeeBEQG7_songs.html,167,36470857.0,99,36620331.0
+hip-hop,,YoungBoy Never Broke Again,True,YoungBoy Never Broke Again,21485.9,9.713,16434.9,14598.1,5051.0,/spotify/artist/7wlFDEWiM5OoIAt8RSli8b_songs.html,462,20611422.0,288,21034317.0
+hip-hop,,Rod Wave,True,Rod Wave,8777.1,3.883,8405.3,7080.6,371.8,/spotify/artist/45TgXXqMDdF8BkjA83OM7z_songs.html,2129,6939771.0,826,10144129.0
+hip-hop,,Polo G,True,Polo G,15666.4,2.693,11157.7,7342.8,4508.7,/spotify/artist/6AgTAQt8XS6jRWi4sX7w49_songs.html,929,13266465.0,170,24908452.0
+hip-hop,,A Boogie Wit da Hoodie,True,A Boogie Wit da Hoodie,17556.2,5.335,11983.6,6796.0,5572.6,/spotify/artist/31W5EY0aAly4Qieq6OFu6I_songs.html,400,22955776.0,213,23061599.0
+hip-hop,,NAV,True,NAV,8723.2,1.267,5739.7,1890.1,2983.5,/spotify/artist/7rkW85dBwwrJtlHRDkJDAC_songs.html,1377,9769930.0,203,24009796.0
+hip-hop,,Bryson Tiller,True,Bryson Tiller,14709.4,5.39,9899.6,9488.9,4809.8,/spotify/artist/2EMAnMvWE2eb56ToJVfCWs_songs.html,380,23536132.0,169,28259185.0
+hip-hop,,PARTYNEXTDOOR,True,PARTYNEXTDOOR,15790.0,8.734,11797.0,7956.7,3993.0,/spotify/artist/2HPaUgqeutzr3jx5a9WyDV_songs.html,269,28871000.0,91,38820076.0
+hip-hop,,Ty Dolla $ign,True,Ty Dolla $ign,28171.7,7.967,5282.5,318.5,22889.2,/spotify/artist/7c0XG5cIJTrrAgEC3ULPiq_songs.html,175,35706050.0,40,52532512.0
+hip-hop,,2 Chainz,True,2 Chainz,14300.3,2.81,4179.2,906.2,10121.1,/spotify/artist/17lzZA2AlOHwCwFALHttmp_songs.html,1189,10817428.0,518,13825486.0
+hip-hop,,Gucci Mane,True,Gucci Mane,16564.1,6.231,8507.9,1741.8,8056.1,/spotify/artist/13y7CgLHjMVRMDqxdx0Xdo_songs.html,317,26371671.0,316,26371671.0
+hip-hop,,Lil Wayne,True,Lil Wayne,42149.7,14.157,16995.3,4224.7,25154.4,/spotify/artist/55Aa2cqylxrFIXC767Z865_songs.html,84,48483657.0,43,52904090.0
+hip-hop,,Snoop Dogg,True,Snoop Dogg,21578.8,7.313,8885.5,2720.7,12693.3,/spotify/artist/7hJcb9fa4alzcOq3EaNPoG_songs.html,146,38804470.0,109,38804470.0
+rock,,Metallica,True,Metallica,19792.4,8.22,19711.9,19587.8,80.6,/spotify/artist/2ye2Wgw4gimLv2eAKyk1NB_songs.html,202,33298168.0,144,34523685.0
+rock,,AC/DC,True,AC/DC,18014.0,7.033,18014.0,18014.0,0.0,/spotify/artist/711MCceyCBcFnzjGY4Q7Un_songs.html,188,34512457.0,77,40609655.0
+rock,,Queen,True,Queen,30657.9,11.938,30555.0,28061.3,102.9,/spotify/artist/1dfeR4HaWDbWqFHLkxsg1d_songs.html,46,59837020.0,28,66924652.0
+rock,,Guns N' Roses,True,Guns N' Roses,14625.5,6.38,14625.5,14624.7,0.0,/spotify/artist/3qm84nBOXUEQ2vnTfUTTFC_songs.html,143,39004958.0,113,40466873.0
+rock,,Nirvana,True,Nirvana,17303.4,7.267,17303.4,17303.4,0.0,/spotify/artist/6olE6TJLqED3rqDCT0FyPh_songs.html,153,37680268.0,122,39916525.0
+rock,,Linkin Park,True,Linkin Park,36108.8,19.01,34219.2,32905.3,1889.6,/spotify/artist/6XyY86QOPPrYVGvF9ch6wz_songs.html,62,53874438.0,29,60369972.0
+rock,,Arctic Monkeys,True,Arctic Monkeys,29979.6,12.637,29979.6,29949.4,0.0,/spotify/artist/7Ln80lUS6He07XvHI8qqHH_songs.html,48,58406362.0,36,58623939.0
+rock,,Red Hot Chili Peppers,True,Red Hot Chili Peppers,23258.4,7.756,23258.4,23257.0,0.0,/spotify/artist/0L8ExT028jH3ddEcZwqJJ5_songs.html,113,42320575.0,71,48563883.0
+rock,,Foo Fighters,True,Foo Fighters,11119.4,3.479,11114.7,11103.6,4.6,/spotify/artist/7jy3rLJdDQY21OgRLCZ9sD_songs.html,384,23390653.0,231,24033914.0
+rock,,Green Day,True,Green Day,16501.9,5.816,16377.6,16376.2,124.3,/spotify/artist/7oPftvlwr6VrsViSDV7fJY_songs.html,139,39296619.0,95,44676178.0
+rock,,blink-182,True,blink-182,11308.6,3.535,11170.6,11127.5,138.1,/spotify/artist/6FBDaR13swtiWwGhX1WQsP_songs.html,529,18942550.0,268,22103116.0
+rock,,Twenty One Pilots,True,Twenty One Pilots,23746.1,7.59,23448.2,23382.7,298.0,/spotify/artist/3YQKmKGau1PzlVlkL1iodx_songs.html,144,38848390.0,105,41731612.0
+rock,,Panic! At The Disco,True,Panic! At The Disco,14935.7,3.392,13928.8,13321.3,1007.0,/spotify/artist/20JZFwl6HVl6yg8a4H3ZqK_songs.html,356,24728110.0,165,27605878.0
+rock,,Fall Out Boy,True,Fall Out Boy,15014.2,4.872,13713.5,12839.4,1300.7,/spotify/artist/4UXqAaa6dQYAk18Lv7PEgX_songs.html,253,29508203.0,129,35668411.0
+rock,,My Chemical Romance,True,My Chemical Romance,10967.7,4.598,10967.7,10918.3,0.0,/spotify/artist/7FBcuc1gsnv6Y1nwFtNRCb_songs.html,536,18847105.0,389,20474332.0
+rock,,Paramore,True,Paramore,12466.2,5.856,12466.2,12400.7,0.0,/spotify/artist/74XFHRwlV6OrjEM0A2NCMF_songs.html,196,33835793.0,141,37168200.0
+rock,,The Killers,True,The Killers,11496.5,4.864,11495.8,11291.1,0.7,/spotify/artist/0C0XlULifJtAgn6ZNCW2eu_songs.html,173,35855582.0,142,37525066.0
+rock,,Muse,True,Muse,9800.8,3.424,9791.4,9740.7,9.5,/spotify/artist/12Chz98pHFMPJEknJQMWvI_songs.html,553,18453792.0,380,22460564.0
+rock,,Radiohead,True,Radiohead,18033.7,10.356,18030.6,17959.9,3.0,/spotify/artist/4Z8W4fKeB5YxbusRsdQVPb_songs.html,88,46770531.0,76,47324027.0
+rock,,Oasis,True,Oasis,12162.9,5.717,12162.9,12160.0,0.0,/spotify/artist/2DaxqgrOhkeH0fpeiQq2f4_songs.html,178,35353517.0,81,47448129.0
+rock,,The Beatles,True,The Beatles,27489.1,7.869,27486.9,27481.4,2.2,/spotify/artist/3WrFJ7ztbogyGnTHbHJFl2_songs.html,214,32086674.0,78,38449903.0
+rock,,Led Zeppelin,True,Led Zeppelin,10412.1,2.949,10412.1,10412.1,0.0,/spotify/artist/36QJpDe2go2KgaRleHCDTp_songs.html,508,19463268.0,294,22951909.0
+rock,,Pink Floyd,True,Pink Floyd,14185.1,6.379,14185.1,14179.4,0.0,/spotify/artist/0k17h0D3J5VfsdmQ1iZtE9_songs.html,267,28904100.0,232,29086093.0
+rock,,The Rolling Stones,True,The Rolling Stones,13176.0,3.85,13141.6,12933.3,34.4,/spotify/artist/22bE4uQ6baNwSHPVcDxLCe_songs.html,304,27151562.0,138,30693049.0
+rock,,Bon Jovi,True,Bon Jovi,11515.0,5.184,11441.7,11302.7,73.3,/spotify/artist/58lV9VcRSjABbAbfWS6skp_songs.html,194,34328416.0,143,36802715.0
+rock,,Journey,True,Journey,6655.9,2.405,6655.9,6551.9,0.0,/spotify/artist/0rvjqX7ttXeg3mTy8Xscbt_songs.html,426,21959719.0,194,31463163.0
+rock,,Eagles,True,Eagles,8554.6,5.5,8554.6,8554.6,0.0,/spotify/artist/0ECwFtbIWEVNwjlrfc6xoL_songs.html,109,43145434.0,85,46887140.0
+rock,,Fleetwood Mac,True,Fleetwood Mac,17937.8,7.845,17937.4,17936.8,0.4,/spotify/artist/08GQAI4eElDnROBrJRGE0X_songs.html,89,46662659.0,50,54188220.0
+rock,,Elton John,True,Elton John,20154.9,10.332,18400.7,12958.4,1754.1,/spotify/artist/3PhoLpVuITZKcymswpck5b_songs.html,35,66980277.0,16,74153795.0
+rock,,Billy Joel,True,Billy Joel,9907.7,3.384,9866.7,9821.7,41.0,/spotify/artist/6zFYqv1mOsgBRQbae3JJ9e_songs.html,262,29050950.0,132,35817482.0
+rock,,U2,True,U2,11234.6,4.346,10607.0,10346.4,627.6,/spotify/artist/51Blml2LZPmy7TTiAg47vQ_songs.html,354,24832383.0,233,25331334.0
+rock,,Bastille,True,Bastille,9753.7,2.23,6308.7,5800.7,3445.0,/spotify/artist/7EQ0qTo7fWT7DPxmxtSYEc_songs.html,390,23326825.0,183,26610747.0
+rock,,The Lumineers,True,The Lumineers,10042.2,2.077,9555.9,9516.1,486.2,/spotify/artist/16oZKvXb6WkQlVAjwo2Wbg_songs.html,655,16599649.0,165,28855344.0
+rock,,Hozier,True,Hozier,17442.5,5.844,16772.1,16357.6,670.4,/spotify/artist/2FXC3k01G6Gw61bmprjgqS_songs.html,128,40394648.0,32,57616097.0
+rock,,Noah Kahan,True,Noah Kahan,16037.7,14.899,15265.8,12950.5,772.0,/spotify/artist/2RQXRUsr4IW1f3mKyKsy4B_songs.html,170,36181442.0,86,37900933.0
+rock,,ABBA,True,ABBA,13997.0,6.365,13997.0,13997.0,0.0,/spotify/artist/0LcJLqbBmaGUft1e9Mm8HV_songs.html,135,39597842.0,87,45956945.0
+rock,,Bob Marley & The Wailers,True,Bob Marley & The Wailers,15199.2,4.427,15043.4,14410.8,155.8,/spotify/artist/2QsynagSdAqZj3U9HgDzjD_songs.html,429,21698122.0,170,29094145.0
+rock,,Creedence Clearwater Revival,True,Creedence Clearwater Revival,11966.9,4.085,11912.6,11907.9,54.3,/spotify/artist/3IYUhFvPQItj6xySrBmZkd_songs.html,247,29924596.0,92,38637577.0
+rock,,The Police,True,The Police,8559.0,3.652,8558.9,8543.2,0.1,/spotify/artist/5NGO30tJxFlKixkPSgXcFE_songs.html,150,38130705.0,61,50538889.0
+rock,,Dire Straits,True,Dire Straits,8510.2,4.726,8510.2,8509.6,0.0,/spotify/artist/0WwSkZ7LtFUFjGjMZBMt6T_songs.html,300,27309499.0,265,27309499.0
+rock,,The 1975,True,The 1975,10991.6,4.927,10834.2,10811.7,157.4,/spotify/artist/3mIj9lX2MWuHmhNCA7LSCW_songs.html,385,23385762.0,341,23385762.0
+rock,,Glass Animals,True,Glass Animals,9002.2,2.695,8985.7,8379.8,16.5,/spotify/artist/4yvcSjfu4PC0CYQyLy4wSq_songs.html,391,23269461.0,132,29182886.0
+rock,,Milky Chance,True,Milky Chance,5270.3,1.391,5261.7,4941.6,8.6,/spotify/artist/1hzfo8twXdOegF3xireCYs_songs.html,831,14373075.0,417,19088433.0
+rock,,Kaleo,True,KALEO,3684.1,1.117,3684.1,3684.1,0.0,/spotify/artist/7jdFEYD2LTYjfwxOdlVjmc_songs.html,1109,11554330.0,471,17159684.0
+rock,,X Ambassadors,True,X Ambassadors,5957.5,0.939,3299.5,2656.2,2657.9,/spotify/artist/3NPpFNZtSTHheNBaWC82rB_songs.html,1472,9300447.0,398,14934403.0
+rock,,AJR,True,AJR,5812.7,0.974,5458.0,5113.9,354.7,/spotify/artist/6s22t5Y3prQHyaHWUN1R1C_songs.html,2241,6691693.0,576,11478322.0
+rock,,lovelytheband,False,,,,,,,,,,,
+rock,,Mother Mother,True,Mother Mother,4135.8,1.279,4135.8,4127.4,0.0,/spotify/artist/0e86yPdC41PGRkLp2Q1Bph_songs.html,2217,6734900.0,1008,8600568.0
+rock,,Cage The Elephant,True,Cage The Elephant,6513.1,1.642,6513.1,6418.7,0.0,/spotify/artist/26T3LtbuGT1Fu9m0eRq5X3_songs.html,821,14519496.0,401,18343382.0
+country,,Morgan Wallen,True,Morgan Wallen,33570.1,13.239,28588.1,25539.7,4981.9,/spotify/artist/4oUHIQIBe0LHzYfvXNW4QM_songs.html,215,32082221.0,59,46385773.0
+country,,Luke Combs,True,Luke Combs,20276.7,6.659,18529.1,17689.0,1747.6,/spotify/artist/718COspgdWOnwOFpJHRZHS_songs.html,425,22007043.0,114,34881535.0
+country,,Zach Bryan,True,Zach Bryan,21432.1,9.922,21374.9,17153.0,57.1,/spotify/artist/40ZNYROS4zLfyyBSs2PGe2_songs.html,330,25829528.0,119,34463168.0
+country,,Chris Stapleton,True,Chris Stapleton,12562.5,5.13,10565.4,10476.0,1997.1,/spotify/artist/4YLtscXsxbVgi031ovDDdh_songs.html,351,24975252.0,197,26834473.0
+country,,Luke Bryan,True,Luke Bryan,9621.4,2.225,8093.8,7975.6,1527.6,/spotify/artist/0BvkDsjIUla7X0k6CSWh1I_songs.html,1245,10464574.0,601,13359939.0
+country,,Blake Shelton,True,Blake Shelton,5770.6,3.097,4806.8,3842.9,963.8,/spotify/artist/1UTPBmNbXNTittyMJrNkvw_songs.html,1185,10831074.0,329,21028245.0
+country,,Jason Aldean,True,Jason Aldean,7816.4,2.375,7532.8,6911.7,283.6,/spotify/artist/3FfvYsEGaIb52QPXhg4DcH_songs.html,1324,10035254.0,698,12793394.0
+country,,Kenny Chesney,True,Kenny Chesney,5161.1,1.067,4925.9,4244.8,235.2,/spotify/artist/3grHWM9bx2E9vwJCdlRv9O_songs.html,2077,7111882.0,867,11929223.0
+country,,Tim McGraw,True,Tim McGraw,5607.9,1.608,4802.0,3682.7,805.9,/spotify/artist/6roFdX1y5BYSbp60OTJWMd_songs.html,1389,9694572.0,590,14643751.0
+country,,Keith Urban,True,Keith Urban,4242.4,0.695,3600.2,2834.3,642.3,/spotify/artist/0u2FHSq3ln94y5Q57xazwf_songs.html,,,,
+country,,Carrie Underwood,True,Carrie Underwood,4896.1,1.456,3941.1,3701.3,955.0,/spotify/artist/4xFUf1FHVy696Q1JQZMTRj_songs.html,1215,10640060.0,663,11844710.0
+country,,Miranda Lambert,True,Miranda Lambert,3959.8,1.176,2861.4,2558.6,1098.4,/spotify/artist/66lH4jAE7pqPlOlzUKbwA0_songs.html,1915,7610054.0,847,10256405.0
+country,,Kacey Musgraves,True,Kacey Musgraves,5851.8,2.532,3710.2,3395.5,2141.5,/spotify/artist/70kkdajctXSbqSMJbQO424_songs.html,629,17001552.0,182,27365334.0
+country,,Shania Twain,True,Shania Twain,5004.7,2.29,4442.9,4186.6,561.8,/spotify/artist/5e4Dhzv426EvQe3aDb64jL_songs.html,668,16505401.0,352,20047253.0
+country,,Dolly Parton,True,Dolly Parton,5484.9,3.693,4547.9,3305.3,937.0,/spotify/artist/32vWCbZh0xZ4o9gkz4PsEU_songs.html,309,26979044.0,148,36851845.0
+country,,Johnny Cash,True,Johnny Cash,7775.8,2.006,6672.4,6128.3,1103.4,/spotify/artist/6kACVPfCOnqzgfEF5ryl0x_songs.html,987,12618640.0,592,13632777.0
+country,,Willie Nelson,True,Willie Nelson,4257.5,1.537,1898.7,1365.7,2358.8,/spotify/artist/5W5bDNCqJ1jbCgTxDD0Cb3_songs.html,1715,8328338.0,568,14219269.0
+country,,George Strait,True,George Strait,5504.0,2.118,5333.6,5235.8,170.3,/spotify/artist/5vngPClqofybhPERIqQMYd_songs.html,1440,9477997.0,1052,10348227.0
+country,,Alan Jackson,True,Alan Jackson,5175.4,2.195,4816.7,4259.6,358.7,/spotify/artist/4mxWe1mtYIYfP040G38yvS_songs.html,1418,9590624.0,884,12121253.0
+country,,Florida Georgia Line,True,Florida Georgia Line,10128.1,1.42,6619.8,4686.5,3508.2,/spotify/artist/3b8QkneNDz4JHKKKlLgYZg_songs.html,1456,9379605.0,505,13886025.0
+country,,Dan + Shay,True,Dan + Shay,5760.5,2.186,5565.0,4002.9,195.5,/spotify/artist/7z5WFjZAIYejWy0NI5lv4T_songs.html,1015,12337327.0,388,18547976.0
+country,,Kane Brown,True,Kane Brown,7296.1,1.108,4590.5,2777.6,2705.6,/spotify/artist/3oSJ7TBVCWMDMiYjXNiCKE_songs.html,1414,9595969.0,418,18066809.0
+country,,Thomas Rhett,True,Thomas Rhett,7623.9,1.591,6986.5,5526.6,637.5,/spotify/artist/6x2LnllRG5uGarZMsD4iO8_songs.html,1090,11693350.0,520,16346595.0
+country,,Sam Hunt,True,Sam Hunt,4707.1,0.676,4486.1,4486.1,221.0,/spotify/artist/2kucQ9jQwuD8jWdtR9Ef38_songs.html,,,,
+country,,Bailey Zimmerman,True,Bailey Zimmerman,4199.2,1.946,3742.4,3479.4,456.9,/spotify/artist/3win9vGIxFfBRag9S63wwf_songs.html,1213,10649048.0,516,16608913.0
+country,,Jelly Roll,True,Jelly Roll,6673.5,2.169,4299.6,3224.3,2373.8,/spotify/artist/19k8AgwwTSxeaxkOuCQEJs_songs.html,809,14740257.0,159,31608967.0
+country,,Lainey Wilson,True,Lainey Wilson,3267.5,1.888,2251.7,2188.6,1015.7,/spotify/artist/6tPHARSq45lQ8BSALCfkFC_songs.html,1198,10776983.0,653,13541651.0
+country,,Megan Moroney,True,Megan Moroney,2971.6,1.97,2913.6,2794.6,58.0,/spotify/artist/5Ppie0uPnbnvGBYRwYmlt0_songs.html,1861,7811494.0,975,11007729.0
+country,,Ella Langley,True,Ella Langley,5458.3,9.258,4595.0,3709.5,863.3,/spotify/artist/6BRxQ8cD3eqnrVj6WKDok8_songs.html,218,31741453.0,181,32824426.0
+country,,Shaboozey,True,Shaboozey,4039.7,2.393,3572.8,2816.6,466.9,/spotify/artist/3y2cIKLjiOlp1Np37WiUdH_songs.html,664,16517309.0,110,35811664.0
+country,,Tyler Childers,True,Tyler Childers,6584.2,1.996,6458.0,5591.4,126.2,/spotify/artist/13ZEDW6vyBF12HYcZRr4EV_songs.html,1234,10549297.0,610,13302962.0
+country,,HARDY,True,HARDY,3853.3,1.102,2465.7,1971.2,1387.6,/spotify/artist/5QNm7E7RU2m64l6Gliu8Oy_songs.html,2446,6208626.0,800,11792487.0
+country,,Eric Church,True,Eric Church,5669.9,1.106,4688.2,4648.0,981.8,/spotify/artist/2IvkS5MXK0vPGnwyJsrEyV_songs.html,2149,6888487.0,734,13021035.0
+country,,Dierks Bentley,True,Dierks Bentley,3413.3,0.619,3180.3,2631.5,232.9,/spotify/artist/7x8nK0m0cP2ksQf0mjWdPS_songs.html,,,,
+country,,Brad Paisley,True,Brad Paisley,2463.3,0.602,2385.6,1752.9,77.8,/spotify/artist/13YmWQJFwgZrd4bf5IjMY4_songs.html,,,,
+country,,Rascal Flatts,True,Rascal Flatts,3948.5,1.285,3831.7,3711.7,116.9,/spotify/artist/0a1gHP0HAqALbEyxaD5Ngn_songs.html,1273,10270371.0,822,12938971.0
+country,,Lady A,True,Lady A,3357.7,1.545,3213.3,3205.3,144.4,/spotify/artist/32WkQRZEVKSzVAAYqukAEA_songs.html,937,13205342.0,834,13934220.0
+country,,Zac Brown Band,True,Zac Brown Band,6045.9,1.374,5711.0,4704.5,334.9,/spotify/artist/6yJCxee7QumYr820xdIsjo_songs.html,1558,8951554.0,654,14262517.0
+country,,Old Dominion,True,Old Dominion,3358.2,0.438,3311.9,3247.9,46.2,/spotify/artist/6y8XlgIV8BLlIg1tT1R10i_songs.html,,,,
+country,,Parker McCollum,True,Parker McCollum,1986.5,0.749,1874.6,1858.7,111.9,/spotify/artist/0Z8XVUAOBPM4x12wKnFHEQ_songs.html,,,,
+country,,Cole Swindell,True,Cole Swindell,2522.1,0.411,2496.2,2219.5,25.9,/spotify/artist/1mfDfLsMxYcOOZkzBxvSVW_songs.html,,,,
+country,,Dustin Lynch,True,Dustin Lynch,2501.4,0.376,2445.6,1845.5,55.7,/spotify/artist/1dID9zgn0OV0Y8ud7Mh2tS_songs.html,,,,
+country,,Brett Young,True,Brett Young,2634.9,0.473,2465.3,2394.9,169.6,/spotify/artist/0fiWOxhsBsQQvFDtxUQWo0_songs.html,,,,
+country,,Russell Dickerson,True,Russell Dickerson,1911.0,0.474,1792.3,1562.0,118.7,/spotify/artist/1E2AEtxaFaJtH0lO7kgNKw_songs.html,,,,
+country,,Jordan Davis,True,Jordan Davis,4273.5,1.842,4186.6,3290.1,86.9,/spotify/artist/77kULmXAQ6vWer7IIHdGzI_songs.html,1137,11257930.0,581,16992826.0
+country,,Chase Rice,False,,,,,,,,,,,
+country,,Chris Young,True,Chris Young,2968.1,0.574,2794.5,2211.5,173.5,/spotify/artist/4BYxqVkZyFjtik7crYLg5Q_songs.html,,,,
+country,,Lee Brice,True,Lee Brice,3532.4,0.778,3481.8,3175.0,50.5,/spotify/artist/5Zq7R5qmi58ByYyBQTlNuk_songs.html,,,,
+country,,Kelsea Ballerini,True,Kelsea Ballerini,3691.7,0.805,2803.4,2175.6,888.3,/spotify/artist/3RqBeV12Tt7A8xH3zBDDUF_songs.html,1841,7860608.0,649,10785406.0
+country,,Maren Morris,True,Maren Morris,5336.6,0.74,2170.1,1831.0,3166.5,/spotify/artist/6WY7D3jk8zTrHtmkqqo5GI_songs.html,1199,10770386.0,432,14821271.0
+latin,,Bad Bunny,True,Bad Bunny,133835.2,51.274,87526.8,52408.2,46308.3,/spotify/artist/4q3ewBCX7sLwd24euuV69X_songs.html,9,92578056.0,2,123934765.0
+latin,,Karol G,True,KAROL G,41299.4,23.905,32930.8,16339.2,8368.7,/spotify/artist/790FomKkXshlbRYZFtlgla_songs.html,27,72762185.0,21,72778564.0
+latin,,Feid,True,Feid,36705.9,16.355,20021.1,10478.2,16684.7,/spotify/artist/2LRoIwlKmHjgvigdNGBHNo_songs.html,155,37530479.0,53,46407503.0
+latin,,Shakira,True,Shakira,33875.9,13.977,26124.4,11816.4,7751.5,/spotify/artist/0EmeFodog0BfCgMzAIvKQp_songs.html,17,79247995.0,3,107041736.0
+latin,,Peso Pluma,True,Peso Pluma,35911.2,19.318,20407.8,4211.9,15503.4,/spotify/artist/12GqGscKJx3aE4t07u7eVZ_songs.html,96,45154185.0,27,59429724.0
+latin,,J Balvin,True,J Balvin,57073.1,16.702,26579.1,8229.5,30494.0,/spotify/artist/1vyhD5VmyZ7KMfW5gqLgo5_songs.html,29,72258346.0,11,85751171.0
+latin,,Maluma,True,Maluma,36742.6,12.693,20579.0,12301.9,16163.6,/spotify/artist/1r4hJ1h58CWwUQe3MxPuau_songs.html,79,49028420.0,56,51535131.0
+latin,,Daddy Yankee,True,Daddy Yankee,43899.8,18.049,20319.5,11553.0,23580.3,/spotify/artist/4VMYDCV2IEDYJArk749S6m_songs.html,33,68462885.0,22,68887865.0
+latin,,Ozuna,True,Ozuna,50474.7,18.366,21609.8,9207.0,28864.9,/spotify/artist/1i8SpTcr7yvPOmcqrbnVXY_songs.html,64,53241245.0,40,53667513.0
+latin,,Anuel AA,True,Anuel AA,44301.5,38.349,20841.8,7230.3,23459.7,/spotify/artist/2R21vXR83lH98kGeO99Y66_songs.html,66,52937030.0,66,52937030.0
+latin,,Rauw Alejandro,True,Rauw Alejandro,43203.2,17.354,26510.4,11144.5,16692.8,/spotify/artist/1mcTU81TzQhprhouKaTkpq_songs.html,54,56496157.0,33,61676420.0
+latin,,Myke Towers,True,Myke Towers,36008.4,16.991,15193.6,10199.3,20814.8,/spotify/artist/7iK8PXO48WeuP03g8YR51W_songs.html,91,46127229.0,48,47235005.0
+latin,,Young Miko,True,Young Miko,6906.0,3.158,2362.4,1487.4,4543.5,/spotify/artist/3qsKSpcV3ncke3hw52JSMB_songs.html,532,18864092.0,105,33633855.0
+latin,,Becky G,True,Becky G,13262.5,3.215,9154.6,2273.7,4107.8,/spotify/artist/4obzFoKoKRHIphyHzJ35G3_songs.html,268,28871859.0,78,36514621.0
+latin,,Natti Natasha,True,NATTI NATASHA,9253.3,2.132,3690.8,704.8,5562.5,/spotify/artist/1GDbiv3spRmZ1XdM1jQbT7_songs.html,684,16259962.0,331,17498549.0
+latin,,Rosalía,True,ROSALÍA,15245.2,4.692,10614.4,5593.5,4630.8,/spotify/artist/7ltDVBr6mKbRvohxheJ9h1_songs.html,315,26464149.0,47,46715627.0
+latin,,Sebastian Yatra,True,Sebastian Yatra,17014.3,3.824,11404.4,4631.5,5609.9,/spotify/artist/07YUOmWljBTXwIseAUd9TW_songs.html,405,22839085.0,137,28235688.0
+latin,,Camilo,True,Camilo,14661.3,4.513,8723.0,3687.8,5938.2,/spotify/artist/28gNT5KBp7IjEOQoevXf9N_songs.html,450,20963134.0,229,24802954.0
+latin,,Manuel Turizo,True,Manuel Turizo,19783.3,6.565,8872.7,5979.1,10910.6,/spotify/artist/0tmwSHipWxN12fsoLcFU3B_songs.html,168,36445391.0,66,39587171.0
+latin,,Farruko,True,Farruko,31154.7,10.059,9039.0,4900.2,22115.8,/spotify/artist/329e4yvIujISKGKz1BZZbO_songs.html,100,44768584.0,64,47155680.0
+latin,,Wisin & Yandel,True,Wisin & Yandel,14198.7,8.844,9783.5,6365.3,4415.1,/spotify/artist/1wZtkThiXbVNtj6hee6dz9_songs.html,243,30094900.0,173,30094900.0
+latin,,Don Omar,True,Don Omar,22065.3,12.531,15946.6,9098.4,6118.7,/spotify/artist/33ScadVnbm2X8kkUqOkC6Z_songs.html,115,42190359.0,65,50458922.0
+latin,,Enrique Iglesias,True,Enrique Iglesias,13492.8,5.062,11689.5,3527.5,1803.4,/spotify/artist/7qG3b048QCHVRO5Pv1T5lw_songs.html,174,35730285.0,122,37379426.0
+latin,,Marc Anthony,True,Marc Anthony,10443.4,3.306,6543.1,6233.4,3900.2,/spotify/artist/4wLXwxDeWQ8mtUIRPxGiD6_songs.html,520,19089756.0,332,21883408.0
+latin,,Romeo Santos,True,Romeo Santos,22260.1,12.794,15594.5,8979.7,6665.6,/spotify/artist/5lwmRuXgjX8xIwlnauTZIP_songs.html,120,41064917.0,97,41064917.0
+latin,,Prince Royce,True,Prince Royce,10263.5,5.752,6918.3,4670.8,3345.2,/spotify/artist/3MHaV05u0io8fQbZ2XPtlC_songs.html,238,30231472.0,227,30329603.0
+latin,,Aventura,True,Aventura,11486.4,6.306,11383.2,9163.2,103.3,/spotify/artist/1qto4hHid1P71emI6Fd8xi_songs.html,311,26883902.0,266,26984136.0
+latin,,Grupo Frontera,True,Grupo Frontera,15568.3,11.703,8923.7,2213.6,6644.6,/spotify/artist/6XkjpgcEsYab502Vr1bBeW_songs.html,112,42368901.0,64,42380620.0
+latin,,Fuerza Regida,True,Fuerza Regida,31585.7,43.129,22489.4,13328.8,9096.3,/spotify/artist/0ys2OFYzWYB5hRDLCsBqxt_songs.html,44,60186628.0,41,60270202.0
+latin,,Junior H,True,Junior H,30139.2,18.213,20469.6,15047.2,9669.6,/spotify/artist/7Gi6gjaWy3DxyilpF1a8Is_songs.html,221,31438714.0,141,31438714.0
+latin,,Natanael Cano,True,Natanael Cano,22056.6,12.362,15438.6,8363.6,6618.0,/spotify/artist/0elWFr7TW8piilVRYJUe4P_songs.html,282,28441193.0,159,28962500.0
+latin,,Christian Nodal,True,Christian Nodal,14160.7,3.899,10067.0,8475.2,4093.8,/spotify/artist/0XwVARXT135rw8lyw1EeWP_songs.html,495,19773153.0,220,24683573.0
+latin,,Arcángel,True,Arcángel,23696.4,11.457,9597.1,3361.3,14099.3,/spotify/artist/4SsVbpTthjScTS7U2hmr1X_songs.html,212,32280003.0,112,32646779.0
+latin,,De La Ghetto,True,De La Ghetto,11053.8,4.754,1969.6,379.4,9084.2,/spotify/artist/3EiLUeyEcA6fbRPSHkG5kb_songs.html,387,23346279.0,238,23489333.0
+latin,,Nicky Jam,True,Nicky Jam,26964.7,7.773,11766.8,3188.5,15197.9,/spotify/artist/1SupJlEpv7RS2tPNRaHViT_songs.html,171,36091020.0,110,38391254.0
+latin,,Zion & Lennox,True,Zion & Lennox,13610.2,5.08,5419.3,1868.2,8190.9,/spotify/artist/21451j1KhjAiaYKflxBjr1_songs.html,283,28418649.0,201,30771247.0
+latin,,Sech,True,Sech,20293.9,5.07,7787.1,2487.7,12506.8,/spotify/artist/77ziqFxp5gaInVrF2lj4ht_songs.html,394,23221393.0,174,23591625.0
+latin,,Mora,True,Mora,14078.4,5.004,10702.8,4324.0,3375.6,/spotify/artist/0Q8NcsJwoCbZOHHW63su5S_songs.html,565,18213726.0,151,27760085.0
+latin,,Eladio Carrion,True,Eladio Carrion,12848.8,4.035,9347.3,3406.7,3501.5,/spotify/artist/5XJDexmWFLWOkjOEjOVX3e_songs.html,545,18630880.0,156,26738598.0
+latin,,Bryant Myers,True,Bryant Myers,13366.2,6.51,4764.3,1632.0,8601.9,/spotify/artist/6w9ToX5slZ4uIdmD17hJ3c_songs.html,514,19226690.0,341,19474236.0
+latin,,Jay Wheeler,True,Jay Wheeler,9163.8,6.032,5525.6,1213.3,3638.2,/spotify/artist/2cPqdH7XMvwaBJEVjheH8g_songs.html,361,24486767.0,300,25690424.0
+latin,,Chencho Corleone,True,Chencho Corleone,11463.4,4.397,641.5,320.8,10821.9,/spotify/artist/37230BxxYs9ksS7OkZw3IU_songs.html,281,28452556.0,106,33561627.0
+latin,,Ryan Castro,True,Ryan Castro,8711.7,7.329,4631.1,1926.1,4080.6,/spotify/artist/7j6DKwmjbxvpQO8h914uEz_songs.html,232,30656462.0,171,33050620.0
+latin,,Blessd,True,Blessd,10385.7,10.501,7436.8,1489.7,2949.0,/spotify/artist/1TA5sGRlKUJXBN4ZyJuDIX_songs.html,297,27435434.0,207,28174394.0
+latin,,Kris R.,True,Kris R.,2886.5,4.055,1259.0,215.4,1627.5,/spotify/artist/3i6lAgVHplDXb6zrjIeBeK_songs.html,801,14783252.0,665,15182685.0
+latin,,Tito Double P,True,Tito Double P,16472.8,16.451,9069.5,4393.7,7403.3,/spotify/artist/5eumcnUkdmGvkvcsx1WFNG_songs.html,287,27940656.0,219,27940656.0
+latin,,Luis R Conriquez,True,Luis R Conriquez,13845.3,8.104,7493.7,2062.8,6351.6,/spotify/artist/0pePYDrJGk8gqMRbXrLJC8_songs.html,412,22452299.0,284,23062711.0
+latin,,Xavi,True,Xavi,5335.8,3.055,5098.4,3170.6,237.3,/spotify/artist/3Me35AWHCGqW4sZ7bWWJt1_songs.html,526,18990965.0,129,31501727.0
+latin,,Gabito Ballesteros,True,Gabito Ballesteros,9941.9,5.266,3764.0,802.3,6177.8,/spotify/artist/6Sbl0NT50roqWvy746MfVf_songs.html,366,24071764.0,237,24315863.0
+latin,,Ivan Cornejo,True,Ivan Cornejo,5435.9,3.0,4439.5,4037.1,996.4,/spotify/artist/6PH3FLQAxtqYy46Zv08bpV_songs.html,1339,9959093.0,998,10619615.0

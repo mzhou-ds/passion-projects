@@ -1,0 +1,720 @@
+{
+  "top5": {
+    "slots": 150,
+    "artists": 25,
+    "median_age_1997": 34.08721461187224,
+    "median_age_2026": 38.36735159817363,
+    "mean_age_1997": 33.664063926940614,
+    "mean_age_2026": 41.069703196347106,
+    "slot_age_slope_per_year": {
+      "beta": 0.23462401315176856,
+      "se": 0.07202660512423653,
+      "p": 0.0013941085231172902
+    },
+    "median_age_slope_per_year": {
+      "beta": 0.16156702102623494,
+      "p": 0.0023812638754638488,
+      "r2": 0.2849468414925945
+    },
+    "share40_1997_2001": 0.08,
+    "share40_2022_2026": 0.48,
+    "share50_2022_2026": 0.2,
+    "no1_age_1997": 35.173287671232856,
+    "no1_age_2026": 58.90022831050237,
+    "no1_median_age_first_decade": 34.77111872146111,
+    "no1_median_age_last_decade": 44.25097031963469,
+    "entrant_median_age": 32.03748097412472,
+    "entrant_n": 20,
+    "entrant_median_age_pre2010": 33.75,
+    "entrant_median_age_2010plus": 29.098173515981898,
+    "incumbent_median_age": 35.7061643835616,
+    "youngest_slot": {
+      "year": 2014,
+      "artist": "Martin Garrix",
+      "age": 18.38105022831064
+    },
+    "oldest_slot": {
+      "year": 2026,
+      "artist": "David Guetta",
+      "age": 58.90022831050237
+    },
+    "ages_2026": [
+      {
+        "rank": 1,
+        "artist": "David Guetta",
+        "age": 58.9
+      },
+      {
+        "rank": 2,
+        "artist": "Martin Garrix",
+        "age": 30.4
+      },
+      {
+        "rank": 3,
+        "artist": "Anyma",
+        "age": 38.4
+      },
+      {
+        "rank": 4,
+        "artist": "Alok",
+        "age": 35.1
+      },
+      {
+        "rank": 5,
+        "artist": "Dimitri Vegas & Like Mike",
+        "age": 42.6
+      }
+    ],
+    "median_slope_2014_2026": 0.860405690200218,
+    "median_age_2014": 30.601712328767007,
+    "median_age_2025": 41.60171232876701,
+    "age_spread_1997": 11.978082191780913,
+    "age_spread_2026": 28.51917808219173
+  },
+  "top100": {
+    "n_with_age": 85,
+    "n_total": 100,
+    "median_age": 38.779497716894866,
+    "median_age_ci": [
+      36.49273972602737,
+      40.145707762557095
+    ],
+    "mean_age": 40.37135329931058,
+    "share_under30": 0.03529411764705882,
+    "share_40plus": 0.4,
+    "share_50plus": 0.15294117647058825,
+    "bands": {
+      "1-10": {
+        "n": 10,
+        "median_age": 39.376529680365365,
+        "share40": 0.5
+      },
+      "11-25": {
+        "n": 14,
+        "median_age": 39.126529680365365,
+        "share40": 0.42857142857142855
+      },
+      "26-50": {
+        "n": 22,
+        "median_age": 36.543767123287694,
+        "share40": 0.22727272727272727
+      },
+      "51-100": {
+        "n": 39,
+        "median_age": 39.30335616438356,
+        "share40": 0.46153846153846156
+      }
+    },
+    "youngest": [
+      {
+        "rank_2026": 46,
+        "artist": "Mochakk",
+        "person_age": 27.3
+      },
+      {
+        "rank_2026": 49,
+        "artist": "Lilly Palmer",
+        "person_age": 27.7
+      },
+      {
+        "rank_2026": 32,
+        "artist": "Alan Walker",
+        "person_age": 29.3
+      },
+      {
+        "rank_2026": 69,
+        "artist": "Liu",
+        "person_age": 30.1
+      },
+      {
+        "rank_2026": 55,
+        "artist": "Mau P",
+        "person_age": 30.2
+      }
+    ],
+    "oldest": [
+      {
+        "rank_2026": 23,
+        "artist": "Carl Cox",
+        "person_age": 64.4
+      },
+      {
+        "rank_2026": 1,
+        "artist": "David Guetta",
+        "person_age": 59.1
+      },
+      {
+        "rank_2026": 98,
+        "artist": "Honey Dijon",
+        "person_age": 58.5
+      },
+      {
+        "rank_2026": 22,
+        "artist": "Ti\u00ebsto",
+        "person_age": 57.9
+      },
+      {
+        "rank_2026": 35,
+        "artist": "Paul van Dyk",
+        "person_age": 55.0
+      }
+    ],
+    "climber_median_age": 36.29045662100452,
+    "faller_median_age": 39.30335616438356,
+    "new_entry_median_age": 41.13200913242008,
+    "new_entry_n": 7,
+    "move_on_age": {
+      "n": 75,
+      "r2": 0.022840587082563646,
+      "coef": {
+        "intercept": {
+          "beta": 6.753529744266977,
+          "se": 6.512015233608027,
+          "p": 0.3031182173010244
+        },
+        "age": {
+          "beta": -0.20615110343611842,
+          "se": 0.15781682879553155,
+          "p": 0.19556228501766013
+        }
+      }
+    },
+    "median_sensitivity": {
+      "all_missing_age_25": 36.543767123287694,
+      "all_missing_age_30": 36.543767123287694,
+      "all_missing_age_35": 36.543767123287694,
+      "all_missing_age_45": 39.36380136986304
+    },
+    "share_50plus_in_2036_if_same_100": 0.4
+  },
+  "genres": {
+    "country": {
+      "roster_n": 50,
+      "solo_n": 44,
+      "solo_median_age": 42.05963470319625,
+      "solo_median_age_ci": [
+        38.743881278538765,
+        48.70164383561655
+      ],
+      "solo_mean_age": 46.62535180572852,
+      "solo_share_under30": 0.06818181818181818,
+      "solo_share_40plus": 0.5909090909090909,
+      "solo_share_50plus": 0.29545454545454547,
+      "stream_weighted_median_age_solo": 38.99000000000001,
+      "daily_weighted_median_age_solo": 36.82059360730591,
+      "listener_weighted_median_age_solo": 38.743881278538765,
+      "streams_share_40plus_solo": 0.4749638366326047,
+      "streams_share_50plus_solo": 0.25400191482151546,
+      "streams_share_under30_solo": 0.0461673776267107,
+      "daily_share_50plus_solo": 0.23594858244094327,
+      "act_median_age_all": 41.408607305936016,
+      "act_stream_weighted_median_age": 36.82059360730591,
+      "median_career_years": 21.076073059360624,
+      "median_age_at_start": 22.504756468797723,
+      "share_career_20plus": 0.58,
+      "oldest_solo": [
+        {
+          "roster_name": "Johnny Cash",
+          "person_age": 94.8
+        },
+        {
+          "roster_name": "Willie Nelson",
+          "person_age": 93.7
+        },
+        {
+          "roster_name": "Dolly Parton",
+          "person_age": 80.9
+        }
+      ],
+      "youngest_solo": [
+        {
+          "roster_name": "Bailey Zimmerman",
+          "person_age": 26.9
+        },
+        {
+          "roster_name": "Ella Langley",
+          "person_age": 27.7
+        },
+        {
+          "roster_name": "Megan Moroney",
+          "person_age": 29.2
+        }
+      ]
+    },
+    "dance": {
+      "roster_n": 75,
+      "solo_n": 58,
+      "solo_median_age": 38.03303652968032,
+      "solo_median_age_ci": [
+        35.47356164383564,
+        39.30141552511418
+      ],
+      "solo_mean_age": 39.17995827428751,
+      "solo_share_under30": 0.034482758620689655,
+      "solo_share_40plus": 0.3275862068965517,
+      "solo_share_50plus": 0.10344827586206896,
+      "stream_weighted_median_age_solo": 39.24662100456612,
+      "daily_weighted_median_age_solo": 39.42424657534252,
+      "listener_weighted_median_age_solo": 39.30141552511418,
+      "streams_share_40plus_solo": 0.43867998747094866,
+      "streams_share_50plus_solo": 0.1808589512326648,
+      "streams_share_under30_solo": 0.04688700325258461,
+      "daily_share_50plus_solo": 0.20836592476711938,
+      "act_median_age_all": 35.74468036529686,
+      "act_stream_weighted_median_age": 37.99000000000001,
+      "median_career_years": 18.076073059360624,
+      "median_age_at_start": 17.9561643835616,
+      "share_career_20plus": 0.37333333333333335,
+      "oldest_solo": [
+        {
+          "roster_name": "David Guetta",
+          "person_age": 59.1
+        },
+        {
+          "roster_name": "Ti\u00ebsto",
+          "person_age": 57.9
+        },
+        {
+          "roster_name": "Bob Sinclar",
+          "person_age": 57.6
+        }
+      ],
+      "youngest_solo": [
+        {
+          "roster_name": "Whethan",
+          "person_age": 27.6
+        },
+        {
+          "roster_name": "Alan Walker",
+          "person_age": 29.3
+        },
+        {
+          "roster_name": "Kungs",
+          "person_age": 30.0
+        }
+      ]
+    },
+    "hip-hop": {
+      "roster_n": 51,
+      "solo_n": 50,
+      "solo_median_age": 34.08486301369862,
+      "solo_median_age_ci": [
+        31.73783105022835,
+        36.49000000000001
+      ],
+      "solo_mean_age": 35.93361643835616,
+      "solo_share_under30": 0.3,
+      "solo_share_40plus": 0.28,
+      "solo_share_50plus": 0.06,
+      "stream_weighted_median_age_solo": 36.99000000000001,
+      "daily_weighted_median_age_solo": 36.99000000000001,
+      "listener_weighted_median_age_solo": 35.99000000000001,
+      "streams_share_40plus_solo": 0.42668627258595615,
+      "streams_share_50plus_solo": 0.07829689856680268,
+      "streams_share_under30_solo": 0.1607781404251949,
+      "daily_share_50plus_solo": 0.07453309530348808,
+      "act_median_age_all": 33.98726027397265,
+      "act_stream_weighted_median_age": 35.99000000000001,
+      "median_career_years": 17.076073059360624,
+      "median_age_at_start": 18.01289954337915,
+      "share_career_20plus": 0.37254901960784315,
+      "oldest_solo": [
+        {
+          "roster_name": "Snoop Dogg",
+          "person_age": 55.2
+        },
+        {
+          "roster_name": "Eminem",
+          "person_age": 54.2
+        },
+        {
+          "roster_name": "Sean Paul",
+          "person_age": 54.0
+        }
+      ],
+      "youngest_solo": [
+        {
+          "roster_name": "Destroy Lonely",
+          "person_age": 25.4
+        },
+        {
+          "roster_name": "Ken Carson",
+          "person_age": 26.7
+        },
+        {
+          "roster_name": "Yeat",
+          "person_age": 26.8
+        }
+      ]
+    },
+    "latin": {
+      "roster_n": 50,
+      "solo_n": 44,
+      "solo_median_age": 32.97082191780828,
+      "solo_median_age_ci": [
+        32.12105022831065,
+        34.62378995433801
+      ],
+      "solo_mean_age": 35.29206517227066,
+      "solo_share_under30": 0.29545454545454547,
+      "solo_share_40plus": 0.2727272727272727,
+      "solo_share_50plus": 0.06818181818181818,
+      "stream_weighted_median_age_solo": 33.96534246575334,
+      "daily_weighted_median_age_solo": 33.96534246575334,
+      "listener_weighted_median_age_solo": 34.08817351598191,
+      "streams_share_40plus_solo": 0.2665994679625385,
+      "streams_share_50plus_solo": 0.06333583679005808,
+      "streams_share_under30_solo": 0.1826788306529167,
+      "daily_share_50plus_solo": 0.055300166212408575,
+      "act_median_age_all": 32.91602739726022,
+      "act_stream_weighted_median_age": 32.99000000000001,
+      "median_career_years": 15.576073059360624,
+      "median_age_at_start": 17.886529680365356,
+      "share_career_20plus": 0.32,
+      "oldest_solo": [
+        {
+          "roster_name": "Marc Anthony",
+          "person_age": 58.3
+        },
+        {
+          "roster_name": "Enrique Iglesias",
+          "person_age": 51.6
+        },
+        {
+          "roster_name": "Daddy Yankee",
+          "person_age": 50.9
+        }
+      ],
+      "youngest_solo": [
+        {
+          "roster_name": "Xavi",
+          "person_age": 22.6
+        },
+        {
+          "roster_name": "Ivan Cornejo",
+          "person_age": 23.1
+        },
+        {
+          "roster_name": "Natanael Cano",
+          "person_age": 25.8
+        }
+      ]
+    },
+    "pop": {
+      "roster_n": 53,
+      "solo_n": 47,
+      "solo_median_age": 34.403926940639394,
+      "solo_median_age_ci": [
+        33.50484018264842,
+        36.745810502283085
+      ],
+      "solo_mean_age": 34.72120567375887,
+      "solo_share_under30": 0.19148936170212766,
+      "solo_share_40plus": 0.14893617021276595,
+      "solo_share_50plus": 0.02127659574468085,
+      "stream_weighted_median_age_solo": 35.86283105022835,
+      "daily_weighted_median_age_solo": 35.86283105022835,
+      "listener_weighted_median_age_solo": 35.07059360730591,
+      "streams_share_40plus_solo": 0.17322282636642486,
+      "streams_share_50plus_solo": 0.02087972906422831,
+      "streams_share_under30_solo": 0.14220236775857278,
+      "daily_share_50plus_solo": 0.026403960434060497,
+      "act_median_age_all": 34.25757990867578,
+      "act_stream_weighted_median_age": 34.432465753424594,
+      "median_career_years": 19.076073059360624,
+      "median_age_at_start": 16.098173515981898,
+      "share_career_20plus": 0.4528301886792453,
+      "oldest_solo": [
+        {
+          "roster_name": "Sia",
+          "person_age": 51.0
+        },
+        {
+          "roster_name": "Pitbull",
+          "person_age": 46.0
+        },
+        {
+          "roster_name": "Beyonc\u00e9",
+          "person_age": 45.3
+        }
+      ],
+      "youngest_solo": [
+        {
+          "roster_name": "Tate McRae",
+          "person_age": 23.5
+        },
+        {
+          "roster_name": "Olivia Rodrigo",
+          "person_age": 23.9
+        },
+        {
+          "roster_name": "Benson Boone",
+          "person_age": 24.5
+        }
+      ]
+    },
+    "rock": {
+      "roster_n": 49,
+      "solo_n": 4,
+      "solo_median_age": 57.207123287671266,
+      "solo_median_age_ci": [
+        NaN,
+        NaN
+      ],
+      "solo_mean_age": 56.04045662100458,
+      "solo_share_under30": 0.25,
+      "solo_share_40plus": 0.5,
+      "solo_share_50plus": 0.5,
+      "stream_weighted_median_age_solo": 36.779497716894866,
+      "daily_weighted_median_age_solo": 36.779497716894866,
+      "listener_weighted_median_age_solo": 77.63474885844767,
+      "streams_share_40plus_solo": 0.47310788948551213,
+      "streams_share_50plus_solo": 0.47310788948551213,
+      "streams_share_under30_solo": 0.25239208848209393,
+      "daily_share_50plus_solo": 0.3980382483531153,
+      "act_median_age_all": 36.779497716894866,
+      "act_stream_weighted_median_age": 42.076073059360624,
+      "median_career_years": 36.076073059360624,
+      "median_age_at_start": 18.885837614155434,
+      "share_career_20plus": 0.7959183673469388,
+      "oldest_solo": [
+        {
+          "roster_name": "Elton John",
+          "person_age": 79.8
+        },
+        {
+          "roster_name": "Billy Joel",
+          "person_age": 77.6
+        },
+        {
+          "roster_name": "Hozier",
+          "person_age": 36.8
+        }
+      ],
+      "youngest_solo": [
+        {
+          "roster_name": "Noah Kahan",
+          "person_age": 30.0
+        },
+        {
+          "roster_name": "Hozier",
+          "person_age": 36.8
+        },
+        {
+          "roster_name": "Billy Joel",
+          "person_age": 77.6
+        }
+      ]
+    }
+  },
+  "dance_cohorts": [
+    {
+      "birth_decade": 1960.0,
+      "n": 3,
+      "streams": 67895.7,
+      "daily": 21.741,
+      "streams_share": 0.146,
+      "daily_share": 0.171
+    },
+    {
+      "birth_decade": 1970.0,
+      "n": 6,
+      "streams": 34881.0,
+      "daily": 7.798,
+      "streams_share": 0.075,
+      "daily_share": 0.061
+    },
+    {
+      "birth_decade": 1980.0,
+      "n": 29,
+      "streams": 207458.3,
+      "daily": 59.209,
+      "streams_share": 0.446,
+      "daily_share": 0.467
+    },
+    {
+      "birth_decade": 1990.0,
+      "n": 27,
+      "streams": 155226.3,
+      "daily": 38.077,
+      "streams_share": 0.333,
+      "daily_share": 0.3
+    }
+  ],
+  "dance_cohorts_102": {
+    "new-wave": {
+      "n": 28,
+      "median_age": 35.076073059360624,
+      "streams_share": 0.14733971038943672,
+      "daily_share": 0.22087306371142854
+    },
+    "peak-edm": {
+      "n": 30,
+      "median_age": 36.00484018264842,
+      "streams_share": 0.45718554368650083,
+      "daily_share": 0.3555799243277002
+    },
+    "pioneer": {
+      "n": 17,
+      "median_age": 46.81363013698615,
+      "streams_share": 0.39547474592406245,
+      "daily_share": 0.42354701196087113
+    }
+  },
+  "attention_model": {
+    "n": 226,
+    "r2": 0.49958933356860724,
+    "coef": {
+      "intercept": {
+        "beta": 2.426574797734598,
+        "se": 0.3168830846730316,
+        "p": 6.097554869910714e-13
+      },
+      "age": {
+        "beta": -0.025814917181349626,
+        "se": 0.016021798218743326,
+        "p": 0.1085749086702896
+      },
+      "career_years": {
+        "beta": 0.03628002285389312,
+        "se": 0.015388955042348156,
+        "p": 0.019281955572047337
+      },
+      "genre_country": {
+        "beta": -1.6684378587615694,
+        "se": 0.2208732089716344,
+        "p": 1.1498337349067142e-12
+      },
+      "genre_dance": {
+        "beta": -1.7961853542422221,
+        "se": 0.19379618735732754,
+        "p": 1.8846801574165765e-17
+      },
+      "genre_hip-hop": {
+        "beta": -0.2579955120765023,
+        "se": 0.18080168573063357,
+        "p": 0.15502412770157595
+      },
+      "genre_latin": {
+        "beta": -0.0723859935945581,
+        "se": 0.19196942585923182,
+        "p": 0.7064880642678579
+      },
+      "genre_rock": {
+        "beta": -0.41046240945145757,
+        "se": 0.46337771133099154,
+        "p": 0.376698535648306
+      }
+    }
+  },
+  "dance_age_depth_corr": {
+    "n": 44,
+    "pearson_r": 0.10539952910624999,
+    "spearman_r": 0.04129668780831571
+  },
+  "succession_2036": {
+    "country": {
+      "daily_share_age40plus": 0.40184372081934316,
+      "daily_share_under35": 0.42991675441559224
+    },
+    "dance": {
+      "daily_share_age40plus": 0.47571641897176975,
+      "daily_share_under35": 0.26074628457654836
+    },
+    "hip-hop": {
+      "daily_share_age40plus": 0.44163262153254607,
+      "daily_share_under35": 0.40923252540510857
+    },
+    "latin": {
+      "daily_share_age40plus": 0.23641098425378165,
+      "daily_share_under35": 0.6804493177755171
+    },
+    "pop": {
+      "daily_share_age40plus": 0.202780240070914,
+      "daily_share_under35": 0.4783017750911225
+    },
+    "rock": {
+      "daily_share_age40plus": 0.3980382483531153,
+      "daily_share_under35": 0.4323689021735975
+    }
+  },
+  "dance_under30_solo": [
+    {
+      "roster_name": "Alan Walker",
+      "person_age": 29.3,
+      "daily_m": 4.9
+    },
+    {
+      "roster_name": "Whethan",
+      "person_age": 27.6,
+      "daily_m": 0.4
+    }
+  ],
+  "dance_50plus_solo": [
+    {
+      "roster_name": "David Guetta",
+      "person_age": 59.1,
+      "daily_m": 15.5,
+      "streams_m": 46070.5
+    },
+    {
+      "roster_name": "Ti\u00ebsto",
+      "person_age": 57.9,
+      "daily_m": 4.2,
+      "streams_m": 18851.2
+    },
+    {
+      "roster_name": "Bob Sinclar",
+      "person_age": 57.6,
+      "daily_m": 2.0,
+      "streams_m": 2974.0
+    },
+    {
+      "roster_name": "Armin van Buuren",
+      "person_age": 50.0,
+      "daily_m": 1.7,
+      "streams_m": 6358.8
+    },
+    {
+      "roster_name": "Paul van Dyk",
+      "person_age": 55.0,
+      "daily_m": NaN,
+      "streams_m": NaN
+    },
+    {
+      "roster_name": "Black Coffee",
+      "person_age": 50.8,
+      "daily_m": NaN,
+      "streams_m": NaN
+    }
+  ],
+  "top5_era_median_age": {
+    "1997-2001": 34.08721461187224,
+    "2002-2006": 33.792237442922215,
+    "2007-2011": 36.792237442922215,
+    "2012-2016": 32.60171232876701,
+    "2017-2021": 35.60171232876701,
+    "2022-2026": 39.60171232876701
+  },
+  "coverage": {
+    "names_total": 397,
+    "with_person_age": 364,
+    "with_act_age": 386,
+    "roster_with_age_by_genre": {
+      "dance": 65,
+      "pop": 53,
+      "hip-hop": 51,
+      "rock": 44,
+      "country": 48,
+      "latin": 47
+    },
+    "roster_n_by_genre": {
+      "dance": 75,
+      "pop": 53,
+      "hip-hop": 51,
+      "rock": 49,
+      "country": 50,
+      "latin": 50
+    }
+  }
+}
