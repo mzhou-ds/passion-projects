@@ -1,0 +1,370 @@
+{
+  "games": 2567,
+  "five_v_five_min_per_game": 47.9,
+  "home_net60": 0.228,
+  "otf_changes_5v5": 468541,
+  "full_changes_5v5": 140897,
+  "full_changes_per_team_game": 27.4,
+  "baseline_gf60": 2.5,
+  "hazard_full_change": [
+    {
+      "bin": "0-10s",
+      "gf60": 2.46,
+      "ga60": 0.87
+    },
+    {
+      "bin": "10-20s",
+      "gf60": 2.26,
+      "ga60": 1.93
+    },
+    {
+      "bin": "20-30s",
+      "gf60": 2.99,
+      "ga60": 2.35
+    },
+    {
+      "bin": "30-45s",
+      "gf60": 2.81,
+      "ga60": 2.57
+    },
+    {
+      "bin": "45-60s",
+      "gf60": 2.6,
+      "ga60": 2.62
+    },
+    {
+      "bin": "60-120s",
+      "gf60": 2.8,
+      "ga60": 2.72
+    }
+  ],
+  "ga60_first10_full": 0.87,
+  "net60_first20_full": 0.96,
+  "post_change_by_period": {
+    "1": {
+      "n": 54227.0,
+      "gf60": 2.06,
+      "ga60": 1.3,
+      "net60": 0.76
+    },
+    "2": {
+      "n": 36463.0,
+      "gf60": 3.27,
+      "ga60": 1.83,
+      "net60": 1.45
+    },
+    "3": {
+      "n": 50207.0,
+      "gf60": 2.01,
+      "ga60": 1.2,
+      "net60": 0.81
+    }
+  },
+  "full_changes_by_period_per_team_game": {
+    "1": 10.6,
+    "2": 7.1,
+    "3": 9.8
+  },
+  "freshness_curve": [
+    {
+      "age_bin": "<-30",
+      "n": 98123,
+      "net60": -3.11,
+      "gf60": 1.21,
+      "ga60": 4.32
+    },
+    {
+      "age_bin": "-30..-20",
+      "n": 147447,
+      "net60": -1.77,
+      "gf60": 1.66,
+      "ga60": 3.43
+    },
+    {
+      "age_bin": "-20..-10",
+      "n": 357300,
+      "net60": -1.03,
+      "gf60": 1.99,
+      "ga60": 3.01
+    },
+    {
+      "age_bin": "-10..-5",
+      "n": 322625,
+      "net60": -0.35,
+      "gf60": 2.35,
+      "ga60": 2.7
+    },
+    {
+      "age_bin": "-5..0",
+      "n": 700790,
+      "net60": -0.04,
+      "gf60": 2.39,
+      "ga60": 2.43
+    },
+    {
+      "age_bin": "0..5",
+      "n": 411063,
+      "net60": 0.06,
+      "gf60": 2.51,
+      "ga60": 2.46
+    },
+    {
+      "age_bin": "5..10",
+      "n": 318237,
+      "net60": 0.37,
+      "gf60": 2.72,
+      "ga60": 2.34
+    },
+    {
+      "age_bin": "10..20",
+      "n": 351987,
+      "net60": 1.03,
+      "gf60": 3.01,
+      "ga60": 1.98
+    },
+    {
+      "age_bin": "20..30",
+      "n": 145104,
+      "net60": 1.78,
+      "gf60": 3.44,
+      "ga60": 1.66
+    },
+    {
+      "age_bin": ">30",
+      "n": 96736,
+      "net60": 3.15,
+      "gf60": 4.34,
+      "ga60": 1.19
+    }
+  ],
+  "net60_fresh30": 3.15,
+  "net60_stale30": -3.11,
+  "freshness_by_zone_net60": {
+    "D": {
+      "<-20": -3.09,
+      "-20..-10": -2.12,
+      "-10..0": -1.23,
+      "0..10": -0.89,
+      "10..20": -0.25,
+      ">20": 0.98
+    },
+    "N": {
+      "<-20": -1.04,
+      "-20..-10": -0.62,
+      "-10..0": 0.06,
+      "0..10": -0.14,
+      "10..20": 0.65,
+      ">20": 1.01
+    },
+    "O": {
+      "<-20": -0.97,
+      "-20..-10": 0.27,
+      "-10..0": 1.02,
+      "0..10": 1.2,
+      "10..20": 2.1,
+      ">20": 3.13
+    }
+  },
+  "period_table": [
+    {
+      "period": 1,
+      "goal_rate20": 0.013,
+      "mean_abs_age_diff": 9.609,
+      "sd_age_diff": 13.764,
+      "mean_age_own": 25.72,
+      "total_goals60": 4.781
+    },
+    {
+      "period": 2,
+      "goal_rate20": 0.015,
+      "mean_abs_age_diff": 12.87,
+      "sd_age_diff": 18.501,
+      "mean_age_own": 29.193,
+      "total_goals60": 5.468
+    },
+    {
+      "period": 3,
+      "goal_rate20": 0.013,
+      "mean_abs_age_diff": 10.114,
+      "sd_age_diff": 14.4,
+      "mean_age_own": 26.261,
+      "total_goals60": 4.786
+    }
+  ],
+  "p2_goal_rate_excess_pct": 14.4,
+  "p2_excess_explained_by_age_mix_pct": 6.0,
+  "persistence_age_diff": 0.76,
+  "persistence_age_own": 0.83,
+  "persistence_age_opp": 0.64,
+  "persistence_net60": 0.46,
+  "corr_team_age_diff_net60": -0.034,
+  "corr_team_age_own_net60": -0.105,
+  "corr_team_age_opp_net60": -0.426,
+  "team_age_diff_sd": 1.11,
+  "edmonton": [
+    {
+      "season": 20232024,
+      "team": "EDM",
+      "n": 47144,
+      "age_diff": -2.19,
+      "age_own": 29.27,
+      "age_opp": 27.08,
+      "share_fresh10": 0.17,
+      "share_stale10": 0.26,
+      "net60": 0.62,
+      "age_diff_rank": 32
+    },
+    {
+      "season": 20242025,
+      "team": "EDM",
+      "n": 45889,
+      "age_diff": -1.19,
+      "age_own": 28.63,
+      "age_opp": 27.44,
+      "share_fresh10": 0.18,
+      "share_stale10": 0.23,
+      "net60": 0.04,
+      "age_diff_rank": 27
+    }
+  ],
+  "freshest_team_seasons": [
+    {
+      "season": 20242025,
+      "team": "OTT",
+      "age_diff": 1.98,
+      "net60": -0.29
+    },
+    {
+      "season": 20242025,
+      "team": "UTA",
+      "age_diff": 1.8,
+      "net60": -0.13
+    },
+    {
+      "season": 20242025,
+      "team": "CGY",
+      "age_diff": 1.71,
+      "net60": -0.08
+    },
+    {
+      "season": 20232024,
+      "team": "VAN",
+      "age_diff": 1.64,
+      "net60": 0.65
+    },
+    {
+      "season": 20242025,
+      "team": "VAN",
+      "age_diff": 1.62,
+      "net60": -0.11
+    }
+  ],
+  "stalest_team_seasons": [
+    {
+      "season": 20242025,
+      "team": "CBJ",
+      "age_diff": -2.45,
+      "net60": 0.19
+    },
+    {
+      "season": 20242025,
+      "team": "MIN",
+      "age_diff": -2.29,
+      "net60": -0.15
+    },
+    {
+      "season": 20232024,
+      "team": "EDM",
+      "age_diff": -2.19,
+      "net60": 0.62
+    },
+    {
+      "season": 20232024,
+      "team": "MIN",
+      "age_diff": -1.95,
+      "net60": -0.07
+    },
+    {
+      "season": 20242025,
+      "team": "MTL",
+      "age_diff": -1.91,
+      "net60": -0.37
+    }
+  ],
+  "game_level_within_team_corr": 0.106,
+  "game_age_diff_within_sd": 1.96,
+  "game_level_slope_net60_per_sec": 0.136,
+  "ols_net60": {
+    "const": {
+      "coef": -0.308,
+      "se": 0.059
+    },
+    "age_diff_10s": {
+      "coef": 0.614,
+      "se": 0.012
+    },
+    "zone_O": {
+      "coef": 0.945,
+      "se": 0.065
+    },
+    "zone_D": {
+      "coef": -0.957,
+      "se": 0.065
+    },
+    "zone_stale": {
+      "coef": -0.046,
+      "se": 0.058
+    },
+    "score_diff": {
+      "coef": 0.048,
+      "se": 0.012
+    },
+    "period2": {
+      "coef": 0.008,
+      "se": 0.043
+    },
+    "period3": {
+      "coef": -0.0,
+      "se": 0.042
+    },
+    "att_diff_prior30": {
+      "coef": 0.212,
+      "se": 0.019
+    },
+    "is_home": {
+      "coef": 0.479,
+      "se": 0.035
+    },
+    "changed_last10s": {
+      "coef": 0.287,
+      "se": 0.038
+    }
+  },
+  "raw_slope_net60_per_10s": 0.715,
+  "controlled_slope_net60_per_10s": 0.614,
+  "logit_gf20_age_diff_10s": {
+    "coef": 0.123,
+    "se": 0.003,
+    "odds_ratio": 1.131
+  },
+  "logit_ga20_age_diff_10s": {
+    "coef": -0.112,
+    "se": 0.003,
+    "odds_ratio": 0.894
+  },
+  "pricing": {
+    "controlled_net60_per_10s": 0.614,
+    "team_season_sd_sec": 1.11,
+    "goals_season_per_team_sd_controlled": 4.5,
+    "goals_season_per_game_sd_controlled": 7.9,
+    "home_ice_goals_season_equiv": 14.9
+  },
+  "goals_5v5": 10290,
+  "goal_median_age_diff": 3.1,
+  "goal_share_scorer_fresher": 0.584,
+  "goal_share_scorer_fresher10": 0.316,
+  "panel_share_age_diff_pos": 0.449,
+  "goal_share_within20_scorer_change": 0.491,
+  "goal_share_within20_conceder_change": 0.373,
+  "panel_share_since_own_le20": 0.491
+}
