@@ -1,0 +1,485 @@
+{
+  "n_philosophers": 49542,
+  "n_birth_year_known": 43758,
+  "n_deceased_with_distance": 15020,
+  "only_notable_400s_bce": 0.4880952380952381,
+  "only_notable_1700s": 0.012048192771084338,
+  "only_notable_1900s": 0.017365269461077845,
+  "only_all_1900s": 0.26056848908527336,
+  "share_notable_post1700_with_second_trade": 0.9805324935585457,
+  "n_notable_post1700": 3493,
+  "day_jobs_by_era_pct": {
+    "university teacher": {
+      "Ancient\n(pre-500)": 0.0,
+      "Medieval\n(500-1499)": 10.1,
+      "Early modern\n(1500-1799)": 27.1,
+      "1800s": 38.7,
+      "1900s+": 56.6
+    },
+    "writer": {
+      "Ancient\n(pre-500)": 37.3,
+      "Medieval\n(500-1499)": 50.6,
+      "Early modern\n(1500-1799)": 60.1,
+      "1800s": 53.1,
+      "1900s+": 45.4
+    },
+    "theologian": {
+      "Ancient\n(pre-500)": 4.9,
+      "Medieval\n(500-1499)": 30.5,
+      "Early modern\n(1500-1799)": 22.4,
+      "1800s": 8.0,
+      "1900s+": 8.3
+    },
+    "politician": {
+      "Ancient\n(pre-500)": 14.1,
+      "Medieval\n(500-1499)": 10.3,
+      "Early modern\n(1500-1799)": 18.4,
+      "1800s": 24.2,
+      "1900s+": 15.2
+    },
+    "mathematician": {
+      "Ancient\n(pre-500)": 11.6,
+      "Medieval\n(500-1499)": 12.0,
+      "Early modern\n(1500-1799)": 16.2,
+      "1800s": 7.9,
+      "1900s+": 6.0
+    },
+    "poet": {
+      "Ancient\n(pre-500)": 12.0,
+      "Medieval\n(500-1499)": 27.8,
+      "Early modern\n(1500-1799)": 22.4,
+      "1800s": 18.0,
+      "1900s+": 8.9
+    },
+    "journalist": {
+      "Ancient\n(pre-500)": 0.0,
+      "Medieval\n(500-1499)": 0.2,
+      "Early modern\n(1500-1799)": 4.3,
+      "1800s": 17.4,
+      "1900s+": 12.0
+    },
+    "physician": {
+      "Ancient\n(pre-500)": 2.6,
+      "Medieval\n(500-1499)": 11.1,
+      "Early modern\n(1500-1799)": 10.9,
+      "1800s": 5.4,
+      "1900s+": 1.6
+    },
+    "jurist": {
+      "Ancient\n(pre-500)": 1.0,
+      "Medieval\n(500-1499)": 3.2,
+      "Early modern\n(1500-1799)": 9.2,
+      "1800s": 6.6,
+      "1900s+": 3.6
+    },
+    "historian": {
+      "Ancient\n(pre-500)": 9.6,
+      "Medieval\n(500-1499)": 12.3,
+      "Early modern\n(1500-1799)": 18.2,
+      "1800s": 15.0,
+      "1900s+": 10.9
+    }
+  },
+  "mobility": [
+    {
+      "era": "pre-1700",
+      "top_decile": false,
+      "n": 2493,
+      "med_km": 125.2,
+      "gt500": 18.3
+    },
+    {
+      "era": "pre-1700",
+      "top_decile": true,
+      "n": 279,
+      "med_km": 237.3,
+      "gt500": 37.6
+    },
+    {
+      "era": "1700-1849",
+      "top_decile": false,
+      "n": 2900,
+      "med_km": 125.1,
+      "gt500": 15.9
+    },
+    {
+      "era": "1700-1849",
+      "top_decile": true,
+      "n": 337,
+      "med_km": 265.6,
+      "gt500": 25.8
+    },
+    {
+      "era": "1850-1949",
+      "top_decile": false,
+      "n": 7722,
+      "med_km": 255.4,
+      "gt500": 33.2
+    },
+    {
+      "era": "1850-1949",
+      "top_decile": true,
+      "n": 886,
+      "med_km": 523.6,
+      "gt500": 50.7
+    },
+    {
+      "era": "1950+",
+      "top_decile": false,
+      "n": 302,
+      "med_km": 147.2,
+      "gt500": 27.2
+    },
+    {
+      "era": "1950+",
+      "top_decile": true,
+      "n": 35,
+      "med_km": 526.4,
+      "gt500": 51.4
+    }
+  ],
+  "share_died_gt500km_all": 0.2822656145512906,
+  "fame_model": {
+    "n": 14608,
+    "r2": 0.364,
+    "terms": [
+      {
+        "term": "const",
+        "coef": 2.382,
+        "se": 0.059,
+        "t": 40.655
+      },
+      {
+        "term": "economist",
+        "coef": 0.581,
+        "se": 0.061,
+        "t": 9.453
+      },
+      {
+        "term": "politician",
+        "coef": 0.472,
+        "se": 0.031,
+        "t": 15.309
+      },
+      {
+        "term": "mathematician",
+        "coef": 0.427,
+        "se": 0.038,
+        "t": 11.316
+      },
+      {
+        "term": "writer",
+        "coef": 0.426,
+        "se": 0.022,
+        "t": 19.39
+      },
+      {
+        "term": "sociologist",
+        "coef": 0.375,
+        "se": 0.045,
+        "t": 8.35
+      },
+      {
+        "term": "female",
+        "coef": 0.316,
+        "se": 0.04,
+        "t": 7.923
+      },
+      {
+        "term": "poet",
+        "coef": 0.296,
+        "se": 0.034,
+        "t": 8.781
+      },
+      {
+        "term": "psychologist",
+        "coef": 0.282,
+        "se": 0.047,
+        "t": 6.023
+      },
+      {
+        "term": "n occupations",
+        "coef": 0.166,
+        "se": 0.005,
+        "t": 34.097
+      },
+      {
+        "term": "journalist",
+        "coef": 0.133,
+        "se": 0.04,
+        "t": 3.346
+      },
+      {
+        "term": "log distance moved",
+        "coef": 0.056,
+        "se": 0.003,
+        "t": 16.519
+      },
+      {
+        "term": "university teacher",
+        "coef": 0.048,
+        "se": 0.019,
+        "t": 2.469
+      },
+      {
+        "term": "physician",
+        "coef": 0.007,
+        "se": 0.041,
+        "t": 0.178
+      },
+      {
+        "term": "historian",
+        "coef": -0.029,
+        "se": 0.03,
+        "t": -0.963
+      },
+      {
+        "term": "translator",
+        "coef": -0.066,
+        "se": 0.033,
+        "t": -1.973
+      },
+      {
+        "term": "birth century",
+        "coef": -0.121,
+        "se": 0.003,
+        "t": -39.571
+      },
+      {
+        "term": "jurist",
+        "coef": -0.208,
+        "se": 0.039,
+        "t": -5.301
+      },
+      {
+        "term": "theologian",
+        "coef": -0.217,
+        "se": 0.026,
+        "t": -8.271
+      },
+      {
+        "term": "teacher",
+        "coef": -0.447,
+        "se": 0.039,
+        "t": -11.617
+      }
+    ]
+  },
+  "top30": [
+    {
+      "name": "Albert Einstein",
+      "byear": 1879.0,
+      "sitelinks": 323,
+      "dist_km": 6438.0,
+      "trades": "pacifist, science writer, physicist, patent examiner, inventor, theoretical physicist, professor, university teacher, writer, pedagogue, scientist, mathematician, philosopher of science"
+    },
+    {
+      "name": "Aristotle",
+      "byear": -383.0,
+      "sitelinks": 321,
+      "dist_km": 237.0,
+      "trades": ""
+    },
+    {
+      "name": "Confucius",
+      "byear": -550.0,
+      "sitelinks": 316,
+      "dist_km": 51.0,
+      "trades": "writer, teacher"
+    },
+    {
+      "name": "Karl Marx",
+      "byear": 1818.0,
+      "sitelinks": 314,
+      "dist_km": 515.0,
+      "trades": "revolutionary, historian, politician, writer, social reformer, journalist, economist, sociologist, poet"
+    },
+    {
+      "name": "Isaac Newton",
+      "byear": 1643.0,
+      "sitelinks": 305,
+      "dist_km": 149.0,
+      "trades": "mathematician"
+    },
+    {
+      "name": "Plato",
+      "byear": -428.0,
+      "sitelinks": 304,
+      "dist_km": 0.0,
+      "trades": "philosopher of law, epigrammatist, writer, poet"
+    },
+    {
+      "name": "Mahatma Gandhi",
+      "byear": 1869.0,
+      "sitelinks": 289,
+      "dist_km": 1088.0,
+      "trades": "revolutionary, politician, newspaper editor, freedom fighter, author, jurist, humanitarian, memoirist, peace activist, political writer, pacifist, autobiographer, essayist, barrister, writer, civil rights advocate, lawyer, journalist"
+    },
+    {
+      "name": "Leo Tolstoy",
+      "byear": 1828.0,
+      "sitelinks": 283,
+      "dist_km": 164.0,
+      "trades": "diarist, prose writer, short story writer, publicist, pacifist, Esperantist, novelist, essayist, writer, pedagogue, children's writer, poet, playwright"
+    },
+    {
+      "name": "Charles Darwin",
+      "byear": 1809.0,
+      "sitelinks": 281,
+      "dist_km": 246.0,
+      "trades": "biologist, botanical collector, naturalist, writer, botanist, travel writer, explorer, ethologist, scientific collector, geologist"
+    },
+    {
+      "name": "Johann Wolfgang von Goethe",
+      "byear": 1749.0,
+      "sitelinks": 281,
+      "dist_km": 211.0,
+      "trades": "mineralogist, politician, visual artist, Theaterintendant, jurist, naturalist, travel writer, art collector, draftsperson, minister, poet, diarist, zoologist, art critic, librarian, polymath, theatre manager, theologian, publicist, librettist, novelist, exlibrist, autobiographer, printmaker, painter, writer, statesperson, botanist, music critic, playwright, aphorist, art theorist, composer, physicist, lawyer, literary scholar, diplomat, watercolorist, print collector, art historian"
+    },
+    {
+      "name": "The Buddha",
+      "byear": -500.0,
+      "sitelinks": 280,
+      "dist_km": 102.0,
+      "trades": "psychologist, Buddhist monk, preacher, psychiatrist, writer, religious leader, social reformer, spiritual teacher, founder of religion"
+    },
+    {
+      "name": "Socrates",
+      "byear": -469.0,
+      "sitelinks": 278,
+      "dist_km": 4.0,
+      "trades": "writer, ethicist, teacher"
+    },
+    {
+      "name": "Dante Alighieri",
+      "byear": 1265.0,
+      "sitelinks": 273,
+      "dist_km": 104.0,
+      "trades": "prose writer, politician, linguist, writer, theologian, political theorist, intellectual, poet"
+    },
+    {
+      "name": "Galileo Galilei",
+      "byear": 1564.0,
+      "sitelinks": 271,
+      "dist_km": 69.0,
+      "trades": "politician, astrologer, engineer, physicist, inventor, university teacher, astronomer, scientist, mathematician"
+    },
+    {
+      "name": "Martin Luther",
+      "byear": 1483.0,
+      "sitelinks": 261,
+      "dist_km": 0.0,
+      "trades": "Protestant reformer, scribe, Catholic priest, composer, preacher, university teacher, Bible translator, lawyer, pastor, writer, friar, theologian, reformer, translator, hymnwriter"
+    },
+    {
+      "name": "Voltaire",
+      "byear": 1694.0,
+      "sitelinks": 259,
+      "dist_km": 0.0,
+      "trades": "diarist, historian, encyclop\u00e9distes, political scientist, essayist, autobiographer, science fiction writer, poet lawyer, writer, correspondent, poet, playwright"
+    },
+    {
+      "name": "Fyodor Dostoyevsky",
+      "byear": 1821.0,
+      "sitelinks": 258,
+      "dist_km": 632.0,
+      "trades": "prose writer, short story writer, publicist, novelist, biographer, essayist, writer, film screenwriter, translator, poet"
+    },
+    {
+      "name": "Ren\u00e9 Descartes",
+      "byear": 1596.0,
+      "sitelinks": 257,
+      "dist_km": 1786.0,
+      "trades": "music theorist, physicist, military personnel, polymath, naturalist, writer, astronomer, musicologist, mathematician, mechanical automaton engineer, correspondent"
+    },
+    {
+      "name": "Immanuel Kant",
+      "byear": 1724.0,
+      "sitelinks": 257,
+      "dist_km": 0.0,
+      "trades": "anthropologist, philosopher of law, in-home tutor, physicist, librarian, university teacher, author, naturalist, writer, pedagogue, mathematician"
+    },
+    {
+      "name": "Friedrich Nietzsche",
+      "byear": 1844.0,
+      "sitelinks": 257,
+      "dist_km": 62.0,
+      "trades": "classical philologist, composer, writer, pedagogue, music critic, poet, playwright"
+    },
+    {
+      "name": "Rabindranath Tagore",
+      "byear": 1861.0,
+      "sitelinks": 251,
+      "dist_km": 0.0,
+      "trades": "freedom fighter, travel writer, artist, poet, songwriter, film director, short story writer, librettist, novelist, essayist, painter, writer, social reformer, Nobel Prize winner, singer, playwright, composer, actor, lyricist"
+    },
+    {
+      "name": "Archimedes",
+      "byear": -286.0,
+      "sitelinks": 248,
+      "dist_km": 0.0,
+      "trades": "physicist, engineer, inventor, astronomer, military engineer, mathematician"
+    },
+    {
+      "name": "Pope Francis",
+      "byear": 1936.0,
+      "sitelinks": 240,
+      "dist_km": 11156.0,
+      "trades": "bishop, politician, Catholic theologian, preacher, film actor, autobiographer, university teacher, Latin Catholic priest, writer, chemical technologist, Latin Catholic bishop"
+    },
+    {
+      "name": "Mao Zedong",
+      "byear": 1893.0,
+      "sitelinks": 237,
+      "dist_km": 1382.0,
+      "trades": "revolutionary, politician, calligrapher, librarian, author, writer, military theorist, communist, strategist, political theorist, poet"
+    },
+    {
+      "name": "Jean-Jacques Rousseau",
+      "byear": 1712.0,
+      "sitelinks": 237,
+      "dist_km": 416.0,
+      "trades": "composer, novelist, encyclop\u00e9distes, political scientist, essayist, autobiographer, classical composer, naturalist, writer, pedagogue, botanist, correspondent, musicologist, music critic, playwright"
+    },
+    {
+      "name": "Niccol\u00f2 Machiavelli",
+      "byear": 1469.0,
+      "sitelinks": 231,
+      "dist_km": 0.0,
+      "trades": "historian, politician, political scientist, writer, military theorist, diplomat, translator, political theorist, poet, playwright"
+    },
+    {
+      "name": "Augustine of Hippo",
+      "byear": 354.0,
+      "sitelinks": 230,
+      "dist_km": 69.0,
+      "trades": "bishop, titular bishop, historian, Catholic priest, music theorist, preacher, autobiographer, writer, Catholic bishop, theologian, cleric, Doctor of the Church, poet, Church Fathers"
+    },
+    {
+      "name": "Adam Smith",
+      "byear": 1723.0,
+      "sitelinks": 227,
+      "dist_km": 18.0,
+      "trades": "moralist, non-fiction writer, Q1227195, university teacher, publisher, writer, economist"
+    },
+    {
+      "name": "Thomas Jefferson",
+      "byear": 1743.0,
+      "sitelinks": 225,
+      "dist_km": 8.0,
+      "trades": "architect, politician, paleontologist, inventor, governor, cryptographer, lawyer, jurist, writer, statesperson, diplomat, foreign minister, draftsperson, teacher, planter class, archaeologist"
+    },
+    {
+      "name": "Sophocles",
+      "byear": -495.0,
+      "sitelinks": 218,
+      "dist_km": 2.0,
+      "trades": "politician, tragedy writer, priest, writer, playwright"
+    }
+  ],
+  "women_share_by_century": {
+    "1700": 0.019,
+    "1800": 0.041,
+    "1900": 0.17
+  }
+}
