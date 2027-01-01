@@ -1,0 +1,1935 @@
+{
+ "n_rows": 23960,
+ "n_athletes": 21524,
+ "races": {
+  "atlanta": {
+   "M": 785,
+   "W": 651
+  },
+  "boston": {
+   "M": 1451,
+   "W": 1279
+  },
+  "chicago": {
+   "M": 1611,
+   "W": 1121
+  },
+  "houston": {
+   "M": 2169,
+   "W": 1913
+  },
+  "miami": {
+   "M": 1453,
+   "W": 1300
+  },
+  "ottawa": {
+   "M": 1488,
+   "W": 1299
+  },
+  "phoenix": {
+   "M": 1545,
+   "W": 1173
+  },
+  "toronto": {
+   "M": 1753,
+   "W": 1000
+  },
+  "washington_dc": {
+   "M": 935,
+   "W": 1034
+  }
+ },
+ "venue": {
+  "M_run_total": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0055,
+    0.0368,
+    -0.0319,
+    0.0212,
+    0.0095,
+    -0.0133,
+    -0.0171,
+    -0.0196,
+    0.0199
+   ],
+   "effect_sec_at_median": [
+    -14.6,
+    99.2,
+    -83.1,
+    56.8,
+    25.2,
+    -34.9,
+    -44.9,
+    -51.3,
+    53.2
+   ],
+   "se_log": [
+    0.0087,
+    0.0062,
+    0.0084,
+    0.005,
+    0.0043,
+    0.0054,
+    0.012,
+    0.006,
+    0.0065
+   ],
+   "range_sec": 182.3,
+   "sd_log": 0.0229,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0341,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    139.8,
+    238.9
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_ski": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    0.0006,
+    0.0227,
+    0.0375,
+    -0.0311,
+    -0.0155,
+    -0.004,
+    -0.0038,
+    0.02,
+    -0.0263
+   ],
+   "effect_sec_at_median": [
+    0.2,
+    6.4,
+    10.6,
+    -8.5,
+    -4.3,
+    -1.1,
+    -1.1,
+    5.6,
+    -7.2
+   ],
+   "se_log": [
+    0.0034,
+    0.003,
+    0.0034,
+    0.003,
+    0.0026,
+    0.0028,
+    0.0042,
+    0.0033,
+    0.0031
+   ],
+   "range_sec": 19.1,
+   "sd_log": 0.0231,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0012,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    17.1,
+    21.5
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_sled_push": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.1101,
+    0.009,
+    0.0057,
+    -0.1269,
+    -0.0009,
+    0.0447,
+    0.0839,
+    0.0536,
+    0.041
+   ],
+   "effect_sec_at_median": [
+    -18.7,
+    1.6,
+    1.0,
+    -21.3,
+    -0.2,
+    8.2,
+    15.7,
+    9.9,
+    7.5
+   ],
+   "se_log": [
+    0.0157,
+    0.0143,
+    0.0156,
+    0.0099,
+    0.0096,
+    0.0122,
+    0.018,
+    0.0125,
+    0.0153
+   ],
+   "range_sec": 37.0,
+   "sd_log": 0.0724,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0109,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    30.4,
+    46.1
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_sled_pull": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0051,
+    0.0289,
+    0.0211,
+    -0.0169,
+    -0.1154,
+    0.0497,
+    0.0392,
+    0.0451,
+    -0.0465
+   ],
+   "effect_sec_at_median": [
+    -1.6,
+    9.3,
+    6.8,
+    -5.3,
+    -34.6,
+    16.2,
+    12.7,
+    14.7,
+    -14.5
+   ],
+   "se_log": [
+    0.0144,
+    0.0117,
+    0.0114,
+    0.0102,
+    0.008,
+    0.0109,
+    0.0135,
+    0.0103,
+    0.011
+   ],
+   "range_sec": 50.8,
+   "sd_log": 0.0537,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0343,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    46.0,
+    61.2
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_burpee": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.044,
+    0.0239,
+    -0.0371,
+    0.0737,
+    0.0199,
+    0.004,
+    -0.0165,
+    -0.0198,
+    -0.004
+   ],
+   "effect_sec_at_median": [
+    -14.9,
+    8.3,
+    -12.6,
+    26.4,
+    6.9,
+    1.4,
+    -5.7,
+    -6.8,
+    -1.4
+   ],
+   "se_log": [
+    0.0138,
+    0.0111,
+    0.0143,
+    0.0095,
+    0.0091,
+    0.0121,
+    0.014,
+    0.0111,
+    0.0139
+   ],
+   "range_sec": 41.3,
+   "sd_log": 0.0361,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0595,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    34.2,
+    52.5
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_row": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0077,
+    0.0246,
+    0.0011,
+    -0.0116,
+    0.0093,
+    -0.0007,
+    0.0031,
+    0.0085,
+    -0.0267
+   ],
+   "effect_sec_at_median": [
+    -2.3,
+    7.4,
+    0.3,
+    -3.4,
+    2.8,
+    -0.2,
+    0.9,
+    2.5,
+    -7.8
+   ],
+   "se_log": [
+    0.0051,
+    0.0038,
+    0.0051,
+    0.0035,
+    0.0031,
+    0.0034,
+    0.0048,
+    0.0039,
+    0.0042
+   ],
+   "range_sec": 15.2,
+   "sd_log": 0.0145,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0133,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    12.0,
+    18.2
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_farmers": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0056,
+    -0.0134,
+    -0.022,
+    -0.0034,
+    -0.0088,
+    0.0271,
+    0.0209,
+    -0.0087,
+    0.014
+   ],
+   "effect_sec_at_median": [
+    -0.7,
+    -1.7,
+    -2.8,
+    -0.4,
+    -1.1,
+    3.5,
+    2.7,
+    -1.1,
+    1.8
+   ],
+   "se_log": [
+    0.0142,
+    0.0134,
+    0.0121,
+    0.0103,
+    0.0078,
+    0.0117,
+    0.0145,
+    0.012,
+    0.0127
+   ],
+   "range_sec": 6.4,
+   "sd_log": 0.0167,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0317,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    4.4,
+    12.3
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_lunges": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0507,
+    -0.0077,
+    -0.0238,
+    -0.0139,
+    0.003,
+    0.0681,
+    0.0256,
+    -0.0138,
+    0.0133
+   ],
+   "effect_sec_at_median": [
+    -16.1,
+    -2.5,
+    -7.6,
+    -4.5,
+    1.0,
+    22.9,
+    8.4,
+    -4.5,
+    4.3
+   ],
+   "se_log": [
+    0.0145,
+    0.0117,
+    0.0189,
+    0.0103,
+    0.0085,
+    0.0124,
+    0.0169,
+    0.0121,
+    0.0118
+   ],
+   "range_sec": 39.0,
+   "sd_log": 0.0336,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.075,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    25.7,
+    52.1
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_wall_balls": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    0.0615,
+    0.0758,
+    -0.0197,
+    -0.006,
+    -0.066,
+    0.0181,
+    0.0061,
+    -0.0349,
+    -0.0349
+   ],
+   "effect_sec_at_median": [
+    28.6,
+    35.5,
+    -8.8,
+    -2.7,
+    -28.8,
+    8.2,
+    2.8,
+    -15.4,
+    -15.5
+   ],
+   "se_log": [
+    0.0177,
+    0.0161,
+    0.0185,
+    0.0115,
+    0.0111,
+    0.0134,
+    0.0221,
+    0.0159,
+    0.0153
+   ],
+   "range_sec": 64.3,
+   "sd_log": 0.0462,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0929,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    52.0,
+    82.0
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_roxzone": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0972,
+    -0.0128,
+    0.2373,
+    -0.0865,
+    -0.0258,
+    0.0396,
+    0.0898,
+    -0.0306,
+    -0.1138
+   ],
+   "effect_sec_at_median": [
+    -39.8,
+    -5.5,
+    115.2,
+    -35.6,
+    -10.9,
+    17.3,
+    40.4,
+    -13.0,
+    -46.3
+   ],
+   "se_log": [
+    0.0156,
+    0.0135,
+    0.0153,
+    0.0079,
+    0.0085,
+    0.0115,
+    0.0197,
+    0.012,
+    0.0137
+   ],
+   "range_sec": 161.5,
+   "sd_log": 0.1105,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0588,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    143.9,
+    183.7
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_run_rox": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.018,
+    0.0296,
+    0.0097,
+    0.0065,
+    0.0038,
+    -0.0077,
+    -0.0028,
+    -0.0223,
+    0.0012
+   ],
+   "effect_sec_at_median": [
+    -55.0,
+    92.7,
+    30.2,
+    20.1,
+    11.7,
+    -23.5,
+    -8.8,
+    -68.1,
+    3.7
+   ],
+   "se_log": [
+    0.0081,
+    0.0068,
+    0.0087,
+    0.0051,
+    0.0046,
+    0.0061,
+    0.0131,
+    0.0059,
+    0.006
+   ],
+   "range_sec": 160.8,
+   "sd_log": 0.0155,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0369,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    120.8,
+    230.4
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "M_total": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0144,
+    0.0286,
+    0.0026,
+    -0.0003,
+    -0.0103,
+    0.0066,
+    0.0058,
+    -0.011,
+    -0.0074
+   ],
+   "effect_sec_at_median": [
+    -78.1,
+    158.4,
+    14.0,
+    -1.8,
+    -56.2,
+    36.0,
+    31.6,
+    -59.6,
+    -40.5
+   ],
+   "se_log": [
+    0.0085,
+    0.0056,
+    0.0071,
+    0.0048,
+    0.0046,
+    0.0056,
+    0.011,
+    0.0056,
+    0.0064
+   ],
+   "range_sec": 236.5,
+   "sd_log": 0.0132,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0423,
+   "link_counts": {
+    "boston": 402,
+    "toronto": 479,
+    "atlanta": 247,
+    "chicago": 414,
+    "phoenix": 429,
+    "washington_dc": 268,
+    "houston": 337,
+    "miami": 344,
+    "ottawa": 416
+   },
+   "range_sec_ci95": [
+    198.9,
+    339.2
+   ],
+   "n_pairs": 1668,
+   "n_athletes": 1225
+  },
+  "W_run_total": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    0.0036,
+    0.0441,
+    -0.0403,
+    0.0146,
+    0.0042,
+    -0.0062,
+    -0.0324,
+    -0.019,
+    0.0314
+   ],
+   "effect_sec_at_median": [
+    10.5,
+    130.9,
+    -114.6,
+    42.7,
+    12.1,
+    -17.9,
+    -92.7,
+    -54.5,
+    92.7
+   ],
+   "se_log": [
+    0.0087,
+    0.0075,
+    0.006,
+    0.005,
+    0.0045,
+    0.0069,
+    0.0075,
+    0.0069,
+    0.0084
+   ],
+   "range_sec": 245.5,
+   "sd_log": 0.0279,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0264,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    194.1,
+    319.7
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_ski": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0069,
+    0.0129,
+    0.0497,
+    -0.0294,
+    -0.0169,
+    0.005,
+    -0.0037,
+    0.0128,
+    -0.0235
+   ],
+   "effect_sec_at_median": [
+    -2.2,
+    4.2,
+    16.3,
+    -9.2,
+    -5.3,
+    1.6,
+    -1.2,
+    4.1,
+    -7.4
+   ],
+   "se_log": [
+    0.0043,
+    0.0052,
+    0.0142,
+    0.0033,
+    0.0021,
+    0.0042,
+    0.0044,
+    0.0107,
+    0.0054
+   ],
+   "range_sec": 25.5,
+   "sd_log": 0.024,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.019,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    18.8,
+    37.5
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_sled_push": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0518,
+    0.0759,
+    -0.0079,
+    -0.1888,
+    -0.0509,
+    -0.054,
+    0.1166,
+    0.1039,
+    0.0568
+   ],
+   "effect_sec_at_median": [
+    -8.3,
+    13.0,
+    -1.3,
+    -28.4,
+    -8.2,
+    -8.7,
+    20.4,
+    18.1,
+    9.6
+   ],
+   "se_log": [
+    0.0188,
+    0.0189,
+    0.014,
+    0.0125,
+    0.0079,
+    0.0124,
+    0.0151,
+    0.0164,
+    0.0181
+   ],
+   "range_sec": 48.8,
+   "sd_log": 0.0983,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0215,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    43.5,
+    56.0
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_sled_pull": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    0.0161,
+    0.0364,
+    0.0134,
+    -0.0755,
+    -0.0859,
+    -0.0338,
+    0.0552,
+    0.0776,
+    -0.0037
+   ],
+   "effect_sec_at_median": [
+    5.9,
+    13.4,
+    4.9,
+    -26.3,
+    -29.8,
+    -12.0,
+    20.5,
+    29.2,
+    -1.3
+   ],
+   "se_log": [
+    0.0154,
+    0.0145,
+    0.013,
+    0.0112,
+    0.0098,
+    0.0119,
+    0.0146,
+    0.0124,
+    0.0149
+   ],
+   "range_sec": 59.0,
+   "sd_log": 0.056,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0813,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    50.5,
+    72.5
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_burpee": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    0.0068,
+    0.0183,
+    -0.0076,
+    0.0162,
+    0.0269,
+    -0.0103,
+    -0.0149,
+    -0.0441,
+    0.0087
+   ],
+   "effect_sec_at_median": [
+    2.7,
+    7.4,
+    -3.0,
+    6.5,
+    10.9,
+    -4.1,
+    -5.9,
+    -17.2,
+    3.5
+   ],
+   "se_log": [
+    0.019,
+    0.0162,
+    0.0147,
+    0.0101,
+    0.0103,
+    0.0141,
+    0.0157,
+    0.0145,
+    0.02
+   ],
+   "range_sec": 28.1,
+   "sd_log": 0.0217,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0445,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    18.9,
+    48.2
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_row": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0102,
+    0.0198,
+    -0.0009,
+    -0.0158,
+    0.0165,
+    0.0036,
+    -0.0004,
+    0.0094,
+    -0.0221
+   ],
+   "effect_sec_at_median": [
+    -3.4,
+    6.7,
+    -0.3,
+    -5.2,
+    5.5,
+    1.2,
+    -0.1,
+    3.1,
+    -7.3
+   ],
+   "se_log": [
+    0.0047,
+    0.0047,
+    0.0044,
+    0.0035,
+    0.0031,
+    0.0042,
+    0.0052,
+    0.004,
+    0.0048
+   ],
+   "range_sec": 13.9,
+   "sd_log": 0.0142,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.011,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    11.6,
+    18.5
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_farmers": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0479,
+    -0.0101,
+    -0.0414,
+    -0.0674,
+    -0.0098,
+    0.0224,
+    0.0483,
+    0.0239,
+    0.082
+   ],
+   "effect_sec_at_median": [
+    -6.4,
+    -1.4,
+    -5.5,
+    -8.9,
+    -1.3,
+    3.1,
+    6.7,
+    3.3,
+    11.6
+   ],
+   "se_log": [
+    0.0139,
+    0.0147,
+    0.0117,
+    0.0094,
+    0.0071,
+    0.0103,
+    0.014,
+    0.0117,
+    0.0154
+   ],
+   "range_sec": 20.5,
+   "sd_log": 0.0486,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0415,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    15.2,
+    26.9
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_lunges": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0444,
+    -0.0184,
+    0.0147,
+    -0.0249,
+    0.0301,
+    0.0306,
+    0.0053,
+    -0.0258,
+    0.0327
+   ],
+   "effect_sec_at_median": [
+    -13.9,
+    -5.8,
+    4.7,
+    -7.8,
+    9.7,
+    9.9,
+    1.7,
+    -8.1,
+    10.6
+   ],
+   "se_log": [
+    0.0143,
+    0.0121,
+    0.0145,
+    0.0093,
+    0.0083,
+    0.0105,
+    0.0121,
+    0.0121,
+    0.0152
+   ],
+   "range_sec": 24.5,
+   "sd_log": 0.029,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0731,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    19.8,
+    40.4
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_wall_balls": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    0.0483,
+    0.0328,
+    -0.0059,
+    -0.0317,
+    0.0032,
+    -0.0123,
+    0.0116,
+    -0.0282,
+    -0.0179
+   ],
+   "effect_sec_at_median": [
+    20.4,
+    13.8,
+    -2.4,
+    -12.8,
+    1.3,
+    -5.0,
+    4.8,
+    -11.5,
+    -7.3
+   ],
+   "se_log": [
+    0.0208,
+    0.0182,
+    0.018,
+    0.0122,
+    0.0098,
+    0.0141,
+    0.021,
+    0.0152,
+    0.0191
+   ],
+   "range_sec": 33.2,
+   "sd_log": 0.0271,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0765,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    24.6,
+    60.9
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_roxzone": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0924,
+    0.0202,
+    0.1995,
+    -0.0896,
+    -0.0141,
+    0.0586,
+    0.0615,
+    -0.0404,
+    -0.1034
+   ],
+   "effect_sec_at_median": [
+    -39.3,
+    9.1,
+    98.2,
+    -38.1,
+    -6.2,
+    26.9,
+    28.2,
+    -17.6,
+    -43.7
+   ],
+   "se_log": [
+    0.0152,
+    0.0141,
+    0.0127,
+    0.0087,
+    0.0085,
+    0.012,
+    0.014,
+    0.013,
+    0.0156
+   ],
+   "range_sec": 141.9,
+   "sd_log": 0.0978,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0378,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    128.9,
+    163.3
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_run_rox": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0095,
+    0.0404,
+    -0.006,
+    0.0009,
+    0.0012,
+    0.0015,
+    -0.0204,
+    -0.0224,
+    0.0144
+   ],
+   "effect_sec_at_median": [
+    -31.9,
+    138.4,
+    -20.0,
+    2.9,
+    3.9,
+    5.1,
+    -67.8,
+    -74.4,
+    48.6
+   ],
+   "se_log": [
+    0.0093,
+    0.0083,
+    0.0066,
+    0.005,
+    0.0047,
+    0.0072,
+    0.0082,
+    0.0082,
+    0.0088
+   ],
+   "range_sec": 212.8,
+   "sd_log": 0.019,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.028,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    152.5,
+    318.8
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  },
+  "W_total": {
+   "races": [
+    "boston",
+    "toronto",
+    "atlanta",
+    "chicago",
+    "phoenix",
+    "washington_dc",
+    "houston",
+    "miami",
+    "ottawa"
+   ],
+   "effect_log": [
+    -0.0065,
+    0.0328,
+    -0.0023,
+    -0.0166,
+    -0.0029,
+    -0.0019,
+    -0.0042,
+    -0.0088,
+    0.0103
+   ],
+   "effect_sec_at_median": [
+    -37.8,
+    195.2,
+    -13.7,
+    -96.0,
+    -17.0,
+    -10.8,
+    -24.6,
+    -51.0,
+    60.5
+   ],
+   "se_log": [
+    0.009,
+    0.0073,
+    0.0062,
+    0.0048,
+    0.0045,
+    0.0072,
+    0.008,
+    0.0067,
+    0.0079
+   ],
+   "range_sec": 291.2,
+   "sd_log": 0.0142,
+   "drift_per_month": 0.0,
+   "exp_effect_log_order": -0.0381,
+   "link_counts": {
+    "boston": 351,
+    "toronto": 242,
+    "atlanta": 173,
+    "chicago": 278,
+    "phoenix": 319,
+    "washington_dc": 231,
+    "houston": 195,
+    "miami": 227,
+    "ottawa": 240
+   },
+   "range_sec_ci95": [
+    210.3,
+    420.7
+   ],
+   "n_pairs": 1128,
+   "n_athletes": 868
+  }
+ },
+ "medians": {
+  "M_run_total": 2647.0,
+  "M_ski": 277.0,
+  "M_sled_push": 179.0,
+  "M_sled_pull": 318.0,
+  "M_burpee": 345.0,
+  "M_row": 297.0,
+  "M_farmers": 129.0,
+  "M_lunges": 325.0,
+  "M_wall_balls": 451.0,
+  "M_roxzone": 430.0,
+  "M_run_rox": 3085.0,
+  "M_total": 5466.0,
+  "W_run_total": 2904.0,
+  "W_ski": 319.0,
+  "W_sled_push": 165.0,
+  "W_sled_pull": 362.0,
+  "W_burpee": 399.0,
+  "W_row": 332.0,
+  "W_farmers": 136.0,
+  "W_lunges": 319.0,
+  "W_wall_balls": 412.0,
+  "W_roxzone": 445.0,
+  "W_run_rox": 3354.0,
+  "W_total": 5844.5
+ },
+ "repeat_athletes": {
+  "M": 1247,
+  "W": 877
+ },
+ "variance_shares": {
+  "M": {
+   "run_total": 0.4515,
+   "ski": 0.0135,
+   "sled_push": 0.0322,
+   "sled_pull": 0.0572,
+   "burpee": 0.0894,
+   "row": 0.0204,
+   "farmers": 0.0185,
+   "lunges": 0.0784,
+   "wall_balls": 0.1338,
+   "roxzone": 0.1051
+  },
+  "W": {
+   "run_total": 0.4672,
+   "ski": 0.0166,
+   "sled_push": 0.0238,
+   "sled_pull": 0.0614,
+   "burpee": 0.1062,
+   "row": 0.0205,
+   "farmers": 0.0172,
+   "lunges": 0.0774,
+   "wall_balls": 0.1138,
+   "roxzone": 0.0959
+  }
+ },
+ "sex_gap_ratio": {
+  "run_total": 1.097,
+  "ski": 1.152,
+  "sled_push": 0.922,
+  "sled_pull": 1.138,
+  "burpee": 1.157,
+  "row": 1.118,
+  "farmers": 1.054,
+  "lunges": 0.982,
+  "wall_balls": 0.914,
+  "roxzone": 1.035,
+  "run_rox": 1.087,
+  "total": 1.069
+ },
+ "age_ratios": {
+  "run_total": {
+   "16-24": 0.987,
+   "25-29": 0.982,
+   "30-34": 1.0,
+   "35-39": 1.015,
+   "40-44": 1.01,
+   "45-49": 1.04,
+   "50-54": 1.042,
+   "55-59": 1.078,
+   "60-64": 1.117
+  },
+  "ski": {
+   "16-24": 1.003,
+   "25-29": 0.999,
+   "30-34": 1.0,
+   "35-39": 1.0,
+   "40-44": 1.007,
+   "45-49": 1.016,
+   "50-54": 1.033,
+   "55-59": 1.05,
+   "60-64": 1.067
+  },
+  "sled_push": {
+   "16-24": 1.01,
+   "25-29": 1.003,
+   "30-34": 1.0,
+   "35-39": 0.995,
+   "40-44": 1.01,
+   "45-49": 1.057,
+   "50-54": 1.099,
+   "55-59": 1.158,
+   "60-64": 1.237
+  },
+  "sled_pull": {
+   "16-24": 1.018,
+   "25-29": 1.006,
+   "30-34": 1.0,
+   "35-39": 1.009,
+   "40-44": 1.026,
+   "45-49": 1.071,
+   "50-54": 1.108,
+   "55-59": 1.152,
+   "60-64": 1.223
+  },
+  "burpee": {
+   "16-24": 0.978,
+   "25-29": 0.983,
+   "30-34": 1.0,
+   "35-39": 1.02,
+   "40-44": 1.052,
+   "45-49": 1.116,
+   "50-54": 1.177,
+   "55-59": 1.222,
+   "60-64": 1.261
+  },
+  "row": {
+   "16-24": 1.003,
+   "25-29": 1.001,
+   "30-34": 1.0,
+   "35-39": 1.006,
+   "40-44": 1.008,
+   "45-49": 1.028,
+   "50-54": 1.035,
+   "55-59": 1.059,
+   "60-64": 1.086
+  },
+  "farmers": {
+   "16-24": 1.006,
+   "25-29": 1.012,
+   "30-34": 1.0,
+   "35-39": 0.998,
+   "40-44": 1.0,
+   "45-49": 1.016,
+   "50-54": 1.048,
+   "55-59": 1.079,
+   "60-64": 1.17
+  },
+  "lunges": {
+   "16-24": 0.962,
+   "25-29": 0.98,
+   "30-34": 1.0,
+   "35-39": 1.036,
+   "40-44": 1.072,
+   "45-49": 1.131,
+   "50-54": 1.2,
+   "55-59": 1.226,
+   "60-64": 1.326
+  },
+  "wall_balls": {
+   "16-24": 1.022,
+   "25-29": 1.0,
+   "30-34": 1.0,
+   "35-39": 1.02,
+   "40-44": 1.041,
+   "45-49": 1.069,
+   "50-54": 1.199,
+   "55-59": 1.331,
+   "60-64": 1.462
+  },
+  "roxzone": {
+   "16-24": 1.012,
+   "25-29": 1.006,
+   "30-34": 1.0,
+   "35-39": 1.004,
+   "40-44": 1.017,
+   "45-49": 1.05,
+   "50-54": 1.072,
+   "55-59": 1.08,
+   "60-64": 1.121
+  },
+  "run_rox": {
+   "16-24": 0.996,
+   "25-29": 0.99,
+   "30-34": 1.0,
+   "35-39": 1.013,
+   "40-44": 1.014,
+   "45-49": 1.042,
+   "50-54": 1.05,
+   "55-59": 1.091,
+   "60-64": 1.112
+  },
+  "total": {
+   "16-24": 0.997,
+   "25-29": 0.994,
+   "30-34": 1.0,
+   "35-39": 1.014,
+   "40-44": 1.026,
+   "45-49": 1.054,
+   "50-54": 1.077,
+   "55-59": 1.122,
+   "60-64": 1.156
+  }
+ },
+ "canada_share": {
+  "atlanta": 0.009,
+  "boston": 0.026,
+  "chicago": 0.026,
+  "houston": 0.014,
+  "miami": 0.028,
+  "ottawa": 0.813,
+  "phoenix": 0.041,
+  "toronto": 0.776,
+  "washington_dc": 0.01
+ },
+ "improvement": {
+  "M": {
+   "n": 1220,
+   "median_months": 4.3,
+   "median_change_sec": {
+    "run_total": -58.0,
+    "ski": -0.7,
+    "sled_push": -1.7,
+    "sled_pull": -5.6,
+    "burpee": -11.0,
+    "row": -2.3,
+    "farmers": -1.1,
+    "lunges": -16.0,
+    "wall_balls": -23.0,
+    "roxzone": -13.2,
+    "run_rox": -70.1,
+    "total": -155.4
+   },
+   "mean_change_sec": {
+    "run_total": -73.8,
+    "ski": -1.4,
+    "sled_push": -1.0,
+    "sled_pull": -7.5,
+    "burpee": -16.3,
+    "row": -3.8,
+    "farmers": -2.8,
+    "lunges": -20.5,
+    "wall_balls": -37.2,
+    "roxzone": -19.5,
+    "run_rox": -91.3,
+    "total": -179.8
+   },
+   "share_improved_total": 0.683
+  },
+  "W": {
+   "n": 868,
+   "median_months": 4.3,
+   "median_change_sec": {
+    "run_total": -44.2,
+    "ski": -3.0,
+    "sled_push": -2.5,
+    "sled_pull": -16.3,
+    "burpee": -6.3,
+    "row": -1.7,
+    "farmers": -3.2,
+    "lunges": -13.6,
+    "wall_balls": -17.2,
+    "roxzone": -8.8,
+    "run_rox": -60.2,
+    "total": -146.0
+   },
+   "mean_change_sec": {
+    "run_total": -53.7,
+    "ski": -4.2,
+    "sled_push": -2.6,
+    "sled_pull": -19.6,
+    "burpee": -12.1,
+    "row": -2.4,
+    "farmers": -4.2,
+    "lunges": -17.1,
+    "wall_balls": -23.3,
+    "roxzone": -11.0,
+    "run_rox": -65.1,
+    "total": -149.4
+   },
+   "share_improved_total": 0.695
+  }
+ }
+}
